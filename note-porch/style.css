@@ -35,3 +35,15 @@ footer { font-size: .875rem; color: #476069; padding-block: 24px 36px; }
   h2, h3 { break-after: avoid; }
   p, li { orphans: 3; widows: 3; }
 }
+
+nav a { display: inline-flex; align-items: center; gap: 0.25em; min-height: 44px; }
+.support-language { margin-block: 1.25rem; }
+.support-language summary { min-height: 44px; cursor: pointer; }
+.support-language summary:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.support-language ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(7rem, 100%), 1fr)); gap: 0.5rem; list-style: none; padding: 0; }
+.support-language li { margin: 0; }
+.support-language a { display: inline-flex; align-items: center; min-height: 44px; }
+html[dir=rtl] h1 bdi,
+html[dir=rtl] .support-heading-label { display: block; }
+html[dir=rtl] h1 bdi { text-align: right; }
+html[dir=rtl] .support-heading-label { font-size: 0.72em; }
