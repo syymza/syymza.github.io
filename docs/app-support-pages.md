@@ -10,6 +10,7 @@ Note Porch is a separate addition, documented below. Its pages are new English s
 | Spin Sprout | [Support](../spin-sprout/support.html) and [47-language index](../spin-sprout/index.html) | [Privacy](../spin-sprout/privacy.html) |
 | WalkLedger | [Support](../walk-ledger/support.html) | [Privacy](../walk-ledger/privacy.html) |
 | Note Porch | [Support](../note-porch/support.html) | [Privacy](../note-porch/privacy.html) |
+| Motoring Shelf | [Support and 50 locale links](../motoring-shelf/index.html) | [Privacy](../motoring-shelf/privacy.html) |
 | Dimensions Planner | [Existing personal-host support](https://syymza.github.io/dimensions-planner-support/) | [Existing personal-host privacy](https://syymza.github.io/dimensions-planner-support/privacy.html) |
 
 Dimensions Planner already uses `syymza.github.io`; its website-only repository and existing paths remain unchanged. No source app code, unfinished translations, marketing videos, account details or private release evidence are published here.
@@ -24,7 +25,7 @@ python3 scripts/check-app-support.py
 node --check app.js
 ```
 
-The focused check covers all 103 HTML pages (97 Spin Sprout pages, four other migrated pages and two Note Porch pages), page language/title/heading, local and same-host links, fragment targets, and the absence of scripts or old-host links in the pages. It does not verify live deployment or external service availability. Check the deployed URLs before changing App Store fields or app links.
+The focused check covers all 157 support and privacy HTML pages, page language/title/heading, local and same-host links, fragment targets, and the absence of scripts or old-host links in the pages. It does not verify live deployment or external service availability. Check the deployed URLs before changing App Store fields or app links.
 
 Keep the current language scope and privacy meaning unchanged during URL migration. App Store fields may be locked while a version is in review; preserve the pending submission and record any URL update that must wait. Updating a source link does not change an already distributed binary.
 
