@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 import sys
 
+from support_localization import alternate_links, language_picker, locale_tag, replace_generated
+
 ROOT = Path(__file__).resolve().parent.parent
 DIRECTORY = ROOT / "motoring-shelf"
 PUBLIC_URL = "https://syymza.github.io/motoring-shelf/"
@@ -18,33 +20,6 @@ LAST_SECTIONS = (
     ("privacy_heading", ("local", "privacy_details")),
     ("language_help", ("change_language",)),
 )
-
-
-def locale_tag(code):
-    return "nb" if code == "no" else code
-
-
-def links(labels, *, current=None, base="../"):
-    items = []
-    for code, row in sorted(labels.items()):
-        selection = ' aria-current="page"' if code == current else ""
-        items.append(f'<li><a href="{base}{code}/support.html" lang="{locale_tag(code)}" dir="auto"{selection}>'
-                     f'{escape(row["languageName"])}</a></li>')
-    return "\n".join(items)
-
-
-def language_picker(labels, code, *, base="../", current=True):
-    label = labels[code]
-    title = escape(label["language"])
-    items = links(labels, current=code if current else None, base=base)
-    return f'<details class="support-language"><summary>{title} · <span dir="auto">{escape(label["languageName"])}</span></summary>\n<ul aria-label="{title}">{items}</ul></details>'
-
-
-def alternate_links(labels):
-    alternatives = [f'<link rel="alternate" hreflang="x-default" href="{PUBLIC_URL}">']
-    alternatives += [f'<link rel="alternate" hreflang="{locale_tag(code)}" href="{PUBLIC_URL}{code}/support.html">'
-                     for code in sorted(labels)]
-    return "\n".join(alternatives)
 
 
 def section(label, heading, paragraphs):
@@ -75,7 +50,7 @@ def support_page(code, labels):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}</title>
 <link rel="canonical" href="{PUBLIC_URL}{code}/support.html">
-{alternate_links(labels)}
+{alternate_links(labels, PUBLIC_URL)}
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../icon.png" type="image/png">
 </head>
@@ -95,16 +70,6 @@ def support_page(code, labels):
 """
 
 
-def replace_generated(html, marker, content):
-    start = f"<!-- {marker} -->"
-    stop = f"<!-- /{marker} -->"
-    prefix, separator, rest = html.partition(start)
-    _, matched, suffix = rest.partition(stop)
-    if not separator or not matched:
-        raise ValueError(f"Motoring Shelf support markers are missing: {marker}")
-    return prefix + start + "\n" + content + "\n" + stop + suffix
-
-
 def build(*, check=False):
     record = json.loads((DIRECTORY / "support-copy.json").read_text(encoding="utf-8"))
     labels = record["locales"]
@@ -113,7 +78,7 @@ def build(*, check=False):
         raise ValueError("Motoring Shelf copy must cover all 50 listing locales")
     original = DIRECTORY / "index.html"
     html = original.read_text(encoding="utf-8")
-    updated = replace_generated(html, "support alternates", alternate_links(labels))
+    updated = replace_generated(html, "support alternates", alternate_links(labels, PUBLIC_URL))
     updated = replace_generated(updated, "support language picker", language_picker(labels, "en-US", base="", current=False))
     pages = {DIRECTORY / code / "support.html": support_page(code, labels) for code in labels}
     pages[original] = updated
