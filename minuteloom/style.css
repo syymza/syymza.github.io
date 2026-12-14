@@ -1,1 +1,16 @@
 *{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:#172d33;font:1.0625rem/1.7 system-ui,sans-serif}main,header,footer{width:min(100% - 32px,760px);margin:auto}header,footer{padding:24px 0}main{background:white;padding:32px;border-radius:20px}nav{display:flex;gap:20px}a{color:#08646b}a:focus-visible{outline:3px solid #08646b;outline-offset:4px}h1,h2{line-height:1.2}p,li{overflow-wrap:anywhere}.draft{background:#fff2cb;padding:16px} @media(max-width:480px){main{padding:20px}}
+nav { flex-wrap: wrap; align-items: baseline; }
+nav a { min-height: 44px; display: inline-flex; align-items: center; gap: 0.25em; }
+.support-skip { position: absolute; inset-inline-start: 1rem; top: -8rem; background: white; padding: 0.5rem 0.75rem; }
+.support-skip:focus { top: 0.5rem; z-index: 1; }
+.support-language { margin: 1.5rem 0; }
+.support-language summary { min-height: 44px; cursor: pointer; }
+.support-language summary:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.support-language ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(7rem, 100%), 1fr)); gap: 0.5rem; list-style: none; padding: 0; }
+.support-language a { display: inline-flex; min-height: 44px; align-items: center; }
+.support-language a[aria-current=page] { font-weight: 700; }
+blockquote { margin: 1rem 0; padding: 0.25rem 1rem; border-inline-start: 3px solid #08646b; background: #eef6f6; }
+html[dir=rtl] h1 bdi,
+html[dir=rtl] .support-heading-label { display: block; }
+html[dir=rtl] h1 bdi { text-align: right; }
+html[dir=rtl] .support-heading-label { font-size: 0.72em; }
