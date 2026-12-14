@@ -8,7 +8,7 @@ Note Porch is a separate addition, documented below. Its pages are new English s
 | --- | --- | --- |
 | Done & Dated | [Support](../done-and-dated/index.html) | [Privacy](../done-and-dated/privacy.html) |
 | Spin Sprout | [Support](../spin-sprout/support.html) and [47-language index](../spin-sprout/index.html) | [Privacy](../spin-sprout/privacy.html) |
-| WalkLedger | [Support](../walk-ledger/support.html) | [Privacy](../walk-ledger/privacy.html) |
+| WalkLedger | [Support and 50 locale links](../walk-ledger/support.html) | [Privacy](../walk-ledger/privacy.html) |
 | Note Porch | [Support and 50 locale links](../note-porch/support.html) | [Privacy](../note-porch/privacy.html) |
 | MinuteLoom | [Support and 50 locale links](../minuteloom/support.html) | [Privacy](../minuteloom/privacy.html) |
 | Motoring Shelf | [Support and 50 locale links](../motoring-shelf/index.html) | [Privacy](../motoring-shelf/privacy.html) |
@@ -26,7 +26,7 @@ python3 scripts/check-app-support.py
 node --check app.js
 ```
 
-The focused check covers all 257 support and privacy HTML pages, page language/title/heading, local and same-host links, fragment targets, and the absence of scripts or old-host links in the pages. It does not verify live deployment or external service availability. Check the deployed URLs before changing App Store fields or app links.
+The focused check covers all 307 support and privacy HTML pages, page language/title/heading, local and same-host links, fragment targets, and the absence of scripts or old-host links in the pages. It does not verify live deployment or external service availability. Check the deployed URLs before changing App Store fields or app links.
 
 Keep the current language scope and privacy meaning unchanged during URL migration. App Store fields may be locked while a version is in review; preserve the pending submission and record any URL update that must wait. Updating a source link does not change an already distributed binary.
 
@@ -58,3 +58,9 @@ After an approved merge and Pages deployment, verify these exact URLs before cha
 ## Spin Sprout language expansion
 
 The47-language support/privacy content was AI authored and contextually reviewed, without human review. It includes47 support/privacy pairs, a language index and English root aliases. The owner explicitly approved public publication on November8,2026 and confirmed `syymza.github.io` as the destination. Existing apportico URLs are retained for already distributed binaries and the pending App Store submission. This website update does not alter that submission or claim version1.1 is live.
+
+## WalkLedger localized support
+
+The existing Support address links to a guide in each of the 50 App Store listing locales. The guides use the terminology from iOS 1.1.3 build 8 and cover project entries, photos and markup, PDF filters, backup restore, and Apple Watch note capture. The Privacy Policy remains available at its existing address.
+
+Run `python3 scripts/build-walkledger-support.py --check` to verify that the locale pages match their copy file. [Arabic mobile preview](app-support-preview/walk-ledger-localized-phone.png) · [Italian desktop preview](app-support-preview/walk-ledger-localized-desktop.png)
