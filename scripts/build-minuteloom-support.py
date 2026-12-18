@@ -36,7 +36,6 @@ def support_page(code, labels):
     heading = (f'<bdi dir="auto">MinuteLoom</bdi> <span class="support-heading-label">{escape(label["support"])}</span>'
                if direction == "rtl" else escape(title))
     sections = "\n".join(section(label, *parts) for parts in SECTIONS)
-    privacy_note = "" if code.startswith("en-") else ' <span class="privacy-language" lang="en" dir="ltr">(English)</span>'
     return f"""<!doctype html>
 <html lang="{lang}" dir="{direction}">
 <head>
@@ -52,7 +51,7 @@ def support_page(code, labels):
 <nav aria-label="{escape(label["support"])}">
 <a href="../support.html" hreflang="en">MinuteLoom</a>
 <a href="#help">{escape(label["contact"])}</a>
-<a href="../privacy.html">{escape(label["privacy"])}{privacy_note}</a>
+<a href="privacy.html">{escape(label["privacy"])}</a>
 </nav></header>
 <main id="main">
 <h1>{heading}</h1>
