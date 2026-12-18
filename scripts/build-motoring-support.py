@@ -42,7 +42,6 @@ def support_page(code, labels):
                     f'<div class="notice"><p><strong>{escape(label["replace"])}</strong></p></div>'
                     f'<p>{escape(label["recovery"])}</p><p>{escape(label["undo"])}</p></section>')
     sections.extend(section(label, head, paragraphs) for head, paragraphs in LAST_SECTIONS)
-    privacy_note = "" if code.startswith("en-") else ' <span class="privacy-language" lang="en" dir="ltr">(English)</span>'
     return f"""<!doctype html>
 <html lang="{lang}" dir="{direction}">
 <head>
@@ -58,7 +57,7 @@ def support_page(code, labels):
 <main><nav aria-label="{escape(label['support'])}">
 <a class="brand" href="../" hreflang="en">Motoring Shelf</a>
 <a href="#help">{escape(label['contact'])}</a>
-<a href="../privacy.html">{escape(label['privacy'])}{privacy_note}</a>
+<a href="privacy.html">{escape(label['privacy'])}</a>
 </nav><article id="content" tabindex="-1">
 <header class="hero"><img src="../icon.png" alt="" width="112" height="112"><h1>{heading}</h1></header>
 {language_picker(labels, code)}
