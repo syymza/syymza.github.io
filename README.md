@@ -1,16 +1,16 @@
 # Daniele Zanni
 
-A personal portfolio about software, engineering leadership and curiosity, told through seven illustrated chapters and an interactive map of the places I have called home.
+A personal portfolio about software, engineering leadership and curiosity, with selected engineering work, browser experiments and an illustrated map of the places I’ve called home.
 
 **[Visit the portfolio](https://syymza.github.io/)** · [Report an issue](https://github.com/syymza/syymza.github.io/issues) · [Contributing](CONTRIBUTING.md)
 
 ![Portfolio introduction](docs/preview.jpg)
 
+[Phone preview](docs/preview-phone.jpg)
+
 ## Explore
 
-Scroll through the story or use the chapter navigation. In Places, choose Milan, Oulu, London, Sydney, Dubai or Abu Dhabi to follow the journey. Use **Motion on** to switch to a static page; the system's reduced-motion preference also selects that view. Keyboard navigation and a skip link provide another way through the story.
-
-The Swiss workshop design uses self-hosted Archivo, charcoal, warm white and vermilion. The site uses plain HTML, CSS, JavaScript and inline SVG. There is no build step, dependency install, backend, analytics or runtime API. Chapter and city links scroll smoothly; wheel, touch or keyboard input can interrupt them. The Projects chapter presents a curated illustrated selection before Next. Research, patent, project, LinkedIn and GitHub links open external sites when followed.
+The homepage uses native page scrolling and section links. It runs on HTML and CSS, with locally bundled Archivo and original illustrations.
 
 ## Run locally
 
@@ -24,16 +24,16 @@ Open [localhost:8000](http://localhost:8000). Stop the server with Ctrl+C. Any s
 
 ## Check a change
 
-Python 3.9+ and Node.js 24 run the same checks as CI:
+Run the same checks as CI with Python 3.9 or later.
 
 ```sh
 python3 scripts/check-site.py
-node --check app.js
+python3 scripts/check-app-support.py
 ```
 
 The link check validates local HTML assets, fragment targets, unique HTML IDs and local Markdown file links. It does not validate external sites or browser behavior.
 
-For changes to the site, check all seven chapters and city selections at desktop and phone widths, keyboard navigation, static view and reduced motion. Verify that the map, labels and inline SVG illustrations remain visible in Chrome and Safari/WebKit. Responsive emulation is useful; state separately whether a physical phone was tested.
+For layout changes, check narrow and wide viewports, short windows, keyboard navigation, direct section links and scrolling over the project cards. Record the browsers and devices tested.
 
 ## Source guide
 
@@ -42,13 +42,12 @@ The [app support and privacy pages](docs/app-support-pages.md) are separate stat
 | File | Responsibility |
 | --- | --- |
 | `index.html` | Story content, city details, inline illustrations and map geometry |
-| `style.css` | Responsive layouts, typography, motion and static view |
-| `app.js` | Scroll transitions, navigation, city selection and accessibility state |
+| `style.css` | Responsive layout and typography |
 | `favicon.svg` | Site icon |
 | `assets/fonts/` | Subset Archivo WOFF2, original font licence and generation notes |
 | `scripts/check-site.py` | Offline local-reference checks |
 
-The map uses clipped [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) 1:110m land data, which is public domain. City markers and coastlines share an equirectangular projection. Connecting lines show residence order, not flight routes. The patent illustration is a redrawing of Figure 1 from [US11301538B1](https://patents.google.com/patent/US11301538B1/en).
+The map uses clipped [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) 1:110m land data, which is public domain. City markers and coastlines share an equirectangular projection. Connecting lines show residence order, not flight routes.
 
 ## Contributing and publication
 
