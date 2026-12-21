@@ -32,7 +32,7 @@ function build(S){
   {id:'patent',doc:'patent',label:'Patent US 11,301,538',x:600,y:600,w:360,h:460,r:-3,lead:1,cls:'paper',html:`United States Patent<hr><h2>US 11,301,538 B1</h2>Co-inventor<br>${esc(S.name)}<hr>${esc(S.patent.d)}<br><br><a href="${esc(S.patent.url)}">Read it on Google Patents</a><div class="seal">GRANTED<br>US<br>PATENT</div>`},
   {id:'paper',doc:'research',label:'Research paper',x:1060,y:220,w:340,h:450,r:-3,cls:'paper',html:`<small>Research, Oulu</small><h2>${esc(S.research.link)}</h2>${esc(S.research.t)}.<div class="fig" aria-hidden="true"></div><div class="cols">${esc(S.research.d)}</div><p><a href="${esc(S.research.url)}">Open the paper</a></p>`},
   {id:'map',doc:'places',label:'Map: six places I have called home',x:420,y:1180,w:560,h:400,r:2,html:`<h2>Six places I&rsquo;ve called home</h2>${S.map.outerHTML.replace(/id="map-title"/,'id="d-map-title"').replace(/aria-labelledby="map-title"/,'aria-labelledby="d-map-title"')}<i class="fold"></i>`},
-  {id:'contact',doc:'contact',label:'Contact card',x:1520,y:1330,w:340,h:230,r:-3,html:`<i class="pin"></i><h2>Let&rsquo;s talk.</h2><a href="${esc(S.linkedin)}">LinkedIn <span aria-hidden="true">&rarr;</span></a><a href="${esc(S.github)}">GitHub <span aria-hidden="true">&rarr;</span></a>`},
+  {id:'contact',doc:'contact',label:'Contact card',x:1520,y:1330,w:340,h:180,r:-3,html:`<i class="pin"></i><h2>Let&rsquo;s talk.</h2><a href="${esc(S.linkedin)}">LinkedIn <span aria-hidden="true">&rarr;</span></a><a href="${esc(S.github)}">GitHub <span aria-hidden="true">&rarr;</span></a>`},
   {id:'ticket',doc:'bus',label:'Bus ticket: New South Wales',x:1040,y:1140,w:330,h:140,r:4,html:`<div class="main">Single journey<b>New South Wales</b><p>${esc(S.bus)}</p></div><div class="stub">A different kind of office</div>`},
   {id:'cassette',doc:'off-hours',label:'Cassette: off hours',x:260,y:720,w:300,h:180,r:-8,html:`<div class="lbl">Off hours: physics, music, audiobooks</div><div class="reels" aria-hidden="true"><i></i><i></i></div>`},
   {id:'exp',doc:'experiments',label:'Side projects: browser experiments',x:1000,y:1400,w:440,h:420,region:1},
@@ -69,7 +69,7 @@ function build(S){
   const step=t=>{const k=Math.min(1,(t-t0)/D),e=1-(1-k)**3;cam.x=s.x+(x-s.x)*e;cam.y=s.y+(y-s.y)*e;cam.z=s.z+(z-s.z)*e;draw();if(k<1)anim=requestAnimationFrame(step)};anim=requestAnimationFrame(step)}
  const zFor=o=>Math.min(vw()<600?1.25:.95,Math.max(fitZ(),Math.min((vw()-40)/(o.w+60),(vh()-150)/(o.h+80))));
  function focusObj(id,fast){if(id==='all')return goTo(W/2,H/2,fitZ(),fast);const o=byId(id);if(o)goTo(o.x+o.w/2,o.y+o.h/2+(vw()<600?20:0),zFor(o),fast)}
- function home(){const c=byId('card'),n=byId('notebook'),pt=byId('patent');if(vw()>900)goTo((pt.x+n.x+n.w)/2,(c.y+c.h/2+n.y+n.h/2)/2,Math.min(.85,(vw()-60)/(n.x+n.w-pt.x+80)),true);else focusObj('card',true)}
+ function home(){const c=byId('card'),n=byId('notebook'),pt=byId('patent');if(vw()>900)goTo((pt.x+n.x+n.w)/2,(c.y+c.h/2+n.y+n.h/2)/2,Math.min(.85,(vw()-60)/(n.x+n.w-pt.x+80)),true);else{const t=byId('ticket'),z=zFor(c);goTo(c.x+c.w/2,(c.y+t.y+t.h)/2+10,z,true)}}
  mm.addEventListener('click',e=>{const r=mm.getBoundingClientRect();goTo((e.clientX-r.left)/r.width*W,(e.clientY-r.top)/r.height*H,cam.z)});
 
  const P=new Map();let moved=0,last=0,pinch=null;
