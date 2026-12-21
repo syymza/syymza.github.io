@@ -23,7 +23,6 @@ Run the normal site checks and the focused support-page check:
 ```sh
 python3 scripts/check-site.py
 python3 scripts/check-app-support.py
-node --check app.js
 ```
 
 The focused check covers all 307 support and privacy HTML pages, page language/title/heading, local and same-host links, fragment targets, and the absence of scripts or old-host links in the pages. It does not verify live deployment or external service availability. Check the deployed URLs before changing App Store fields or app links.

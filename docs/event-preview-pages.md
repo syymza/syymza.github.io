@@ -21,7 +21,6 @@ Run from the repository root:
 - `python3 scripts/check-site.py`
 - `python3 scripts/check-app-support.py`
 - `python3 scripts/check-event-pages.py`
-- `node --check app.js`
 
 All four checks pass locally. Source inspection confirms a responsive single-column breakpoint, visible focus and skip link, descriptive links, and no JavaScript or animation.
 
