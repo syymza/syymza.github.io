@@ -32,7 +32,7 @@ function build(S){
   {id:'map',doc:'places',label:'Map: six places I have called home',x:420,y:1180,w:560,h:400,r:2,html:`<h2>Six places I&rsquo;ve called home</h2>${S.map.outerHTML.replace(/id="map-title"/,'id="d-map-title"').replace(/aria-labelledby="map-title"/,'aria-labelledby="d-map-title"')}<i class="fold"></i>`},
   {id:'contact',doc:'contact',label:'Contact card',x:1520,y:1330,w:340,h:180,r:-3,html:`<i class="pin"></i><h2>Let&rsquo;s talk.</h2><a href="${esc(S.linkedin)}">LinkedIn <span aria-hidden="true">&rarr;</span></a><a href="${esc(S.github)}">GitHub <span aria-hidden="true">&rarr;</span></a>`},
   {id:'ticket',doc:'bus',label:'Bus ticket: New South Wales',x:1040,y:1140,w:330,h:140,r:4,html:`<div class="main">Single journey<b>New South Wales</b><p>${esc(S.bus)}</p></div><div class="stub">A different kind of office</div>`},
-  {id:'cassette',doc:'off-hours',label:'Cassette: off hours',x:260,y:720,w:300,h:180,r:-8,html:`<div class="lbl">Off hours: physics, music, audiobooks</div><div class="reels" aria-hidden="true"><i></i><i></i></div>`},
+  {id:'cassette',doc:'off-hours',label:'Cassette: off hours',x:240,y:710,w:340,h:208,r:-8,html:`<div class="lbl">Off hours: physics, music, audiobooks</div>`},
   {id:'exp',doc:'experiments',label:'Side projects: browser experiments',x:1000,y:1400,w:440,h:420,region:1},
   {id:'note',label:'Sticky note: side-project apps',x:2130,y:430,w:210,h:150,r:3,html:`Side projects: ${esc(S.total)} iPhone apps since ${date(S.since)}<small>A few favourites below</small><a href="${esc(S.store)}">See them all</a>`},
   {id:'apps',doc:'apps',label:'Side projects: a few apps',x:2120,y:690,w:350,h:300,region:1}
