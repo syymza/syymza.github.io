@@ -17,14 +17,12 @@ function read(){
   map:$('#places svg'),cities:$$('#places .cities li').map(li=>txt(li.querySelector('b'))),
   experiments:$$('#experiments li').map(li=>({name:txt(li.querySelector('.name')),d:txt(li.querySelector('p')),url:li.querySelector('a').href,art:li.querySelector('img').getAttribute('src')})),
   apps:$$('#apps .apps li').map(li=>({...li.dataset,name:txt(li.querySelector('.name')),blurb:txt(li.querySelector('p')),url:li.querySelector('a').href,icon:li.querySelector('img').getAttribute('src')})),
-  store:link('#apps .summary a'),linkedin:link('[data-k=linkedin]'),github:link('[data-k=github]')
+  store:link('#apps .summary a'),total:$('#apps .summary').dataset.total,since:$('#apps .summary').dataset.since,linkedin:link('[data-k=linkedin]'),github:link('[data-k=github]')
  };
 }
 
 function build(S){
- const W=2900,H=1800,world=$('#world'),desk=$('#desk');
- const games=S.apps.filter(a=>a.kind==='game'),tools=S.apps.filter(a=>a.kind==='tool');
- const first=S.apps.map(a=>a.released).sort()[0];
+ const W=2600,H=1800,world=$('#world'),desk=$('#desk');
  const short=n=>n.split(':')[0];
  const O=[
   {id:'card',doc:'intro',label:'Business card',x:1040,y:760,w:440,h:260,r:-2,lead:1,html:`<span class="role">${esc(S.role)}</span><h1>${esc(S.name)}</h1><div class="hl">${esc(S.headline)}</div><p>${esc(S.lede)}</p>`},
@@ -36,9 +34,8 @@ function build(S){
   {id:'ticket',doc:'bus',label:'Bus ticket: New South Wales',x:1040,y:1140,w:330,h:140,r:4,html:`<div class="main">Single journey<b>New South Wales</b><p>${esc(S.bus)}</p></div><div class="stub">A different kind of office</div>`},
   {id:'cassette',doc:'off-hours',label:'Cassette: off hours',x:260,y:720,w:300,h:180,r:-8,html:`<div class="lbl">Off hours: physics, music, audiobooks</div><div class="reels" aria-hidden="true"><i></i><i></i></div>`},
   {id:'exp',doc:'experiments',label:'Side projects: browser experiments',x:1000,y:1400,w:440,h:420,region:1},
-  {id:'note',label:'Sticky note: side-project apps',x:2160,y:660,w:210,h:150,r:3,html:`Side projects: ${S.apps.length} iPhone apps since ${date(first)}<small>${games.length} games, ${tools.length} tools</small><a href="${esc(S.store)}">App Store page</a>`},
-  {id:'games',doc:'apps',label:`Side projects: games, ${games.length}`,x:2140,y:160,w:700,h:450,region:1},
-  {id:'tools',label:`Side projects: tools, ${tools.length}`,x:2400,y:880,w:360,h:450,region:1}
+  {id:'note',label:'Sticky note: side-project apps',x:2130,y:430,w:210,h:150,r:3,html:`Side projects: ${esc(S.total)} iPhone apps since ${date(S.since)}<small>A few favourites below</small><a href="${esc(S.store)}">See them all</a>`},
+  {id:'apps',doc:'apps',label:'Side projects: a few apps',x:2120,y:690,w:350,h:300,region:1}
  ];
  const byId=id=>O.find(o=>o.id===id);
  let html='<svg id="lamp" viewBox="0 0 420 300" aria-hidden="true"><defs><radialGradient id="lg"><stop offset="0" stop-color="#fffdf2"/><stop offset="1" stop-color="#f7ecbc"/></radialGradient></defs><path d="M60 70 L250 160" stroke="#b9c7b3" stroke-width="12" stroke-linecap="round"/><circle cx="60" cy="70" r="34" fill="#c9d4c4"/><ellipse cx="290" cy="185" rx="78" ry="60" fill="#c9d4c4" transform="rotate(32 290 185)"/><ellipse cx="300" cy="200" rx="44" ry="32" fill="url(#lg)" transform="rotate(32 300 200)"/></svg>';
@@ -46,7 +43,7 @@ function build(S){
  const rnd=(i,s)=>((Math.sin(i*12.9898+s*78.233)*43758.5453)%1+1)%1;
  const pile=(list,o,cols)=>`<p class="label" style="left:${o.x+6}px;top:${o.y-34}px;--r:-2deg">${esc(o.label)}</p>`+list.map((a,i)=>{const c=i%cols,r=Math.floor(i/cols),x=o.x+c*116+(rnd(i,1)-.5)*14,y=o.y+r*148+(rnd(i,2)-.5)*12,rot=((rnd(i,3)-.5)*10).toFixed(1);
   return `<button type="button" class="app" data-i="${S.apps.indexOf(a)}" style="left:${x}px;top:${y}px;--r:${rot}deg" aria-label="${esc(a.name)}, ${esc(a.genre)}"><img src="${esc(a.icon)}" alt="" loading="lazy" width="88" height="88"><span>${esc(short(a.name))}</span></button>`}).join('');
- html+=pile(games,byId('games'),6)+pile(tools,byId('tools'),3);
+ html+=pile(S.apps,byId('apps'),3);
  const ex=byId('exp');
  html+=`<p class="label" style="left:${ex.x}px;top:${ex.y-34}px;--r:1deg">${esc(ex.label)}</p>`+S.experiments.map((e,i)=>`<a class="frame" href="${esc(e.url)}" style="left:${ex.x+(i%2)*210}px;top:${ex.y+Math.floor(i/2)*210+(i%2)*12}px;--r:${[-3,2,-1,3][i%4]}deg"><img src="${esc(e.art)}" alt="" width="156" height="117"><span>${esc(e.name)}<small>${esc(e.d)}</small></span></a>`).join('');
  world.innerHTML=html;
