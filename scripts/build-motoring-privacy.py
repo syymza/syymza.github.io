@@ -14,7 +14,8 @@ RTL = {"ar-SA", "he", "ur-PK"}
 CONTACT = "mailto:daniele@duck.com?subject=Motoring%20Shelf%20privacy"
 GITHUB = "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
 FIELDS = ("device", "photos", "fileProviders", "notifications", "recovery", "cleanup",
-          "contact", "siteTitle", "site", "changesTitle", "changes")
+          "contact", "siteTitle", "site", "changesTitle", "changes",
+          "icloud", "icloudRestore", "calendarImport", "scan", "carPhoto", "report")
 
 
 def localized_copy(copy, app, label):
@@ -27,10 +28,13 @@ def localized_copy(copy, app, label):
     email = f' <a href="{CONTACT}" dir="ltr">daniele@duck.com</a>'
     github = f' <a href="{GITHUB}">GitHub · {escape(label["privacy"])}</a>'
     return "\n".join((
-        '<p class="muted">Daniele Zanni · <time datetime="2026-11-09">2026-11-09</time></p>',
-        section(app["storageTitle"], paragraph(copy["device"]), paragraph(app["local"])),
-        section(app["receiptTitle"], paragraph(app["picker"]), paragraph(copy["photos"])),
-        section(app["exportTitle"], *(paragraph(app[key]) for key in ("csv", "pdf", "backup", "destination")),
+        '<p class="muted">Daniele Zanni · <time datetime="2026-12-22">2026-12-22</time></p>',
+        section(app["storageTitle"], paragraph(copy["device"]), paragraph(app["local"]), paragraph(copy["icloud"]),
+                paragraph(copy["icloudRestore"]), paragraph(copy["calendarImport"])),
+        section(app["receiptTitle"], paragraph(app["picker"]), paragraph(copy["photos"]), paragraph(copy["scan"]),
+                paragraph(copy["carPhoto"])),
+        section(app["exportTitle"], paragraph(app["csv"]), paragraph(copy["report"]),
+                *(paragraph(app[key]) for key in ("backup", "destination")),
                 paragraph(copy["fileProviders"])),
         section(app["notificationTitle"], paragraph(copy["notifications"])),
         section(app["undoTitle"] + " · " + app["recoveryTitle"], paragraph(app["undo"]), paragraph(app["recovery"]),
