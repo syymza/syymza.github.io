@@ -26,7 +26,7 @@ function build(S){
  const short=n=>n.split(':')[0];
  const O=[
   {id:'card',doc:'intro',label:'Card: introduction',x:1108,y:782,w:304,h:216,r:-2,lead:1,html:`<span class="role">${esc(S.role)}</span><h1>${esc(S.name)}</h1><div class="hl">${esc(S.headline)}</div><p>${esc(S.lede)}</p>`},
-  {id:'notebook',doc:'work',label:'Notebook: engineering leadership',x:1560,y:680,w:370,h:523,r:2,lead:1,cls:'paper',html:`<i class="holes"></i><h2>Engineering leadership</h2>${S.work.map(w=>`<p><b>${esc(w.t)}.</b> ${esc(w.d)}</p>`).join('')}<p><b>${esc(S.patent.t)}.</b></p>`},
+  {id:'notebook',doc:'work',label:'Notebook: engineering leadership',x:1560,y:730,w:370,h:523,r:2,lead:1,cls:'paper',html:`<i class="holes"></i><h2>Engineering leadership</h2>${S.work.map(w=>`<p><b>${esc(w.t)}.</b> ${esc(w.d)}</p>`).join('')}<p><b>${esc(S.patent.t)}.</b></p>`},
   {id:'patent',doc:'patent',label:'Patent US 11,301,538',x:600,y:590,w:360,h:509,r:-3,lead:1,cls:'paper',html:`United States Patent<hr><h2>US 11,301,538 B1</h2>Co-inventor<br>${esc(S.name)}<hr>${esc(S.patent.d)}<br><br><a href="${esc(S.patent.url)}">Read it on Google Patents</a><div class="seal">GRANTED<br>US<br>PATENT</div>`},
   {id:'paper',doc:'research',label:'Research paper',x:1050,y:200,w:360,h:509,r:-3,cls:'paper',html:`<small>Research, Oulu</small><h2>${esc(S.research.link)}</h2>${esc(S.research.t)}.<div class="fig" aria-hidden="true"></div><div class="cols">${esc(S.research.d)}</div><p><a href="${esc(S.research.url)}">Open the paper</a></p>`},
   {id:'map',doc:'places',label:'Map: six places I have called home',x:420,y:1180,w:560,h:400,r:2,html:`<h2>Six places I&rsquo;ve called home</h2>${S.map.outerHTML.replace(/id="map-title"/,'id="d-map-title"').replace(/aria-labelledby="map-title"/,'aria-labelledby="d-map-title"')}<i class="fold"></i>`},
@@ -39,7 +39,7 @@ function build(S){
  ];
  const byId=id=>O.find(o=>o.id===id);
  let html='';
- html+=[['headphones',150,170,310,-14,'tall'],['cappuccino',2060,1070,260,-8,'tall'],['plant',1450,420,180,0,'tall'],['pen',640,1128,250,-7,'flat'],['glasses',1610,1580,250,9,'flat']].map(([n,x,y,w,r,h])=>`<span class="prop ${h}" aria-hidden="true" style="left:${x}px;top:${y}px;width:${w}px;--r:${r}deg"><img src="assets/desk/${n}.webp" alt="" draggable="false"></span>`).join('');
+ html+=[['headphones',1450,320,380,-12,'tall'],['cappuccino',2060,1070,258,-8,'tall'],['plant',190,260,190,0,'tall'],['pen',630,1128,258,-7,'flat'],['glasses',1600,1575,262,9,'flat']].map(([n,x,y,w,r,h])=>`<span class="prop ${h}" aria-hidden="true" style="left:${x}px;top:${y}px;width:${w}px;--r:${r}deg"><img src="assets/desk/${n}.webp" alt="" draggable="false"></span>`).join('');
  for(const o of O)if(!o.region)html+=`<section class="obj ${o.cls||''}" id="d-${o.id}" tabindex="0" aria-label="${esc(o.label)}" style="left:${o.x}px;top:${o.y}px;width:${o.w}px;min-height:${o.h}px;--r:${o.r}deg">${o.html}</section>`;
  const rnd=(i,s)=>((Math.sin(i*12.9898+s*78.233)*43758.5453)%1+1)%1;
  const pile=(list,o,cols)=>`<p class="label" style="left:${o.x+6}px;top:${o.y-34}px;--r:-2deg">${esc(o.label)}</p>`+list.map((a,i)=>{const c=i%cols,r=Math.floor(i/cols),x=o.x+c*116+(rnd(i,1)-.5)*14,y=o.y+r*148+(rnd(i,2)-.5)*12,rot=((rnd(i,3)-.5)*10).toFixed(1);
