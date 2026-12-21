@@ -26,11 +26,11 @@ function build(S){
  const short=n=>n.split(':')[0];
  const O=[
   {id:'card',doc:'intro',label:'Card: introduction',x:1108,y:782,w:304,h:216,r:-2,lead:1,html:`<span class="role">${esc(S.role)}</span><h1>${esc(S.name)}</h1><div class="hl">${esc(S.headline)}</div><p>${esc(S.lede)}</p>`},
-  {id:'notebook',doc:'work',label:'Notebook: engineering leadership',x:1560,y:730,w:370,h:523,r:2,lead:1,cls:'paper',html:`<i class="holes"></i><h2>Engineering leadership</h2>${S.work.map(w=>`<p><b>${esc(w.t)}.</b> ${esc(w.d)}</p>`).join('')}<p><b>${esc(S.patent.t)}.</b></p>`},
+  {id:'notebook',doc:'work',label:'Notebook: engineering leadership',x:1560,y:820,w:370,h:523,r:2,lead:1,cls:'paper',html:`<i class="holes"></i><h2>Engineering leadership</h2>${S.work.map(w=>`<p><b>${esc(w.t)}.</b> ${esc(w.d)}</p>`).join('')}<p><b>${esc(S.patent.t)}.</b></p>`},
   {id:'patent',doc:'patent',label:'Patent US 11,301,538',x:600,y:590,w:360,h:509,r:-3,lead:1,cls:'paper',html:`United States Patent<hr><h2>US 11,301,538 B1</h2>Co-inventor<br>${esc(S.name)}<hr>${esc(S.patent.d)}<br><br><a href="${esc(S.patent.url)}">Read it on Google Patents</a><div class="seal">GRANTED<br>US<br>PATENT</div>`},
   {id:'paper',doc:'research',label:'Research paper',x:1050,y:200,w:360,h:509,r:-3,cls:'paper',html:`<small>Research, Oulu</small><h2>${esc(S.research.link)}</h2>${esc(S.research.t)}.<div class="fig" aria-hidden="true"></div><div class="cols">${esc(S.research.d)}</div><p><a href="${esc(S.research.url)}">Open the paper</a></p>`},
   {id:'map',doc:'places',label:'Map: six places I have called home',x:420,y:1180,w:560,h:400,r:2,html:`<h2>Six places I&rsquo;ve called home</h2>${S.map.outerHTML.replace(/id="map-title"/,'id="d-map-title"').replace(/aria-labelledby="map-title"/,'aria-labelledby="d-map-title"')}<i class="fold"></i>`},
-  {id:'contact',doc:'contact',label:'Contact card',x:1560,y:1330,w:260,h:174,r:-3,html:`<i class="pin"></i><h2>Let&rsquo;s talk.</h2><a href="${esc(S.linkedin)}">LinkedIn <span aria-hidden="true">&rarr;</span></a><a href="${esc(S.github)}">GitHub <span aria-hidden="true">&rarr;</span></a>`},
+  {id:'contact',doc:'contact',label:'Contact card',x:1560,y:1400,w:260,h:174,r:-3,html:`<i class="pin"></i><h2>Let&rsquo;s talk.</h2><a href="${esc(S.linkedin)}">LinkedIn <span aria-hidden="true">&rarr;</span></a><a href="${esc(S.github)}">GitHub <span aria-hidden="true">&rarr;</span></a>`},
   {id:'ticket',doc:'bus',label:'Bus ticket: New South Wales',x:1040,y:1140,w:330,h:140,r:4,html:`<div class="main">Single journey<b>New South Wales</b><p>${esc(S.bus)}</p></div><div class="stub">A different kind of office</div>`},
   {id:'cassette',doc:'off-hours',label:'Cassette: off hours',x:323,y:760,w:174,h:107,r:-8,html:`<div class="lbl">Off hours: physics, music, audiobooks</div>`},
   {id:'exp',doc:'experiments',label:'Side projects: browser experiments',x:1000,y:1400,w:440,h:420,region:1},
@@ -39,7 +39,7 @@ function build(S){
  ];
  const byId=id=>O.find(o=>o.id===id);
  let html='';
- html+=[['headphones',1450,320,380,-12,'tall'],['cappuccino',2060,1070,258,-8,'tall'],['plant',190,260,190,0,'tall'],['pen',630,1128,258,-7,'flat'],['glasses',1600,1575,262,9,'flat']].map(([n,x,y,w,r,h])=>`<span class="prop ${h}" aria-hidden="true" style="left:${x}px;top:${y}px;width:${w}px;--r:${r}deg"><img src="assets/desk/${n}.webp" alt="" draggable="false"></span>`).join('');
+ html+=[['headphones',1450,420,380,-12,'tall'],['cappuccino',2060,1070,258,-8,'tall'],['plant',190,260,190,0,'tall'],['pen',630,1128,258,-7,'flat'],['glasses',1890,1560,262,9,'flat']].map(([n,x,y,w,r,h])=>`<span class="prop ${h}" aria-hidden="true" style="left:${x}px;top:${y}px;width:${w}px;--r:${r}deg"><img src="assets/desk/${n}.webp" alt="" draggable="false"></span>`).join('');
  for(const o of O)if(!o.region)html+=`<section class="obj ${o.cls||''}" id="d-${o.id}" tabindex="0" aria-label="${esc(o.label)}" style="left:${o.x}px;top:${o.y}px;width:${o.w}px;min-height:${o.h}px;--r:${o.r}deg">${o.html}</section>`;
  const rnd=(i,s)=>((Math.sin(i*12.9898+s*78.233)*43758.5453)%1+1)%1;
  const pile=(list,o,cols)=>`<p class="label" style="left:${o.x+6}px;top:${o.y-34}px;--r:-2deg">${esc(o.label)}</p>`+list.map((a,i)=>{const c=i%cols,r=Math.floor(i/cols),x=o.x+c*116+(rnd(i,1)-.5)*14,y=o.y+r*148+(rnd(i,2)-.5)*12,rot=((rnd(i,3)-.5)*10).toFixed(1);
@@ -67,7 +67,7 @@ function build(S){
   const step=t=>{const k=Math.min(1,(t-t0)/D),e=1-(1-k)**3;cam.x=s.x+(x-s.x)*e;cam.y=s.y+(y-s.y)*e;cam.z=s.z+(z-s.z)*e;draw();if(k<1)anim=requestAnimationFrame(step)};anim=requestAnimationFrame(step)}
  const zFor=o=>Math.min(vw()<600?1.8:1.6,Math.max(fitZ(),Math.min((vw()-40)/(o.w+60),(vh()-150)/(o.h+80))));
  function focusObj(id,fast){if(id==='all')return goTo(W/2,H/2,fitZ(),fast);const o=byId(id);if(o)goTo(o.x+o.w/2,o.y+o.h/2+(vw()<600?20:0),zFor(o),fast)}
- function home(){const c=byId('card'),n=byId('notebook'),pt=byId('patent');if(vw()>900)goTo((pt.x+n.x+n.w)/2,(c.y+c.h/2+n.y+n.h/2)/2,Math.min(.85,(vw()-60)/(n.x+n.w-pt.x+80)),true);else{const t=byId('ticket'),z=zFor(c);goTo(c.x+c.w/2,(c.y+t.y+t.h)/2+10,z,true)}}
+ function home(){const c=byId('card'),n=byId('notebook'),pt=byId('patent');if(vw()>900){const z=Math.min(.85,(vw()-60)/(n.x+n.w-pt.x+80)),top=Math.min(350-80/z+vh()/2/z,(c.y+c.h/2+n.y+n.h/2)/2);goTo((pt.x+n.x+n.w)/2,top,z,true)}else{const t=byId('ticket'),z=zFor(c);goTo(c.x+c.w/2,(c.y+t.y+t.h)/2+10,z,true)}}
  mm.addEventListener('click',e=>{const r=mm.getBoundingClientRect();goTo((e.clientX-r.left)/r.width*W,(e.clientY-r.top)/r.height*H,cam.z)});
 
  const P=new Map();let moved=0,last=0,pinch=null;
