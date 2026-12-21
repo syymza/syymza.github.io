@@ -38,7 +38,8 @@ function build(S){
   {id:'apps',doc:'apps',label:'Side projects: a few apps',x:2120,y:690,w:350,h:300,region:1}
  ];
  const byId=id=>O.find(o=>o.id===id);
- let html='<svg id="lamp" viewBox="0 0 420 300" aria-hidden="true"><defs><radialGradient id="lg"><stop offset="0" stop-color="#fffdf2"/><stop offset="1" stop-color="#f7ecbc"/></radialGradient></defs><path d="M60 70 L250 160" stroke="#b9c7b3" stroke-width="12" stroke-linecap="round"/><circle cx="60" cy="70" r="34" fill="#c9d4c4"/><ellipse cx="290" cy="185" rx="78" ry="60" fill="#c9d4c4" transform="rotate(32 290 185)"/><ellipse cx="300" cy="200" rx="44" ry="32" fill="url(#lg)" transform="rotate(32 300 200)"/></svg>';
+ let html='<span id="lamp" class="prop high" aria-hidden="true"><img src="assets/desk/lamp.webp" alt="" draggable="false"></span>';
+ html+=[['cappuccino',2060,1070,260,-8,'tall'],['plant',1430,400,200,0,'tall'],['pen',610,1095,380,-7,'flat'],['glasses',1590,1590,300,9,'flat']].map(([n,x,y,w,r,h])=>`<span class="prop ${h}" aria-hidden="true" style="left:${x}px;top:${y}px;width:${w}px;--r:${r}deg"><img src="assets/desk/${n}.webp" alt="" draggable="false"></span>`).join('');
  for(const o of O)if(!o.region)html+=`<section class="obj ${o.cls||''}" id="d-${o.id}" tabindex="0" aria-label="${esc(o.label)}" style="left:${o.x}px;top:${o.y}px;width:${o.w}px;min-height:${o.h}px;--r:${o.r}deg">${o.html}</section>`;
  const rnd=(i,s)=>((Math.sin(i*12.9898+s*78.233)*43758.5453)%1+1)%1;
  const pile=(list,o,cols)=>`<p class="label" style="left:${o.x+6}px;top:${o.y-34}px;--r:-2deg">${esc(o.label)}</p>`+list.map((a,i)=>{const c=i%cols,r=Math.floor(i/cols),x=o.x+c*116+(rnd(i,1)-.5)*14,y=o.y+r*148+(rnd(i,2)-.5)*12,rot=((rnd(i,3)-.5)*10).toFixed(1);
