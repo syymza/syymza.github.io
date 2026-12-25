@@ -13,7 +13,7 @@ ENGLISH = {"en-US", "en-AU", "en-CA", "en-GB"}
 RTL = {"ar-SA", "he", "ur-PK"}
 EMAIL = "mailto:daniele@duck.com"
 GITHUB = "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
-FIELDS = ("recordsTitle", "records", "exportsTitle", "exports", "deviceBackup", "retentionTitle",
+FIELDS = ("recordsTitle", "records", "watch", "exportsTitle", "exports", "deviceBackup", "retentionTitle",
           "retention", "removal", "contact", "precautions", "siteTitle", "site", "changesTitle", "changes")
 
 
@@ -27,8 +27,8 @@ def content(text, labels):
     contact = f' <a href="{EMAIL}" dir="ltr">daniele@duck.com</a>'
     statement = f' <a href="{GITHUB}">GitHub · {escape(labels["privacy"])}</a>'
     return "\n".join((
-        '<p>Daniele Zanni · <time datetime="2026-11-13">2026-11-13</time></p>',
-        h("recordsTitle"), p("records"),
+        '<p>Daniele Zanni · <time datetime="2026-12-26">2026-12-26</time></p>',
+        h("recordsTitle"), p("records"), p("watch"),
         h("exportsTitle"), p("exports"), p("deviceBackup"),
         h("retentionTitle"), p("retention"), p("removal"),
         f'<h2>{escape(labels["contact"])}</h2>', p("contact", contact), p("precautions"),
