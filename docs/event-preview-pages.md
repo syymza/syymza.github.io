@@ -1,18 +1,15 @@
 # Event browser previews
 
-Five isolated static pages use the accepted original concept illustrations and benefit-led titles. Existing portfolio, support and privacy content remains unchanged.
+Two isolated static pages use the accepted original concept illustrations and benefit-led titles. Existing portfolio, support and privacy content remains unchanged.
 
-- [Done & Dated](../events/done-and-dated/index.html)
 - [Dimensions Planner](../events/dimensions-planner/index.html)
 - [Spin Sprout](../events/spin-sprout/index.html)
-- [WalkLedger](../events/walk-ledger/index.html)
-- [Note Porch](../events/note-porch/index.html)
 
 Each page distinguishes its app's purpose from an event still in preparation. No release date, store availability, Duo compatibility or fold behavior is claimed. No download button or guessed app URL is included. Support and privacy links use the current published routes; Dimensions Planner retains its separate project-site routes.
 
 ## Deep-link boundary
 
-These are browser information pages, not verified app deep links. They must not be entered into App Store Connect as functioning event destinations on the strength of this website change. Universal links still require a verified app identifier in an AASA file, associated-domain entitlement, relevant app routing, a released build, and cold/warm/first-install tests. No association file, app entitlement, scheme redirect, app code or App Store event is changed here. WalkLedger's submitted package remains untouched.
+These are browser information pages, not verified app deep links. They must not be entered into App Store Connect as functioning event destinations on the strength of this website change. Universal links still require a verified app identifier in an AASA file, associated-domain entitlement, relevant app routing, a released build, and cold/warm/first-install tests. No association file, app entitlement, scheme redirect, app code or App Store event is changed here.
 
 ## Validation
 
@@ -28,4 +25,4 @@ Browser QA is incomplete: headless Chromium cannot start in this execution envir
 
 ## Publication
 
-This change remains draft until browser review and maintainer approval under [CONTRIBUTING.md](../CONTRIBUTING.md). CI is not approval. After an approved merge, verify the GitHub Pages deployment for the exact merged commit and HTTP responses for all five `/events/<app>/` routes. A branch or PR alone is not a live deployment.
+This change remains draft until browser review and maintainer approval under [CONTRIBUTING.md](../CONTRIBUTING.md). CI is not approval. After an approved merge, verify the GitHub Pages deployment for the exact merged commit and HTTP responses for both `/events/<app>/` routes. A branch or PR alone is not a live deployment.

@@ -3,7 +3,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlparse
 root = Path(__file__).resolve().parents[1]
-slugs = ['done-and-dated', 'dimensions-planner', 'spin-sprout', 'walk-ledger', 'note-porch']
+slugs = ['dimensions-planner', 'spin-sprout']
 class Page(HTMLParser):
     def __init__(self):
         super().__init__(); self.refs = []; self.ids = []; self.scripts = 0
@@ -25,4 +25,4 @@ for slug in slugs:
         if not url.path: continue
         target = root / url.path.lstrip('/') if url.path.startswith('/') else path.parent / url.path
         assert target.exists(), (slug, ref)
-print('PASS: five event previews; local links, artwork, headings, language and no scripts')
+print('PASS: two event previews; local links, artwork, headings, language and no scripts')
