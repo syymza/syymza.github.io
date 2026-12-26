@@ -16,6 +16,7 @@ GITHUB = "https://docs.github.com/en/site-policy/privacy-policies/github-general
 FIELDS = ("device", "photos", "fileProviders", "notifications", "recovery", "cleanup",
           "contact", "siteTitle", "site", "changesTitle", "changes",
           "icloud", "icloudRestore", "calendarImport", "scan", "carPhoto", "report")
+SYNC_FIELDS = {"version", "data", "settings", "availability", "backups", "previousVersion", "notifications"}
 
 
 def localized_copy(copy, app, label, sync):
@@ -29,7 +30,8 @@ def localized_copy(copy, app, label, sync):
     github = f' <a href="{GITHUB}">GitHub · {escape(label["privacy"])}</a>'
     return "\n".join((
         '<p class="muted">Daniele Zanni · <time datetime="2026-12-26">2026-12-26</time></p>',
-        section(sync["version"], paragraph(sync["data"]), paragraph(sync["settings"]), paragraph(sync["backups"])),
+        section(sync["version"], paragraph(sync["data"]), paragraph(sync["settings"]),
+                paragraph(sync["availability"]), paragraph(sync["backups"])),
         section(app["storageTitle"], paragraph(app["local"]), paragraph(copy["icloudRestore"]), paragraph(copy["calendarImport"])),
         section(sync["previousVersion"], paragraph(copy["device"]), paragraph(copy["icloud"]),
                 paragraph(copy["notifications"])),
@@ -81,7 +83,10 @@ def build(*, check=False):
         raise ValueError("All 50 Motoring Shelf policy locales must be present.")
     if any(set(row) != set(FIELDS) or not all(row.values()) for row in rows.values()):
         raise ValueError("Missing Motoring Shelf privacy wording.")
-    if sync.keys() != rows.keys() or any(not all(row.values()) for row in sync.values()):
+    if sync.keys() != rows.keys() or any(
+        row.keys() != SYNC_FIELDS or not all(isinstance(text, str) and text.strip() for text in row.values())
+        for row in sync.values()
+    ):
         raise ValueError("Missing Motoring iCloud sync privacy copy.")
     entry = DIRECTORY / "privacy.html"
     root = replace_generated(entry.read_text(encoding="utf-8"), "privacy alternates",
