@@ -41,7 +41,7 @@ For layout changes, check narrow and wide viewports, short and landscape windows
 
 ## Source guide
 
-The [app support and privacy pages](docs/app-support-pages.md) are separate static pages under `done-and-dated/`, `spin-sprout/`, `walk-ledger/` and `note-porch/`. They do not change the portfolio homepage. Run `python3 scripts/check-app-support.py` when editing them.
+The [app support and privacy pages](docs/app-support-pages.md) are separate static pages under `spin-sprout/`, `minuteloom/` and `motoring-shelf/`. They do not change the portfolio homepage. Run `python3 scripts/check-app-support.py` when editing them.
 
 | File | Responsibility |
 | --- | --- |
