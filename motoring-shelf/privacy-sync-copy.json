@@ -1,0 +1,370 @@
+{
+  "ar-SA": {
+    "version": "بدءًا من Motoring 1.5",
+    "settings": "تكون مزامنة iCloud قيد التشغيل افتراضيًا. يمكنك إيقافها في الإعدادات. تتم مزامنة التعديلات وعمليات الحذف مع الأجهزة الأخرى التي تستخدم حساب Apple نفسه.",
+    "backups": "يحفظ كل جهاز نسخته الاحتياطية اليومية الخاصة في iCloud Drive ويحتفظ بأحدث 14 نسخة مؤرخة له. تظل النسخ الاحتياطية السابقة متاحة. تؤدي استعادة نسخة احتياطية إلى إيقاف المزامنة مؤقتًا إلى أن تؤكد رغبتك في استئنافها.",
+    "previousVersion": "قبل Motoring 1.5",
+    "notifications": "يعرض نظام الإشعارات المحلية من Apple تذكيرات الصيانة. وقد تستخدم Apple أيضًا إشعارات صامتة لدعم مزامنة iCloud.",
+    "data": "تُحفظ سجلاتك وإيصالاتك على هذا الجهاز أولاً. عند تشغيل مزامنة iCloud، يستخدم Motoring قاعدة بيانات iCloud الخاصة بك لمشاركة التغييرات مع أجهزتك التي تستخدم الحساب نفسه. نُسخ iCloud Drive الاحتياطية ملفات منفصلة مخصصة للاسترداد."
+  },
+  "bn-BD": {
+    "version": "Motoring 1.5 থেকে",
+    "settings": "iCloud সিঙ্ক ডিফল্টভাবে চালু থাকে। সেটিংস থেকে এটি বন্ধ করতে পারেন। রেকর্ড সম্পাদনা বা মুছে ফেললে সেই পরিবর্তন একই Apple অ্যাকাউন্টে সাইন ইন করা অন্য ডিভাইসগুলোতে সিঙ্ক হয়।",
+    "backups": "প্রতিটি ডিভাইস iCloud Drive-এ নিজস্ব দৈনিক ব্যাকআপ সেভ করে এবং তারিখসহ তার সর্বশেষ 14টি কপি রাখে। আগের ব্যাকআপগুলো উপলভ্য থাকে। ব্যাকআপ পুনরুদ্ধার করলে সিঙ্ক সাময়িকভাবে বন্ধ থাকে, যতক্ষণ না আপনি সিঙ্ক আবার চালু করার বিষয়টি নিশ্চিত করেন।",
+    "previousVersion": "Motoring 1.5-এর আগে",
+    "notifications": "Apple-এর লোকাল নোটিফিকেশন সিস্টেম সার্ভিসের রিমাইন্ডার দেখায়। iCloud সিঙ্কে সহায়তা করতে Apple সাইলেন্ট নোটিফিকেশনও ব্যবহার করতে পারে।",
+    "data": "আপনার রেকর্ড ও রসিদ প্রথমে এই ডিভাইসে সেভ হয়। iCloud সিঙ্ক চালু থাকলে Motoring আপনার ব্যক্তিগত iCloud ডেটাবেস ব্যবহার করে একই অ্যাকাউন্টের ডিভাইসগুলোর সঙ্গে পরিবর্তন শেয়ার করে। iCloud Drive-এর ব্যাকআপ পুনরুদ্ধারের জন্য আলাদা ফাইল।"
+  },
+  "ca": {
+    "version": "A partir de Motoring 1.5",
+    "settings": "La sincronització amb iCloud està activada per defecte. Pots desactivar-la a Configuració. Els canvis i les supressions se sincronitzen amb els altres dispositius que utilitzen el mateix compte d’Apple.",
+    "backups": "Cada dispositiu desa la seva pròpia còpia de seguretat diària a iCloud Drive i conserva les 14 còpies amb data més recents. Les còpies de seguretat anteriors continuen disponibles. Si restaures una còpia de seguretat, la sincronització es posa en pausa fins que confirmis que la vols reprendre.",
+    "previousVersion": "Abans de Motoring 1.5",
+    "notifications": "Els recordatoris de manteniment es mostren mitjançant el sistema de notificacions locals d’Apple. Apple també pot utilitzar notificacions silencioses per facilitar la sincronització amb iCloud.",
+    "data": "Els registres i els justificants es desen primer en aquest dispositiu. Si la sincronització amb iCloud està activada, Motoring utilitza la teva base de dades privada d’iCloud per compartir els canvis amb els dispositius que fan servir el mateix compte. Les còpies de seguretat d’iCloud Drive són fitxers de recuperació separats."
+  },
+  "cs": {
+    "version": "Od verze Motoring 1.5",
+    "settings": "Synchronizace přes iCloud je ve výchozím nastavení zapnutá. Můžete ji vypnout v Nastavení. Úpravy a odstranění záznamů se synchronizují s ostatními zařízeními, která používají stejný účet Apple.",
+    "backups": "Každé zařízení ukládá na iCloud Drive vlastní denní zálohu a uchovává si 14 nejnovějších kopií s datem. Dřívější zálohy zůstávají dostupné. Po obnovení zálohy se synchronizace pozastaví, dokud nepotvrdíte, že v ní chcete pokračovat.",
+    "previousVersion": "Před verzí Motoring 1.5",
+    "notifications": "Připomínky servisu zobrazuje místní systém oznámení Apple. K podpoře synchronizace přes iCloud může Apple používat i tichá oznámení.",
+    "data": "Záznamy a účtenky se nejprve ukládají na toto zařízení. Při zapnuté synchronizaci přes iCloud používá Motoring vaši soukromou databázi na iCloudu ke sdílení změn se zařízeními, která používají stejný účet. Zálohy na iCloud Drivu jsou samostatné soubory pro obnovu."
+  },
+  "da": {
+    "version": "Fra og med Motoring 1.5",
+    "settings": "iCloud-synkronisering er slået til som standard. Du kan slå den fra i Indstillinger. Redigeringer og sletninger synkroniseres med andre enheder på samme Apple-konto.",
+    "backups": "Hver enhed gemmer sin egen daglige sikkerhedskopi i iCloud Drive og beholder de 14 seneste daterede kopier. Tidligere sikkerhedskopier er fortsat tilgængelige. Når du gendanner en sikkerhedskopi, sættes synkroniseringen på pause, indtil du bekræfter, at du vil genoptage den.",
+    "previousVersion": "Før Motoring 1.5",
+    "notifications": "Servicepåmindelser vises via Apples lokale notifikationssystem. Apple kan også bruge lydløse notifikationer til at understøtte iCloud-synkronisering.",
+    "data": "Dine poster og kvitteringer gemmes først på denne enhed. Når iCloud-synkronisering er slået til, bruger Motoring din private iCloud-database til at dele ændringer med dine enheder på samme konto. Sikkerhedskopier i iCloud Drive er separate gendannelsesfiler."
+  },
+  "de-DE": {
+    "version": "Ab Motoring 1.5",
+    "settings": "Die iCloud-Synchronisierung ist standardmäßig aktiviert. Du kannst sie in den Einstellungen deaktivieren. Änderungen und Löschungen werden mit anderen Geräten synchronisiert, die denselben Apple Account verwenden.",
+    "backups": "Jedes Gerät speichert täglich eine eigene Sicherung in iCloud Drive und behält die 14 neuesten datierten Kopien. Frühere Sicherungen bleiben verfügbar. Wenn du eine Sicherung wiederherstellst, wird die Synchronisierung angehalten, bis du bestätigst, dass du sie fortsetzen möchtest.",
+    "previousVersion": "Vor Motoring 1.5",
+    "notifications": "Wartungserinnerungen werden über das lokale Mitteilungssystem von Apple angezeigt. Apple kann auch stille Mitteilungen zur Unterstützung der iCloud-Synchronisierung verwenden.",
+    "data": "Deine Einträge und Belege werden zuerst auf diesem Gerät gespeichert. Wenn die iCloud-Synchronisierung aktiviert ist, gleicht Motoring Änderungen über deine private iCloud-Datenbank mit den Geräten ab, die denselben Account verwenden. Sicherungen in iCloud Drive sind separate Wiederherstellungsdateien."
+  },
+  "el": {
+    "version": "Από το Motoring 1.5",
+    "settings": "Ο συγχρονισμός μέσω iCloud είναι ενεργοποιημένος από προεπιλογή. Μπορείτε να τον απενεργοποιήσετε στις Ρυθμίσεις. Οι αλλαγές και οι διαγραφές συγχρονίζονται με άλλες συσκευές που χρησιμοποιούν τον ίδιο λογαριασμό Apple.",
+    "backups": "Κάθε συσκευή αποθηκεύει το δικό της ημερήσιο αντίγραφο ασφαλείας στο iCloud Drive και διατηρεί τα 14 πιο πρόσφατα χρονολογημένα αντίγραφά της. Τα παλαιότερα αντίγραφα ασφαλείας παραμένουν διαθέσιμα. Η επαναφορά αντιγράφου ασφαλείας θέτει τον συγχρονισμό σε παύση μέχρι να επιβεβαιώσετε ότι θέλετε να τον συνεχίσετε.",
+    "previousVersion": "Πριν από το Motoring 1.5",
+    "notifications": "Οι υπενθυμίσεις συντήρησης εμφανίζονται μέσω του συστήματος τοπικών γνωστοποιήσεων της Apple. Η Apple μπορεί επίσης να χρησιμοποιεί αθόρυβες γνωστοποιήσεις για την υποστήριξη του συγχρονισμού μέσω iCloud.",
+    "data": "Οι καταχωρίσεις και οι αποδείξεις σας αποθηκεύονται πρώτα σε αυτή τη συσκευή. Όταν ο συγχρονισμός μέσω iCloud είναι ενεργός, το Motoring χρησιμοποιεί την ιδιωτική βάση δεδομένων σας στο iCloud για να κάνει τις αλλαγές διαθέσιμες στις συσκευές σας που χρησιμοποιούν τον ίδιο λογαριασμό. Τα αντίγραφα ασφαλείας στο iCloud Drive είναι ξεχωριστά αρχεία ανάκτησης."
+  },
+  "es-ES": {
+    "version": "A partir de Motoring 1.5",
+    "settings": "La sincronización con iCloud está activada por defecto. Puedes desactivarla en Ajustes. Las modificaciones y las eliminaciones se sincronizan con los demás dispositivos que usan la misma cuenta de Apple.",
+    "backups": "Cada dispositivo guarda su propia copia de seguridad diaria en iCloud Drive y conserva sus 14 copias fechadas más recientes. Las copias de seguridad anteriores siguen disponibles. Al restaurar una copia de seguridad, la sincronización se pone en pausa hasta que confirmes que quieres reanudarla.",
+    "previousVersion": "Antes de Motoring 1.5",
+    "notifications": "Los recordatorios de mantenimiento se muestran a través del sistema de notificaciones locales de Apple. Apple también puede usar notificaciones silenciosas para facilitar la sincronización con iCloud.",
+    "data": "Tus registros y comprobantes se guardan primero en este dispositivo. Si la sincronización con iCloud está activada, Motoring usa tu base de datos privada de iCloud para compartir los cambios con tus dispositivos vinculados a la misma cuenta. Las copias de seguridad de iCloud Drive son archivos de recuperación independientes."
+  },
+  "es-MX": {
+    "version": "A partir de Motoring 1.5",
+    "settings": "La sincronización con iCloud está activada de forma predeterminada. Puedes desactivarla en Configuración. Las ediciones y las eliminaciones se sincronizan con los otros dispositivos que usan la misma cuenta de Apple.",
+    "backups": "Cada dispositivo guarda su propia copia de seguridad diaria en iCloud Drive y conserva sus 14 copias con fecha más recientes. Las copias de seguridad anteriores siguen disponibles. Si restauras una copia de seguridad, la sincronización queda en pausa hasta que confirmes que quieres reanudarla.",
+    "previousVersion": "Antes de Motoring 1.5",
+    "notifications": "Los recordatorios de mantenimiento se muestran mediante el sistema de notificaciones locales de Apple. Apple también puede usar notificaciones silenciosas para facilitar la sincronización con iCloud.",
+    "data": "Tus registros y comprobantes se guardan primero en este dispositivo. Si la sincronización con iCloud está activada, Motoring usa tu base de datos privada de iCloud para compartir los cambios con tus dispositivos vinculados a la misma cuenta. Las copias de seguridad de iCloud Drive son archivos de recuperación independientes."
+  },
+  "fi": {
+    "version": "Motoring 1.5:stä alkaen",
+    "settings": "iCloud-synkronointi on oletuksena käytössä. Voit poistaa sen käytöstä asetuksissa. Muokkaukset ja poistot synkronoidaan muille samaa Apple-tiliä käyttäville laitteille.",
+    "backups": "Kukin laite tallentaa päivittäin oman varmuuskopionsa iCloud Driveen ja säilyttää 14 uusinta päivättyä kopiotaan. Aiemmat varmuuskopiot pysyvät saatavilla. Varmuuskopion palauttaminen keskeyttää synkronoinnin, kunnes vahvistat, että haluat jatkaa sitä.",
+    "previousVersion": "Ennen Motoring 1.5:tä",
+    "notifications": "Huoltomuistutukset näytetään Applen paikallisen ilmoitusjärjestelmän kautta. Apple voi myös käyttää hiljaisia ilmoituksia iCloud-synkronoinnin tukena.",
+    "data": "Merkintäsi ja kuittisi tallennetaan ensin tälle laitteelle. Kun iCloud-synkronointi on käytössä, Motoring jakaa muutokset yksityisen iCloud-tietokantasi kautta muille samaa tiliä käyttäville laitteillesi. iCloud Drive -varmuuskopiot ovat erillisiä palautustiedostoja."
+  },
+  "fr-CA": {
+    "version": "À partir de Motoring 1.5",
+    "settings": "La synchronisation iCloud est activée par défaut. Vous pouvez la désactiver dans les Réglages. Les modifications et les suppressions sont synchronisées avec les autres appareils connectés au même compte Apple.",
+    "backups": "Chaque appareil enregistre sa propre sauvegarde quotidienne dans iCloud Drive et conserve ses 14 copies datées les plus récentes. Les sauvegardes précédentes demeurent accessibles. La restauration d’une sauvegarde met la synchronisation en pause jusqu’à ce que vous confirmiez vouloir la reprendre.",
+    "previousVersion": "Avant Motoring 1.5",
+    "notifications": "Les rappels d’entretien s’affichent à l’aide du système de notifications locales d’Apple. Apple peut aussi utiliser des notifications silencieuses pour faciliter la synchronisation iCloud.",
+    "data": "Vos entrées et vos reçus sont d’abord enregistrés sur cet appareil. Lorsque la synchronisation iCloud est activée, Motoring utilise votre base de données iCloud privée pour partager les modifications avec vos appareils connectés au même compte. Les sauvegardes sur iCloud Drive sont des fichiers de récupération distincts."
+  },
+  "fr-FR": {
+    "version": "À partir de Motoring 1.5",
+    "settings": "La synchronisation iCloud est activée par défaut. Vous pouvez la désactiver dans les Réglages. Les modifications et les suppressions sont synchronisées avec les autres appareils connectés au même compte Apple.",
+    "backups": "Chaque appareil enregistre sa propre sauvegarde quotidienne dans iCloud Drive et conserve ses 14 copies datées les plus récentes. Les sauvegardes antérieures restent disponibles. La restauration d’une sauvegarde met la synchronisation en pause jusqu’à ce que vous confirmiez que vous souhaitez la reprendre.",
+    "previousVersion": "Avant Motoring 1.5",
+    "notifications": "Les rappels d’entretien sont affichés par le système de notifications locales d’Apple. Apple peut également utiliser des notifications silencieuses pour faciliter la synchronisation iCloud.",
+    "data": "Vos entrées et vos justificatifs sont d’abord enregistrés sur cet appareil. Lorsque la synchronisation iCloud est activée, Motoring utilise votre base de données iCloud privée pour partager les modifications avec vos appareils connectés au même compte. Les sauvegardes sur iCloud Drive sont des fichiers de récupération distincts."
+  },
+  "gu-IN": {
+    "version": "Motoring 1.5થી",
+    "settings": "iCloud સિંક ડિફૉલ્ટ રૂપે ચાલુ હોય છે. તમે સેટિંગ્સમાં તેને બંધ કરી શકો છો. સંપાદનો અને કાઢી નાખવાના ફેરફારો એ જ Apple એકાઉન્ટ વાપરતા અન્ય ઉપકરણો પર સિંક થાય છે.",
+    "backups": "દરેક ઉપકરણ iCloud Driveમાં પોતાનું દૈનિક બૅકઅપ સાચવે છે અને તારીખવાળી તેની સૌથી તાજેતરની 14 નકલો રાખે છે. પહેલાંનાં બૅકઅપ ઉપલબ્ધ રહે છે. બૅકઅપ પુનઃસ્થાપિત કરવાથી સિંક થોભે છે અને તમે તેને ફરી શરૂ કરવા માંગો છો તેની પુષ્ટિ કરો ત્યારે જ તે ફરી શરૂ થાય છે.",
+    "previousVersion": "Motoring 1.5 પહેલાં",
+    "notifications": "સર્વિસનાં રિમાઇન્ડર Appleની સ્થાનિક સૂચના સિસ્ટમ દ્વારા દેખાડવામાં આવે છે. iCloud સિંકને ટેકો આપવા Apple સાઇલન્ટ સૂચનાઓનો પણ ઉપયોગ કરી શકે છે.",
+    "data": "તમારા રેકોર્ડ અને રસીદો પહેલાં આ ઉપકરણ પર સાચવવામાં આવે છે. iCloud સિંક ચાલુ હોય ત્યારે Motoring તમારા ખાનગી iCloud ડેટાબેઝનો ઉપયોગ કરીને એ જ એકાઉન્ટવાળા તમારા ઉપકરણો સાથે ફેરફારો શેર કરે છે. iCloud Driveનાં બૅકઅપ પુનઃપ્રાપ્તિ માટેની અલગ ફાઇલો છે."
+  },
+  "he": {
+    "version": "החל מגרסה 1.5 של Motoring",
+    "settings": "סנכרון iCloud מופעל כברירת מחדל. אפשר לכבות אותו בהגדרות. עריכות ומחיקות מסתנכרנות עם מכשירים אחרים שמחוברים לאותו חשבון Apple.",
+    "backups": "כל מכשיר שומר גיבוי יומי משלו ב-iCloud Drive ומחזיק את 14 העותקים האחרונים שלו הנושאים תאריך. גיבויים קודמים נשארים זמינים. שחזור גיבוי משהה את הסנכרון עד לאישור שברצונך לחדש אותו.",
+    "previousVersion": "לפני גרסה 1.5 של Motoring",
+    "notifications": "תזכורות לטיפולים מוצגות באמצעות מערכת העדכונים המקומיים של Apple. ‏Apple עשויה להשתמש גם בעדכונים שקטים כדי לתמוך בסנכרון iCloud.",
+    "data": "הרשומות והקבלות שלך נשמרות קודם במכשיר הזה. כשסנכרון iCloud פועל, Motoring משתמש במסד הנתונים הפרטי שלך ב-iCloud כדי לשתף שינויים עם המכשירים שלך שמחוברים לאותו חשבון. גיבויי iCloud Drive הם קבצים נפרדים המיועדים לשחזור."
+  },
+  "hi": {
+    "version": "Motoring 1.5 से",
+    "settings": "iCloud सिंक डिफ़ॉल्ट रूप से चालू रहता है। आप इसे सेटिंग्ज़ में बंद कर सकते हैं। किसी रिकॉर्ड में बदलाव करने या उसे हटाने पर वह बदलाव उसी Apple खाते से जुड़े अन्य डिवाइसों पर सिंक होता है।",
+    "backups": "हर डिवाइस iCloud Drive में अपना अलग दैनिक बैकअप सेव करता है और तारीख़ वाली अपनी सबसे हाल की 14 कॉपियाँ रखता है। पहले के बैकअप उपलब्ध रहते हैं। बैकअप बहाल करने पर सिंक तब तक रुका रहता है जब तक आप इसे फिर से शुरू करने की पुष्टि नहीं करते।",
+    "previousVersion": "Motoring 1.5 से पहले",
+    "notifications": "सर्विस रिमाइंडर Apple की लोकल नोटिफ़िकेशन प्रणाली से दिखाए जाते हैं। Apple iCloud सिंक में मदद के लिए साइलेंट नोटिफ़िकेशन भी इस्तेमाल कर सकता है।",
+    "data": "आपके रिकॉर्ड और रसीदें पहले इस डिवाइस पर सेव होती हैं। iCloud सिंक चालू होने पर Motoring आपके निजी iCloud डेटाबेस का इस्तेमाल करके बदलावों को उसी खाते वाले आपके डिवाइसों पर उपलब्ध कराता है। iCloud Drive के बैकअप पुनर्प्राप्ति के लिए अलग फ़ाइलें हैं।"
+  },
+  "hr": {
+    "version": "Od verzije Motoring 1.5",
+    "settings": "Sinkronizacija putem iClouda uključena je prema zadanim postavkama. Možete je isključiti u Postavkama. Izmjene i brisanja sinkroniziraju se s drugim uređajima koji koriste isti Apple račun.",
+    "backups": "Svaki uređaj svakodnevno sprema vlastitu sigurnosnu kopiju na iCloud Drive i čuva svojih 14 najnovijih kopija s datumom. Ranije sigurnosne kopije ostaju dostupne. Vraćanje sigurnosne kopije pauzira sinkronizaciju dok ne potvrdite da je želite nastaviti.",
+    "previousVersion": "Prije verzije Motoring 1.5",
+    "notifications": "Podsjetnici za servis prikazuju se putem Appleova sustava lokalnih obavijesti. Apple može koristiti i tihe obavijesti za podršku sinkronizaciji putem iClouda.",
+    "data": "Vaši se zapisi i računi prvo spremaju na ovaj uređaj. Kada je sinkronizacija putem iClouda uključena, Motoring koristi vašu privatnu bazu podataka na iCloudu kako bi promjene bile dostupne na uređajima koji koriste isti račun. Sigurnosne kopije na iCloud Driveu zasebne su datoteke za oporavak."
+  },
+  "hu": {
+    "version": "A Motoring 1.5-től",
+    "settings": "Az iCloud-szinkronizálás alapértelmezés szerint be van kapcsolva. A Beállításokban kikapcsolhatod. A szerkesztések és a törlések szinkronizálódnak a többi olyan eszközre, amely ugyanazt az Apple-fiókot használja.",
+    "backups": "Minden eszköz naponta saját biztonsági másolatot ment az iCloud Drive-ra, és megőrzi a 14 legutóbbi, dátummal ellátott másolatát. A korábbi biztonsági másolatok továbbra is elérhetők. Biztonsági másolat visszaállításakor a szinkronizálás szünetel, amíg meg nem erősíted, hogy folytatni szeretnéd.",
+    "previousVersion": "A Motoring 1.5 előtt",
+    "notifications": "A szervizemlékeztetők az Apple helyi értesítési rendszerén keresztül jelennek meg. Az Apple néma értesítéseket is használhat az iCloud-szinkronizálás támogatására.",
+    "data": "A bejegyzések és a bizonylatok először ezen az eszközön lesznek mentve. Ha az iCloud-szinkronizálás be van kapcsolva, a Motoring a privát iCloud-adatbázisodat használja, hogy a módosítások az ugyanahhoz a fiókhoz tartozó eszközeiden is elérhetők legyenek. Az iCloud Drive-on tárolt biztonsági másolatok külön helyreállítási fájlok."
+  },
+  "id": {
+    "version": "Mulai Motoring 1.5",
+    "settings": "Sinkronisasi iCloud aktif secara default. Anda dapat menonaktifkannya di Pengaturan. Pengeditan dan penghapusan disinkronkan ke perangkat lain yang menggunakan Akun Apple yang sama.",
+    "backups": "Setiap perangkat menyimpan cadangan hariannya sendiri di iCloud Drive dan menyimpan 14 salinan terbaru yang bertanggal. Cadangan sebelumnya tetap tersedia. Pemulihan cadangan menjeda sinkronisasi hingga Anda mengonfirmasi bahwa Anda ingin melanjutkannya.",
+    "previousVersion": "Sebelum Motoring 1.5",
+    "notifications": "Pengingat servis ditampilkan oleh sistem pemberitahuan lokal Apple. Apple juga dapat menggunakan pemberitahuan senyap untuk mendukung sinkronisasi iCloud.",
+    "data": "Catatan dan tanda terima Anda disimpan di perangkat ini terlebih dahulu. Saat sinkronisasi iCloud aktif, Motoring menggunakan basis data iCloud pribadi Anda untuk membagikan perubahan ke perangkat Anda dengan akun yang sama. Cadangan iCloud Drive adalah file pemulihan yang terpisah."
+  },
+  "it": {
+    "version": "Da Motoring 1.5",
+    "settings": "La sincronizzazione con iCloud è attiva di default. Puoi disattivarla in Impostazioni. Le modifiche e le eliminazioni vengono sincronizzate con gli altri dispositivi che usano lo stesso Apple Account.",
+    "backups": "Ogni dispositivo salva un proprio backup giornaliero su iCloud Drive e conserva le sue 14 copie datate più recenti. I backup precedenti restano disponibili. Il ripristino di un backup mette in pausa la sincronizzazione finché non confermi di volerla riprendere.",
+    "previousVersion": "Prima di Motoring 1.5",
+    "notifications": "I promemoria di manutenzione vengono mostrati dal sistema di notifiche locali di Apple. Apple può anche usare notifiche silenziose per supportare la sincronizzazione con iCloud.",
+    "data": "Le tue registrazioni e ricevute vengono salvate prima su questo dispositivo. Quando la sincronizzazione con iCloud è attiva, Motoring usa il tuo database iCloud privato per condividere le modifiche con i dispositivi su cui usi lo stesso account. I backup su iCloud Drive sono file di recupero separati."
+  },
+  "ja": {
+    "version": "Motoring 1.5以降",
+    "settings": "iCloud同期はデフォルトでオンです。「設定」でオフにできます。編集や削除は、同じApple Accountでサインインしているほかのデバイスにも同期されます。",
+    "backups": "デバイスごとに毎日のバックアップがiCloud Driveに保存され、日付付きの最新14件が保持されます。それ以前に作成されたバックアップも引き続き利用できます。バックアップを復元すると、再開を確認するまで同期が一時停止されます。",
+    "previousVersion": "Motoring 1.5より前",
+    "notifications": "整備リマインダーはAppleのローカル通知システムによって表示されます。iCloud同期をサポートするため、Appleがサイレント通知を使用する場合もあります。",
+    "data": "記録と領収書はまず、このデバイスに保存されます。iCloud同期がオンの場合、Motoringはユーザー専用のiCloudデータベースを使い、同じアカウントのデバイス間で変更内容を同期します。iCloud Driveのバックアップは、これとは別の復元用ファイルです。"
+  },
+  "kn-IN": {
+    "version": "Motoring 1.5ರಿಂದ",
+    "settings": "iCloud ಸಿಂಕ್ ಡೀಫಾಲ್ಟ್ ಆಗಿ ಆನ್ ಇರುತ್ತದೆ. ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅದನ್ನು ಆಫ್ ಮಾಡಬಹುದು. ಸಂಪಾದನೆಗಳು ಮತ್ತು ಅಳಿಸುವಿಕೆಗಳು ಅದೇ Apple ಖಾತೆಯನ್ನು ಬಳಸುವ ಇತರ ಸಾಧನಗಳಿಗೆ ಸಿಂಕ್ ಆಗುತ್ತವೆ.",
+    "backups": "ಪ್ರತಿ ಸಾಧನವು ತನ್ನದೇ ದೈನಂದಿನ ಬ್ಯಾಕಪ್ ಅನ್ನು iCloud Drive‌ನಲ್ಲಿ ಉಳಿಸುತ್ತದೆ ಮತ್ತು ದಿನಾಂಕವಿರುವ ತನ್ನ ಇತ್ತೀಚಿನ 14 ಪ್ರತಿಗಳನ್ನು ಇಟ್ಟುಕೊಳ್ಳುತ್ತದೆ. ಹಿಂದಿನ ಬ್ಯಾಕಪ್‌ಗಳು ಲಭ್ಯವಿರುತ್ತವೆ. ಬ್ಯಾಕಪ್ ಮರುಸ್ಥಾಪಿಸಿದರೆ, ಸಿಂಕ್ ಪುನರಾರಂಭಿಸಲು ನೀವು ದೃಢಪಡಿಸುವವರೆಗೆ ಅದು ತಾತ್ಕಾಲಿಕವಾಗಿ ನಿಲ್ಲುತ್ತದೆ.",
+    "previousVersion": "Motoring 1.5ಕ್ಕೆ ಮೊದಲು",
+    "notifications": "ಸರ್ವಿಸ್ ರಿಮೈಂಡರ್‌ಗಳನ್ನು Apple‌ನ ಸ್ಥಳೀಯ ಅಧಿಸೂಚನೆ ವ್ಯವಸ್ಥೆ ತೋರಿಸುತ್ತದೆ. iCloud ಸಿಂಕ್‌ಗೆ ಬೆಂಬಲ ನೀಡಲು Apple ಸದ್ದು ಮಾಡದ ಅಧಿಸೂಚನೆಗಳನ್ನೂ ಬಳಸಬಹುದು.",
+    "data": "ನಿಮ್ಮ ದಾಖಲೆಗಳು ಮತ್ತು ರಸೀದಿಗಳನ್ನು ಮೊದಲು ಈ ಸಾಧನದಲ್ಲಿ ಉಳಿಸಲಾಗುತ್ತದೆ. iCloud ಸಿಂಕ್ ಆನ್ ಆಗಿದ್ದರೆ, Motoring ನಿಮ್ಮ ಖಾಸಗಿ iCloud ಡೇಟಾಬೇಸ್ ಬಳಸಿ ಅದೇ ಖಾತೆಯಲ್ಲಿರುವ ನಿಮ್ಮ ಸಾಧನಗಳೊಂದಿಗೆ ಬದಲಾವಣೆಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತದೆ. iCloud Drive ಬ್ಯಾಕಪ್‌ಗಳು ಮರುಪಡೆಯಲು ಬಳಸುವ ಪ್ರತ್ಯೇಕ ಫೈಲ್‌ಗಳಾಗಿವೆ."
+  },
+  "ko": {
+    "version": "Motoring 1.5부터",
+    "settings": "iCloud 동기화는 기본적으로 켜져 있습니다. 설정에서 끌 수 있습니다. 편집 및 삭제 내역은 같은 Apple 계정을 사용하는 다른 기기에 동기화됩니다.",
+    "backups": "각 기기는 매일 자체 백업을 iCloud Drive에 저장하고 날짜가 표시된 최신 사본 14개를 보관합니다. 이전 백업도 계속 이용할 수 있습니다. 백업을 복원하면 동기화를 재개하겠다고 확인할 때까지 동기화가 일시 정지됩니다.",
+    "previousVersion": "Motoring 1.5 이전",
+    "notifications": "정비 미리 알림은 Apple의 로컬 알림 시스템을 통해 표시됩니다. Apple은 iCloud 동기화를 지원하기 위해 무음 알림을 사용할 수도 있습니다.",
+    "data": "기록과 영수증은 먼저 이 기기에 저장됩니다. iCloud 동기화가 켜져 있으면 Motoring은 사용자의 비공개 iCloud 데이터베이스를 사용해 같은 계정을 사용하는 기기 간에 변경 사항을 공유합니다. iCloud Drive 백업은 별도의 복구 파일입니다."
+  },
+  "ml-IN": {
+    "version": "Motoring 1.5 മുതൽ",
+    "settings": "iCloud സമന്വയം ഡിഫോൾട്ടായി ഓണാണ്. ക്രമീകരണങ്ങളിൽ അത് ഓഫാക്കാം. തിരുത്തലുകളും നീക്കംചെയ്യലുകളും ഒരേ Apple അക്കൗണ്ട് ഉപയോഗിക്കുന്ന മറ്റ് ഉപകരണങ്ങളിലേക്ക് സമന്വയിപ്പിക്കപ്പെടും.",
+    "backups": "ഓരോ ഉപകരണവും സ്വന്തം പ്രതിദിന ബാക്കപ്പ് iCloud Drive-ൽ സൂക്ഷിക്കുകയും തീയതി രേഖപ്പെടുത്തിയ ഏറ്റവും പുതിയ 14 പകർപ്പുകൾ നിലനിർത്തുകയും ചെയ്യുന്നു. നേരത്തേ എടുത്ത ബാക്കപ്പുകൾ തുടർന്നും ലഭ്യമാണ്. ബാക്കപ്പ് പുനഃസ്ഥാപിക്കുമ്പോൾ, വീണ്ടും തുടങ്ങണമെന്ന് നിങ്ങൾ സ്ഥിരീകരിക്കുന്നതുവരെ സമന്വയം താൽക്കാലികമായി നിർത്തും.",
+    "previousVersion": "Motoring 1.5-ന് മുൻപ്",
+    "notifications": "Apple-ന്റെ പ്രാദേശിക അറിയിപ്പ് സംവിധാനം സർവീസ് ഓർമപ്പെടുത്തലുകൾ പ്രദർശിപ്പിക്കുന്നു. iCloud സമന്വയത്തെ പിന്തുണയ്ക്കാൻ Apple ശബ്‌ദമില്ലാത്ത അറിയിപ്പുകളും ഉപയോഗിച്ചേക്കാം.",
+    "data": "നിങ്ങളുടെ രേഖകളും രസീതുകളും ആദ്യം ഈ ഉപകരണത്തിൽ സൂക്ഷിക്കുന്നു. iCloud സമന്വയം ഓണായിരിക്കുമ്പോൾ ഒരേ അക്കൗണ്ടിലുള്ള നിങ്ങളുടെ ഉപകരണങ്ങളുമായി മാറ്റങ്ങൾ പങ്കിടാൻ Motoring നിങ്ങളുടെ സ്വകാര്യ iCloud ഡാറ്റാബേസ് ഉപയോഗിക്കുന്നു. iCloud Drive ബാക്കപ്പുകൾ പുനഃസ്ഥാപനത്തിനായുള്ള വേറിട്ട ഫയലുകളാണ്."
+  },
+  "mr-IN": {
+    "version": "Motoring 1.5 पासून",
+    "settings": "iCloud सिंक डीफॉल्टनुसार चालू असते. ते सेटिंग्जमध्ये बंद करता येते. संपादने आणि नोंदी हटवल्याचे बदल त्याच Apple खात्याशी जोडलेल्या इतर उपकरणांवर सिंक होतात.",
+    "backups": "प्रत्येक उपकरण iCloud Drive मध्ये स्वतःचा दैनिक बॅकअप सेव्ह करते आणि दिनांक असलेल्या स्वतःच्या सर्वात अलीकडच्या 14 प्रती जपून ठेवते. आधीचे बॅकअप उपलब्ध राहतात. बॅकअप पुनर्संचयित केल्यावर, तुम्ही सिंक पुन्हा सुरू करण्यास पुष्टी देईपर्यंत ते तात्पुरते थांबते.",
+    "previousVersion": "Motoring 1.5 च्या आधी",
+    "notifications": "सर्व्हिस रिमाइंडर Apple च्या स्थानिक नोटिफिकेशन प्रणालीद्वारे दाखवले जातात. iCloud सिंकला साहाय्य करण्यासाठी Apple सायलेंट नोटिफिकेशनही वापरू शकते.",
+    "data": "तुमच्या नोंदी आणि पावत्या आधी या उपकरणावर सेव्ह होतात. iCloud सिंक सुरू असल्यास Motoring तुमचा खासगी iCloud डेटाबेस वापरून बदल त्याच खात्यावरच्या तुमच्या उपकरणांवर उपलब्ध करून देते. iCloud Drive मधील बॅकअप या पुनर्प्राप्तीसाठी वेगळ्या फाइल्स आहेत."
+  },
+  "ms": {
+    "version": "Mulai Motoring 1.5",
+    "settings": "Penyegerakan iCloud dihidupkan secara lalai. Anda boleh mematikannya dalam Tetapan. Suntingan dan pemadaman disegerakkan kepada peranti lain yang menggunakan Akaun Apple yang sama.",
+    "backups": "Setiap peranti menyimpan sandaran hariannya sendiri dalam iCloud Drive dan mengekalkan 14 salinan bertarikh terkininya. Sandaran terdahulu kekal tersedia. Pemulihan sandaran menjeda penyegerakan sehingga anda mengesahkan bahawa anda ingin menyambungnya semula.",
+    "previousVersion": "Sebelum Motoring 1.5",
+    "notifications": "Peringatan servis dipaparkan oleh sistem pemberitahuan setempat Apple. Apple juga boleh menggunakan pemberitahuan senyap untuk menyokong penyegerakan iCloud.",
+    "data": "Rekod dan resit anda disimpan pada peranti ini terlebih dahulu. Apabila penyegerakan iCloud dihidupkan, Motoring menggunakan pangkalan data iCloud peribadi anda untuk berkongsi perubahan dengan peranti anda yang menggunakan akaun yang sama. Sandaran iCloud Drive ialah fail pemulihan yang berasingan."
+  },
+  "nl-NL": {
+    "version": "Vanaf Motoring 1.5",
+    "settings": "iCloud-synchronisatie is standaard ingeschakeld. Je kunt deze uitschakelen via Instellingen. Wijzigingen en verwijderingen worden gesynchroniseerd met andere apparaten die dezelfde Apple Account gebruiken.",
+    "backups": "Elk apparaat maakt dagelijks een eigen reservekopie in iCloud Drive en bewaart de 14 meest recente gedateerde kopieën. Eerdere reservekopieën blijven beschikbaar. Als je een reservekopie terugzet, wordt de synchronisatie gepauzeerd totdat je bevestigt dat je deze wilt hervatten.",
+    "previousVersion": "Vóór Motoring 1.5",
+    "notifications": "Onderhoudsherinneringen worden weergegeven door het lokale meldingensysteem van Apple. Apple kan ook stille meldingen gebruiken om iCloud-synchronisatie te ondersteunen.",
+    "data": "Je registraties en bonnen worden eerst op dit apparaat bewaard. Als iCloud-synchronisatie is ingeschakeld, gebruikt Motoring je privédatabase in iCloud om wijzigingen te delen met je apparaten die hetzelfde account gebruiken. Reservekopieën in iCloud Drive zijn aparte herstelbestanden."
+  },
+  "no": {
+    "version": "Fra og med Motoring 1.5",
+    "settings": "iCloud-synkronisering er slått på som standard. Du kan slå den av i Innstillinger. Endringer og slettinger synkroniseres med andre enheter på samme Apple-konto.",
+    "backups": "Hver enhet lagrer sin egen daglige sikkerhetskopi på iCloud Drive og beholder sine 14 nyeste daterte kopier. Tidligere sikkerhetskopier er fortsatt tilgjengelige. Når du gjenoppretter en sikkerhetskopi, settes synkroniseringen på pause til du bekrefter at du vil gjenoppta den.",
+    "previousVersion": "Før Motoring 1.5",
+    "notifications": "Servicepåminnelser vises via Apples lokale varslingssystem. Apple kan også bruke lydløse varsler for å støtte iCloud-synkronisering.",
+    "data": "Oppføringene og kvitteringene dine lagres på denne enheten først. Når iCloud-synkronisering er slått på, bruker Motoring den private iCloud-databasen din til å dele endringer med enhetene dine på samme konto. Sikkerhetskopier på iCloud Drive er separate gjenopprettingsfiler."
+  },
+  "or-IN": {
+    "version": "Motoring 1.5 ଠାରୁ",
+    "settings": "iCloud ସିଙ୍କ୍ ଡିଫଲ୍ଟ ଭାବରେ ଚାଲୁ ଥାଏ। ଆପଣ ସେଟିଂସ୍‌ରେ ଏହାକୁ ବନ୍ଦ କରିପାରିବେ। ସମ୍ପାଦନା ଏବଂ ରେକର୍ଡ ଡିଲିଟ୍ କରିବା ଭଳି ପରିବର୍ତ୍ତନ ସମାନ Apple ଆକାଉଣ୍ଟ୍ ବ୍ୟବହାର କରୁଥିବା ଅନ୍ୟ ଡିଭାଇସ୍‌ଗୁଡ଼ିକରେ ସିଙ୍କ୍ ହୁଏ।",
+    "backups": "ପ୍ରତ୍ୟେକ ଡିଭାଇସ୍ ନିଜର ଦୈନିକ ବ୍ୟାକଅପ୍ iCloud Driveରେ ସେଭ୍ କରେ ଏବଂ ତାରିଖ ଥିବା ସବୁଠୁ ନୂଆ 14ଟି କପି ରଖେ। ପୂର୍ବ ବ୍ୟାକଅପ୍‌ଗୁଡ଼ିକ ଉପଲବ୍ଧ ରହେ। ବ୍ୟାକଅପ୍ ପୁନରୁଦ୍ଧାର କଲେ ସିଙ୍କ୍ ସାମୟିକ ଭାବରେ ବନ୍ଦ ହୁଏ। ଆପଣ ପୁଣି ଚାଲୁ କରିବାକୁ ଚାହାନ୍ତି ବୋଲି ନିଶ୍ଚିତ କଲେ ଏହା ଆରମ୍ଭ ହୁଏ।",
+    "previousVersion": "Motoring 1.5 ପୂର୍ବରୁ",
+    "notifications": "Appleର ଲୋକାଲ୍ ନୋଟିଫିକେସନ୍ ବ୍ୟବସ୍ଥା ସର୍ଭିସ୍ ରିମାଇଣ୍ଡର୍ ଦେଖାଏ। iCloud ସିଙ୍କ୍‌କୁ ସହାୟତା କରିବା ପାଇଁ Apple ସାଇଲେଣ୍ଟ ନୋଟିଫିକେସନ୍ ମଧ୍ୟ ବ୍ୟବହାର କରିପାରେ।",
+    "data": "ଆପଣଙ୍କ ରେକର୍ଡ ଏବଂ ରସିଦ ପ୍ରଥମେ ଏହି ଡିଭାଇସ୍‌ରେ ସେଭ୍ ହୁଏ। iCloud ସିଙ୍କ୍ ଚାଲୁ ଥିଲେ Motoring ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ iCloud ଡାଟାବେସ୍ ବ୍ୟବହାର କରି ସମାନ ଆକାଉଣ୍ଟ ଥିବା ଡିଭାଇସ୍‌ଗୁଡ଼ିକରେ ପରିବର୍ତ୍ତନ ସେୟାର୍ କରେ। iCloud Drive ବ୍ୟାକ୍‌ଅପ୍ ପୁନରୁଦ୍ଧାର ପାଇଁ ଅଲଗା ଫାଇଲ୍।"
+  },
+  "pa-IN": {
+    "version": "Motoring 1.5 ਤੋਂ",
+    "settings": "iCloud ਸਿੰਕ ਮੂਲ ਰੂਪ ਵਿੱਚ ਚਾਲੂ ਹੁੰਦਾ ਹੈ। ਤੁਸੀਂ ਇਸ ਨੂੰ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਬੰਦ ਕਰ ਸਕਦੇ ਹੋ। ਸੋਧਾਂ ਅਤੇ ਰਿਕਾਰਡ ਮਿਟਾਉਣ ਦੀਆਂ ਤਬਦੀਲੀਆਂ ਉਸੇ Apple ਖਾਤੇ ਵਾਲੇ ਹੋਰ ਡਿਵਾਈਸਾਂ ਨਾਲ ਸਿੰਕ ਹੁੰਦੀਆਂ ਹਨ।",
+    "backups": "ਹਰ ਡਿਵਾਈਸ iCloud Drive ਵਿੱਚ ਆਪਣਾ ਰੋਜ਼ਾਨਾ ਬੈਕਅੱਪ ਸੰਭਾਲਦਾ ਹੈ ਅਤੇ ਤਾਰੀਖ਼ ਵਾਲੀਆਂ ਆਪਣੀਆਂ ਸਭ ਤੋਂ ਨਵੀਆਂ 14 ਕਾਪੀਆਂ ਰੱਖਦਾ ਹੈ। ਪਹਿਲਾਂ ਦੇ ਬੈਕਅੱਪ ਉਪਲਬਧ ਰਹਿੰਦੇ ਹਨ। ਬੈਕਅੱਪ ਬਹਾਲ ਕਰਨ ਨਾਲ ਸਿੰਕ ਉਦੋਂ ਤੱਕ ਰੁਕਿਆ ਰਹਿੰਦਾ ਹੈ ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਇਸ ਨੂੰ ਮੁੜ ਸ਼ੁਰੂ ਕਰਨ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰਦੇ।",
+    "previousVersion": "Motoring 1.5 ਤੋਂ ਪਹਿਲਾਂ",
+    "notifications": "ਸਰਵਿਸ ਰਿਮਾਈਂਡਰ Apple ਦੇ ਲੋਕਲ ਸੂਚਨਾ ਸਿਸਟਮ ਰਾਹੀਂ ਦਿਖਾਏ ਜਾਂਦੇ ਹਨ। iCloud ਸਿੰਕ ਦੀ ਮਦਦ ਲਈ Apple ਬਿਨਾਂ ਆਵਾਜ਼ ਵਾਲੀਆਂ ਸੂਚਨਾਵਾਂ ਵੀ ਵਰਤ ਸਕਦੀ ਹੈ।",
+    "data": "ਤੁਹਾਡੇ ਰਿਕਾਰਡ ਅਤੇ ਰਸੀਦਾਂ ਪਹਿਲਾਂ ਇਸ ਡਿਵਾਈਸ ’ਤੇ ਸੰਭਾਲੇ ਜਾਂਦੇ ਹਨ। iCloud ਸਿੰਕ ਚਾਲੂ ਹੋਣ ’ਤੇ Motoring ਤੁਹਾਡੇ ਨਿੱਜੀ iCloud ਡਾਟਾਬੇਸ ਰਾਹੀਂ ਤਬਦੀਲੀਆਂ ਉਸੇ ਖਾਤੇ ਵਾਲੇ ਤੁਹਾਡੇ ਡਿਵਾਈਸਾਂ ਨਾਲ ਸਾਂਝੀਆਂ ਕਰਦਾ ਹੈ। iCloud Drive ਬੈਕਅੱਪ ਮੁੜ-ਪ੍ਰਾਪਤੀ ਲਈ ਵੱਖਰੀਆਂ ਫ਼ਾਈਲਾਂ ਹਨ।"
+  },
+  "pl": {
+    "version": "Od wersji Motoring 1.5",
+    "settings": "Synchronizacja przez iCloud jest domyślnie włączona. Możesz ją wyłączyć w Ustawieniach. Zmiany i usunięcia są synchronizowane z innymi urządzeniami korzystającymi z tego samego konta Apple.",
+    "backups": "Każde urządzenie codziennie zapisuje własną kopię zapasową na iCloud Drive i przechowuje 14 najnowszych kopii oznaczonych datą. Wcześniejsze kopie zapasowe pozostają dostępne. Odtworzenie kopii zapasowej wstrzymuje synchronizację do czasu, gdy potwierdzisz, że chcesz ją wznowić.",
+    "previousVersion": "Przed wersją Motoring 1.5",
+    "notifications": "Przypomnienia o serwisie wyświetla system powiadomień lokalnych Apple. Apple może także używać cichych powiadomień, aby wspierać synchronizację przez iCloud.",
+    "data": "Twoje wpisy i dowody zakupu są najpierw zapisywane na tym urządzeniu. Gdy synchronizacja przez iCloud jest włączona, Motoring używa Twojej prywatnej bazy danych w iCloud, aby udostępniać zmiany na urządzeniach korzystających z tego samego konta. Kopie zapasowe na iCloud Drive to osobne pliki do odzyskiwania."
+  },
+  "pt-BR": {
+    "version": "A partir do Motoring 1.5",
+    "settings": "A sincronização com o iCloud vem ativada por padrão. Você pode desativá-la nos Ajustes. Edições e exclusões são sincronizadas com outros dispositivos conectados à mesma Conta Apple.",
+    "backups": "Cada dispositivo salva seu próprio backup diário no iCloud Drive e mantém suas 14 cópias com data mais recentes. Os backups anteriores continuam disponíveis. Restaurar um backup pausa a sincronização até que você confirme que quer retomá-la.",
+    "previousVersion": "Antes do Motoring 1.5",
+    "notifications": "Os lembretes de manutenção são exibidos pelo sistema de notificações locais da Apple. A Apple também pode usar notificações silenciosas para dar suporte à sincronização com o iCloud.",
+    "data": "Seus registros e comprovantes são salvos primeiro neste dispositivo. Quando a sincronização com o iCloud está ativa, o Motoring usa seu banco de dados privado do iCloud para compartilhar alterações com seus dispositivos conectados à mesma conta. Os backups no iCloud Drive são arquivos de recuperação separados."
+  },
+  "pt-PT": {
+    "version": "A partir do Motoring 1.5",
+    "settings": "A sincronização com o iCloud está ativa por predefinição. Pode desativá-la nas Definições. As edições e eliminações são sincronizadas com os outros dispositivos que utilizam a mesma conta Apple.",
+    "backups": "Cada dispositivo guarda a sua própria cópia de segurança diária no iCloud Drive e conserva as suas 14 cópias datadas mais recentes. As cópias de segurança anteriores continuam disponíveis. Restaurar uma cópia de segurança coloca a sincronização em pausa até confirmar que a pretende retomar.",
+    "previousVersion": "Antes do Motoring 1.5",
+    "notifications": "Os lembretes de manutenção são apresentados pelo sistema de notificações locais da Apple. A Apple também pode utilizar notificações silenciosas para apoiar a sincronização com o iCloud.",
+    "data": "Os seus registos e comprovativos são guardados primeiro neste dispositivo. Quando a sincronização com o iCloud está ativa, o Motoring utiliza a sua base de dados privada do iCloud para partilhar alterações com os dispositivos que usam a mesma conta. As cópias de segurança no iCloud Drive são ficheiros de recuperação separados."
+  },
+  "ro": {
+    "version": "Începând cu Motoring 1.5",
+    "settings": "Sincronizarea prin iCloud este activată implicit. O poți dezactiva din Configurări. Modificările și ștergerile se sincronizează cu celelalte dispozitive care folosesc același cont Apple.",
+    "backups": "Fiecare dispozitiv își salvează zilnic propria copie de siguranță în iCloud Drive și își păstrează cele mai recente 14 copii marcate cu data salvării. Copiile de siguranță anterioare rămân disponibile. Restaurarea unei copii de siguranță suspendă sincronizarea până când confirmi că vrei să o reiei.",
+    "previousVersion": "Înainte de Motoring 1.5",
+    "notifications": "Mementourile de service sunt afișate de sistemul Apple de notificări locale. Apple poate folosi și notificări silențioase pentru a susține sincronizarea prin iCloud.",
+    "data": "Înregistrările și bonurile tale sunt salvate mai întâi pe acest dispozitiv. Când sincronizarea prin iCloud este activată, Motoring folosește baza ta de date privată din iCloud pentru a face modificările disponibile pe dispozitivele care folosesc același cont. Copiile de siguranță din iCloud Drive sunt fișiere de recuperare separate."
+  },
+  "ru": {
+    "version": "Начиная с Motoring 1.5",
+    "settings": "Синхронизация через iCloud включена по умолчанию. Её можно отключить в настройках. Изменения и удаления синхронизируются с другими устройствами, на которых используется тот же Аккаунт Apple.",
+    "backups": "Каждое устройство ежедневно сохраняет собственную резервную копию в iCloud Drive и хранит свои 14 последних копий с датами. Более ранние резервные копии остаются доступны. При восстановлении из резервной копии синхронизация приостанавливается, пока вы не подтвердите, что хотите её возобновить.",
+    "previousVersion": "До Motoring 1.5",
+    "notifications": "Напоминания об обслуживании отображаются с помощью системы локальных уведомлений Apple. Apple также может использовать тихие уведомления для поддержки синхронизации через iCloud.",
+    "data": "Записи и чеки сначала сохраняются на этом устройстве. Когда включена синхронизация через iCloud, Motoring использует вашу личную базу данных iCloud, чтобы изменения были доступны на ваших устройствах с тем же аккаунтом. Резервные копии в iCloud Drive хранятся в отдельных файлах для восстановления."
+  },
+  "sk": {
+    "version": "Od verzie Motoring 1.5",
+    "settings": "Synchronizácia cez iCloud je predvolene zapnutá. Môžete ju vypnúť v Nastaveniach. Úpravy a odstránenia sa synchronizujú s ďalšími zariadeniami, ktoré používajú rovnaký Apple účet.",
+    "backups": "Každé zariadenie si denne ukladá vlastnú zálohu do služby iCloud Drive a uchováva svojich 14 najnovších kópií s dátumom. Staršie zálohy zostávajú dostupné. Obnovenie zo zálohy pozastaví synchronizáciu, kým nepotvrdíte, že v nej chcete pokračovať.",
+    "previousVersion": "Pred verziou Motoring 1.5",
+    "notifications": "Pripomienky servisu sa zobrazujú prostredníctvom systému lokálnych hlásení spoločnosti Apple. Apple môže používať aj tiché hlásenia na podporu synchronizácie cez iCloud.",
+    "data": "Záznamy a účtenky sa najskôr uložia v tomto zariadení. Keď je zapnutá synchronizácia cez iCloud, Motoring používa vašu súkromnú databázu v iCloude na sprístupnenie zmien vo vašich zariadeniach s rovnakým účtom. Zálohy v iCloud Drive sú samostatné súbory na obnovu."
+  },
+  "sl-SI": {
+    "version": "Od različice Motoring 1.5",
+    "settings": "Sinhronizacija prek storitve iCloud je privzeto vklopljena. Izklopite jo lahko v nastavitvah. Urejanja in izbrisi se sinhronizirajo z drugimi napravami, ki uporabljajo isti račun Apple.",
+    "backups": "Vsaka naprava v iCloud Drive vsak dan shrani svojo varnostno kopijo in obdrži svojih 14 najnovejših kopij z datumom. Prejšnje varnostne kopije ostanejo na voljo. Obnovitev iz varnostne kopije začasno ustavi sinhronizacijo, dokler ne potrdite, da jo želite nadaljevati.",
+    "previousVersion": "Pred različico Motoring 1.5",
+    "notifications": "Opomnike za servis prikazuje Applov sistem lokalnih obvestil. Apple lahko za podporo sinhronizaciji prek storitve iCloud uporablja tudi tiha obvestila.",
+    "data": "Vaši vnosi in računi se najprej shranijo v tej napravi. Ko je sinhronizacija prek storitve iCloud vklopljena, Motoring uporablja vašo zasebno zbirko podatkov v storitvi iCloud, da so spremembe dostopne v vaših napravah z istim računom. Varnostne kopije v iCloud Drivu so ločene obnovitvene datoteke."
+  },
+  "sv": {
+    "version": "Från och med Motoring 1.5",
+    "settings": "iCloud-synkronisering är på som standard. Du kan stänga av den i Inställningar. Ändringar och raderingar synkroniseras med andra enheter som använder samma Apple-konto.",
+    "backups": "Varje enhet sparar sin egen dagliga säkerhetskopia på iCloud Drive och behåller sina 14 senaste daterade kopior. Tidigare säkerhetskopior finns kvar. Om du återställer en säkerhetskopia pausas synkroniseringen tills du bekräftar att du vill återuppta den.",
+    "previousVersion": "Före Motoring 1.5",
+    "notifications": "Servicepåminnelser visas via Apples lokala notissystem. Apple kan också använda tysta notiser för att stödja iCloud-synkronisering.",
+    "data": "Dina poster och kvitton sparas först på den här enheten. När iCloud-synkronisering är aktiverad använder Motoring din privata iCloud-databas för att dela ändringar med dina enheter på samma konto. Säkerhetskopior på iCloud Drive är separata återställningsfiler."
+  },
+  "ta-IN": {
+    "version": "Motoring 1.5 முதல்",
+    "settings": "iCloud ஒத்திசைவு இயல்பாக இயக்கப்பட்டிருக்கும். அமைப்புகளில் அதை முடக்கலாம். திருத்தங்களும் நீக்கங்களும் அதே Apple கணக்கைப் பயன்படுத்தும் பிற சாதனங்களுக்கு ஒத்திசைக்கப்படும்.",
+    "backups": "ஒவ்வொரு சாதனமும் தனது தினசரிக் காப்புப்பிரதியை iCloud Drive-இல் சேமித்து, தேதியிட்ட மிகச் சமீபத்திய 14 நகல்களை வைத்திருக்கும். முந்தைய காப்புப்பிரதிகள் தொடர்ந்து கிடைக்கும். காப்புப்பிரதியை மீட்டெடுத்தால், ஒத்திசைவை மீண்டும் தொடங்க விரும்புவதை உறுதிப்படுத்தும்வரை அது இடைநிறுத்தப்படும்.",
+    "previousVersion": "Motoring 1.5-க்கு முன்",
+    "notifications": "பராமரிப்பு நினைவூட்டல்கள் Apple-இன் உள்ளூர் அறிவிப்பு அமைப்பால் காட்டப்படும். iCloud ஒத்திசைவுக்கு ஆதரவாக Apple ஒலியில்லா அறிவிப்புகளையும் பயன்படுத்தலாம்.",
+    "data": "உங்கள் பதிவுகளும் ரசீதுகளும் முதலில் இந்தச் சாதனத்தில் சேமிக்கப்படுகின்றன. iCloud ஒத்திசைவு இயக்கத்தில் இருந்தால், அதே கணக்கில் உள்ள உங்கள் சாதனங்களுடன் மாற்றங்களைப் பகிர Motoring உங்கள் தனிப்பட்ட iCloud தரவுத்தளத்தைப் பயன்படுத்துகிறது. iCloud Drive காப்புப்பிரதிகள் மீட்டெடுப்பதற்கான தனிக் கோப்புகள்."
+  },
+  "te-IN": {
+    "version": "Motoring 1.5 నుంచి",
+    "settings": "iCloud సింక్ డిఫాల్ట్‌గా ఆన్‌లో ఉంటుంది. సెట్టింగ్‌లలో దాన్ని ఆఫ్ చేయవచ్చు. ఎడిట్‌లు, తొలగింపులు అదే Apple అకౌంట్‌ను ఉపయోగించే ఇతర పరికరాలకు సింక్ అవుతాయి.",
+    "backups": "ప్రతి పరికరం తన రోజువారీ బ్యాకప్‌ను iCloud Driveలో సేవ్ చేస్తుంది. తేదీ ఉన్న తన అత్యంత ఇటీవలి 14 కాపీలను ఉంచుకుంటుంది. మునుపటి బ్యాకప్‌లు అందుబాటులో ఉంటాయి. బ్యాకప్‌ను పునరుద్ధరిస్తే, సింక్‌ను మళ్లీ ప్రారంభించాలని మీరు నిర్ధారించే వరకు అది తాత్కాలికంగా ఆగుతుంది.",
+    "previousVersion": "Motoring 1.5కు ముందు",
+    "notifications": "సర్వీస్ రిమైండర్‌లు Apple స్థానిక నోటిఫికేషన్ వ్యవస్థ ద్వారా చూపబడతాయి. iCloud సింక్‌కు మద్దతు ఇవ్వడానికి Apple నిశ్శబ్ద నోటిఫికేషన్‌లను కూడా ఉపయోగించవచ్చు.",
+    "data": "మీ నమోదులు, రసీదులు ముందుగా ఈ పరికరంలో సేవ్ అవుతాయి. iCloud సింక్ ఆన్‌లో ఉన్నప్పుడు, అదే అకౌంట్‌లోని మీ పరికరాలతో మార్పులను పంచుకోవడానికి Motoring మీ వ్యక్తిగత iCloud డేటాబేస్‌ను ఉపయోగిస్తుంది. iCloud Drive బ్యాకప్‌లు తిరిగి పొందడానికి ఉపయోగించే ప్రత్యేక ఫైల్‌లు."
+  },
+  "th": {
+    "version": "ตั้งแต่ Motoring 1.5",
+    "settings": "การซิงค์ iCloud เปิดอยู่ตามค่าเริ่มต้น คุณปิดได้ในการตั้งค่า การแก้ไขและการลบจะซิงค์ไปยังอุปกรณ์อื่นที่ใช้บัญชี Apple เดียวกัน",
+    "backups": "อุปกรณ์แต่ละเครื่องจะบันทึกข้อมูลสำรองรายวันของตัวเองไว้ใน iCloud Drive และเก็บสำเนาแบบระบุวันที่ของเครื่องไว้ 14 ฉบับล่าสุด ข้อมูลสำรองก่อนหน้ายังคงใช้งานได้ เมื่อกู้คืนข้อมูลสำรอง ระบบจะหยุดการซิงค์ชั่วคราวจนกว่าคุณจะยืนยันว่าต้องการซิงค์ต่อ",
+    "previousVersion": "ก่อน Motoring 1.5",
+    "notifications": "ระบบการแจ้งเตือนภายในอุปกรณ์ของ Apple จะแสดงการเตือนเข้ารับบริการ นอกจากนี้ Apple อาจใช้การแจ้งเตือนแบบเงียบเพื่อรองรับการซิงค์ iCloud",
+    "data": "ข้อมูลและใบเสร็จของคุณจะบันทึกไว้บนอุปกรณ์นี้ก่อน เมื่อเปิดการซิงค์ผ่าน iCloud แล้ว Motoring จะใช้ฐานข้อมูล iCloud ส่วนตัวของคุณเพื่อแชร์การเปลี่ยนแปลงกับอุปกรณ์ที่ใช้บัญชีเดียวกัน ส่วนข้อมูลสำรองใน iCloud Drive เป็นไฟล์แยกต่างหากสำหรับกู้คืน"
+  },
+  "tr": {
+    "version": "Motoring 1.5 ve sonrası",
+    "settings": "iCloud eşzamanlaması saptanmış olarak açıktır. Ayarlar’dan kapatabilirsiniz. Düzenlemeler ve silme işlemleri aynı Apple Hesabı’nı kullanan diğer aygıtlarla eşzamanlanır.",
+    "backups": "Her aygıt kendi günlük yedeğini iCloud Drive’a kaydeder ve tarihli kopyalarından en yeni 14 tanesini saklar. Önceki yedekler kullanılabilir durumda kalır. Bir yedeği geri yüklediğinizde eşzamanlama, sürdürmek istediğinizi onaylayana kadar duraklatılır.",
+    "previousVersion": "Motoring 1.5 öncesi",
+    "notifications": "Servis anımsatıcıları Apple’ın yerel bildirim sistemiyle gösterilir. Apple, iCloud eşzamanlamasını desteklemek için sessiz bildirimler de kullanabilir.",
+    "data": "Kayıtlarınız ve fişleriniz önce bu aygıta kaydedilir. iCloud eşzamanlaması açıkken Motoring, değişiklikleri aynı hesabı kullanan aygıtlarınızda kullanılabilir kılmak için özel iCloud veri tabanınızı kullanır. iCloud Drive yedekleri ayrı kurtarma dosyalarıdır."
+  },
+  "uk": {
+    "version": "Починаючи з Motoring 1.5",
+    "settings": "Синхронізацію через iCloud увімкнено за замовчуванням. Її можна вимкнути в параметрах. Зміни й видалення синхронізуються з іншими пристроями, що використовують той самий обліковий запис Apple.",
+    "backups": "Кожен пристрій щодня зберігає власну резервну копію в iCloud Drive та залишає 14 своїх найновіших датованих копій. Попередні резервні копії залишаються доступними. Відновлення з резервної копії призупиняє синхронізацію, доки ви не підтвердите, що хочете її продовжити.",
+    "previousVersion": "До Motoring 1.5",
+    "notifications": "Нагадування про обслуговування відображаються через систему локальних сповіщень Apple. Apple також може надсилати тихі сповіщення для підтримки синхронізації через iCloud.",
+    "data": "Ваші записи й чеки спочатку зберігаються на цьому пристрої. Коли синхронізацію через iCloud увімкнено, Motoring використовує вашу приватну базу даних iCloud, щоб зміни були доступні на ваших пристроях із тим самим обліковим записом. Резервні копії в iCloud Drive є окремими файлами для відновлення."
+  },
+  "ur-PK": {
+    "version": "‏Motoring 1.5 سے",
+    "settings": "‏iCloud سنک ڈیفالٹ طور پر آن رہتا ہے۔ آپ اسے سیٹنگز میں بند کر سکتے ہیں۔ ریکارڈ میں ترامیم اور انہیں حذف کرنے کی تبدیلیاں اسی Apple اکاؤنٹ والی دیگر ڈیوائسز پر سنک ہوتی ہیں۔",
+    "backups": "ہر ڈیوائس iCloud Drive میں اپنا روزانہ بیک اپ محفوظ کرتی ہے اور تاریخ والی اپنی تازہ ترین 14 نقول رکھتی ہے۔ پہلے کے بیک اپ دستیاب رہتے ہیں۔ بیک اپ بحال کرنے پر سنک اس وقت تک عارضی طور پر رک جاتا ہے جب تک آپ اسے دوبارہ شروع کرنے کی تصدیق نہیں کرتے۔",
+    "previousVersion": "‏Motoring 1.5 سے پہلے",
+    "notifications": "سروس یاد دہانیاں Apple کے لوکل نوٹیفکیشن سسٹم سے دکھائی جاتی ہیں۔ iCloud سنک کی معاونت کے لیے Apple خاموش نوٹیفکیشنز بھی استعمال کر سکتا ہے۔",
+    "data": "آپ کے ریکارڈ اور رسیدیں پہلے اس ڈیوائس پر محفوظ کی جاتی ہیں۔ iCloud سنک آن ہونے پر Motoring آپ کا نجی iCloud ڈیٹابیس استعمال کرتا ہے تاکہ اسی اکاؤنٹ والی آپ کی ڈیوائسز پر تبدیلیاں شیئر ہو سکیں۔ بحالی کے لیے iCloud Drive کے بیک اپ الگ فائلیں ہیں۔"
+  },
+  "vi": {
+    "version": "Từ Motoring 1.5",
+    "settings": "Tính năng đồng bộ iCloud được bật mặc định. Bạn có thể tắt tính năng này trong Cài đặt. Các chỉnh sửa và thao tác xóa được đồng bộ với những thiết bị khác dùng cùng một Tài khoản Apple.",
+    "backups": "Mỗi thiết bị lưu bản sao lưu hằng ngày của riêng mình vào iCloud Drive và giữ 14 bản sao gần đây nhất có ghi ngày. Các bản sao lưu trước đó vẫn khả dụng. Khi khôi phục bản sao lưu, tính năng đồng bộ sẽ tạm dừng cho đến khi bạn xác nhận muốn tiếp tục.",
+    "previousVersion": "Trước Motoring 1.5",
+    "notifications": "Lời nhắc bảo dưỡng được hiển thị qua hệ thống thông báo cục bộ của Apple. Apple cũng có thể sử dụng thông báo im lặng để hỗ trợ đồng bộ iCloud.",
+    "data": "Các mục ghi và hóa đơn của bạn được lưu trên thiết bị này trước. Khi bật đồng bộ iCloud, Motoring dùng cơ sở dữ liệu iCloud riêng của bạn để chia sẻ thay đổi với các thiết bị dùng cùng tài khoản. Các bản sao lưu iCloud Drive là những tệp khôi phục riêng biệt."
+  },
+  "zh-Hans": {
+    "version": "从 Motoring 1.5 开始",
+    "settings": "iCloud 同步默认开启。你可以在“设置”中关闭。编辑和删除操作会同步到使用同一 Apple 账户的其他设备。",
+    "backups": "每台设备每天都会将自己的备份保存到 iCloud 云盘，并保留最近 14 份带有日期的副本。之前的备份仍可使用。恢复备份后，同步会暂停，直到你确认要继续同步。",
+    "previousVersion": "Motoring 1.5 之前",
+    "notifications": "保养提醒由 Apple 的本地通知系统显示。Apple 也可能使用静默通知来支持 iCloud 同步。",
+    "data": "你的记录和凭证会先保存在此设备上。开启 iCloud 同步后，Motoring 会通过你的私人 iCloud 数据库，将更改共享到使用同一账户的设备。iCloud 云盘备份是独立的恢复文件。"
+  },
+  "zh-Hant": {
+    "version": "自 Motoring 1.5 起",
+    "settings": "iCloud 同步預設為開啟。你可以在「設定」中關閉。編輯與刪除作業會同步至使用相同 Apple 帳號的其他裝置。",
+    "backups": "每部裝置每天都會將自己的備份儲存到 iCloud 雲碟，並保留最近 14 份附有日期的副本。先前的備份仍可使用。從備份回復後，同步會暫停，直到你確認要繼續同步。",
+    "previousVersion": "Motoring 1.5 之前",
+    "notifications": "保養提醒由 Apple 的本機通知系統顯示。Apple 也可能使用無聲通知來支援 iCloud 同步。",
+    "data": "你的紀錄和單據會先儲存在此裝置上。開啟 iCloud 同步後，Motoring 會透過你的私密 iCloud 資料庫，將變更分享至使用同一個帳號的裝置。iCloud 雲碟備份是獨立的復原檔案。"
+  }
+}

@@ -18,7 +18,7 @@ FIELDS = ("device", "photos", "fileProviders", "notifications", "recovery", "cle
           "icloud", "icloudRestore", "calendarImport", "scan", "carPhoto", "report")
 
 
-def localized_copy(copy, app, label):
+def localized_copy(copy, app, label, sync):
     def paragraph(text, link=""):
         return f"<p>{escape(text)}{link}</p>"
 
@@ -28,15 +28,17 @@ def localized_copy(copy, app, label):
     email = f' <a href="{CONTACT}" dir="ltr">daniele@duck.com</a>'
     github = f' <a href="{GITHUB}">GitHub · {escape(label["privacy"])}</a>'
     return "\n".join((
-        '<p class="muted">Daniele Zanni · <time datetime="2026-12-22">2026-12-22</time></p>',
-        section(app["storageTitle"], paragraph(copy["device"]), paragraph(app["local"]), paragraph(copy["icloud"]),
-                paragraph(copy["icloudRestore"]), paragraph(copy["calendarImport"])),
+        '<p class="muted">Daniele Zanni · <time datetime="2026-12-26">2026-12-26</time></p>',
+        section(sync["version"], paragraph(sync["data"]), paragraph(sync["settings"]), paragraph(sync["backups"])),
+        section(app["storageTitle"], paragraph(app["local"]), paragraph(copy["icloudRestore"]), paragraph(copy["calendarImport"])),
+        section(sync["previousVersion"], paragraph(copy["device"]), paragraph(copy["icloud"]),
+                paragraph(copy["notifications"])),
         section(app["receiptTitle"], paragraph(app["picker"]), paragraph(copy["photos"]), paragraph(copy["scan"]),
                 paragraph(copy["carPhoto"])),
         section(app["exportTitle"], paragraph(app["csv"]), paragraph(copy["report"]),
                 *(paragraph(app[key]) for key in ("backup", "destination")),
                 paragraph(copy["fileProviders"])),
-        section(app["notificationTitle"], paragraph(copy["notifications"])),
+        section(app["notificationTitle"], paragraph(sync["notifications"])),
         section(app["undoTitle"] + " · " + app["recoveryTitle"], paragraph(app["undo"]), paragraph(app["recovery"]),
                 paragraph(app["deleteRecovery"]), paragraph(copy["recovery"])),
         section(app["temporaryTitle"], paragraph(app["temporary"]), paragraph(copy["cleanup"])),
@@ -70,6 +72,7 @@ def page(locale, labels, body):
 def build(*, check=False):
     labels = json.loads((DIRECTORY / "support-copy.json").read_text(encoding="utf-8"))["locales"]
     signed = json.loads((DIRECTORY / "privacy-signed-copy.json").read_text(encoding="utf-8"))["locales"]
+    sync = json.loads((DIRECTORY / "privacy-sync-copy.json").read_text(encoding="utf-8"))
     english = json.loads((DIRECTORY / "privacy-english.json").read_text(encoding="utf-8"))["body"]
     with (DIRECTORY / "privacy-copy.tsv").open(encoding="utf-8", newline="") as source:
         entries = list(DictReader(source, delimiter="\t"))
@@ -78,6 +81,8 @@ def build(*, check=False):
         raise ValueError("All 50 Motoring Shelf policy locales must be present.")
     if any(set(row) != set(FIELDS) or not all(row.values()) for row in rows.values()):
         raise ValueError("Missing Motoring Shelf privacy wording.")
+    if sync.keys() != rows.keys() or any(not all(row.values()) for row in sync.values()):
+        raise ValueError("Missing Motoring iCloud sync privacy copy.")
     entry = DIRECTORY / "privacy.html"
     root = replace_generated(entry.read_text(encoding="utf-8"), "privacy alternates",
                              alternate_links(labels, PUBLIC, filename="privacy.html"))
@@ -85,7 +90,7 @@ def build(*, check=False):
                              language_picker(labels, "en-US", base="", current=False, filename="privacy.html"))
     pages = {entry: root}
     for locale in labels:
-        body = english if locale in ENGLISH else localized_copy(rows[locale], signed[locale], labels[locale])
+        body = english if locale in ENGLISH else localized_copy(rows[locale], signed[locale], labels[locale], sync[locale])
         pages[DIRECTORY / locale / "privacy.html"] = page(locale, labels, body)
     for path, html in pages.items():
         if check:
