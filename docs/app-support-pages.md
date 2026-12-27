@@ -5,7 +5,6 @@ These static pages reuse the existing published app support and privacy content.
 | App | Support | Privacy |
 | --- | --- | --- |
 | Spin Sprout | [Support](../spin-sprout/support.html) and [47-language index](../spin-sprout/index.html) | [Privacy](../spin-sprout/privacy.html) |
-| MinuteLoom | [Support and 50 locale links](../minuteloom/support.html) | [Privacy](../minuteloom/privacy.html) |
 | Motoring Shelf | [Support and 50 locale links](../motoring-shelf/index.html) | [Privacy](../motoring-shelf/privacy.html) |
 | Dimensions Planner | [Existing personal-host support](https://syymza.github.io/dimensions-planner-support/) | [Existing personal-host privacy](https://syymza.github.io/dimensions-planner-support/privacy.html) |
 
