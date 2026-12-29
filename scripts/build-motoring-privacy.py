@@ -16,10 +16,11 @@ GITHUB = "https://docs.github.com/en/site-policy/privacy-policies/github-general
 FIELDS = ("device", "photos", "fileProviders", "notifications", "recovery", "cleanup",
           "contact", "siteTitle", "site", "changesTitle", "changes",
           "icloud", "icloudRestore", "calendarImport", "scan", "carPhoto", "report")
+DOCUMENT_FIELDS = {"title", "stored", "copies", "sharing", "deleting"}
 SYNC_FIELDS = {"version", "data", "settings", "availability", "backups", "previousVersion", "notifications"}
 
 
-def localized_copy(copy, app, label, sync):
+def localized_copy(copy, app, label, sync, documents):
     def paragraph(text, link=""):
         return f"<p>{escape(text)}{link}</p>"
 
@@ -29,7 +30,7 @@ def localized_copy(copy, app, label, sync):
     email = f' <a href="{CONTACT}" dir="ltr">daniele@duck.com</a>'
     github = f' <a href="{GITHUB}">GitHub · {escape(label["privacy"])}</a>'
     return "\n".join((
-        '<p class="muted">Daniele Zanni · <time datetime="2026-12-26">2026-12-26</time></p>',
+        '<p class="muted">Daniele Zanni · <time datetime="2026-12-29">2026-12-29</time></p>',
         section(sync["version"], paragraph(sync["data"]), paragraph(sync["settings"]),
                 paragraph(sync["availability"]), paragraph(sync["backups"])),
         section(app["storageTitle"], paragraph(app["local"]), paragraph(copy["icloudRestore"]), paragraph(copy["calendarImport"])),
@@ -37,6 +38,7 @@ def localized_copy(copy, app, label, sync):
                 paragraph(copy["notifications"])),
         section(app["receiptTitle"], paragraph(app["picker"]), paragraph(copy["photos"]), paragraph(copy["scan"]),
                 paragraph(copy["carPhoto"])),
+        section(documents["title"], *(paragraph(documents[key]) for key in ("stored", "copies", "sharing", "deleting"))),
         section(app["exportTitle"], paragraph(app["csv"]), paragraph(copy["report"]),
                 *(paragraph(app[key]) for key in ("backup", "destination")),
                 paragraph(copy["fileProviders"])),
@@ -75,6 +77,7 @@ def build(*, check=False):
     labels = json.loads((DIRECTORY / "support-copy.json").read_text(encoding="utf-8"))["locales"]
     signed = json.loads((DIRECTORY / "privacy-signed-copy.json").read_text(encoding="utf-8"))["locales"]
     sync = json.loads((DIRECTORY / "privacy-sync-copy.json").read_text(encoding="utf-8"))
+    documents = json.loads((DIRECTORY / "privacy-documents-copy.json").read_text(encoding="utf-8"))
     english = json.loads((DIRECTORY / "privacy-english.json").read_text(encoding="utf-8"))["body"]
     with (DIRECTORY / "privacy-copy.tsv").open(encoding="utf-8", newline="") as source:
         entries = list(DictReader(source, delimiter="\t"))
@@ -88,6 +91,8 @@ def build(*, check=False):
         for row in sync.values()
     ):
         raise ValueError("Missing Motoring iCloud sync privacy copy.")
+    if documents.keys() != rows.keys() or any(row.keys() != DOCUMENT_FIELDS or not all(row.values()) for row in documents.values()):
+        raise ValueError("Missing Motoring documents privacy copy.")
     entry = DIRECTORY / "privacy.html"
     root = replace_generated(entry.read_text(encoding="utf-8"), "privacy alternates",
                              alternate_links(labels, PUBLIC, filename="privacy.html"))
@@ -95,7 +100,7 @@ def build(*, check=False):
                              language_picker(labels, "en-US", base="", current=False, filename="privacy.html"))
     pages = {entry: root}
     for locale in labels:
-        body = english if locale in ENGLISH else localized_copy(rows[locale], signed[locale], labels[locale], sync[locale])
+        body = english if locale in ENGLISH else localized_copy(rows[locale], signed[locale], labels[locale], sync[locale], documents[locale])
         pages[DIRECTORY / locale / "privacy.html"] = page(locale, labels, body)
     for path, html in pages.items():
         if check:
