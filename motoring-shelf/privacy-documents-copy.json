@@ -1,0 +1,324 @@
+{
+  "sk": {
+    "title": "Dokumenty a technické údaje od verzie Motoring 1.7",
+    "stored": "Ak k vozidlu pridáte dokumenty alebo technické údaje, napríklad doklady o poistení, evidenčné číslo alebo VIN, aplikácia ich uloží vo vašom zariadení. Naskenovaným stranám a vybraným fotkám alebo súborom aplikácia zmení veľkosť a uloží ich ako kópie JPEG bez údajov o polohe a fotoaparáte z originálu. Osobné údaje viditeľné na strane sa neodstraňujú.",
+    "copies": "Keď je zapnutá synchronizácia cez iCloud, dokumenty a technické údaje sa synchronizujú cez vašu súkromnú databázu v iCloude. Sú tiež súčasťou úplných záloh. V zálohách v iCloud Drive sa strany ukladajú ako samostatné súbory v priečinku Motoring. Aplikácia zálohy nešifruje.",
+    "sharing": "Názov a koniec platnosti dokumentu sa môžu zobraziť v hlásení s pripomienkou. Vaše dokumenty sa nikdy neposielajú vývojárovi. Aplikácia zdieľa dokument, len keď sa ho rozhodnete zdieľať.",
+    "deleting": "Vymazaním sa dokument odstráni aj z vašich ďalších synchronizovaných zariadení. Jeho strany môžu v zariadení zostať približne 30 dní, a kým ich stále používa lokálna kópia na obnovu, aj dlhšie. Kópie v starších zálohách zostávajú, kým tieto zálohy nevymažete."
+  },
+  "es-ES": {
+    "title": "Documentos y datos técnicos a partir de Motoring 1.7",
+    "stored": "Si añades documentos o datos técnicos de un vehículo, como los papeles del seguro, una matrícula o un número de bastidor, la app los guarda en tu dispositivo. Las páginas que escaneas y las fotos o los archivos que eliges se redimensionan y se guardan como copias JPEG, sin los datos de ubicación ni de cámara del original. La información personal visible en una página no se elimina.",
+    "copies": "Cuando la sincronización con iCloud está activada, los documentos y los datos técnicos se sincronizan a través de tu base de datos privada de iCloud. También se incluyen en las copias de seguridad completas. En las copias de seguridad de iCloud Drive, las páginas se guardan como archivos independientes en la carpeta Motoring. La app no cifra las copias de seguridad.",
+    "sharing": "El título y la fecha de finalización de un documento pueden aparecer en una notificación de recordatorio. Tus documentos nunca se envían al desarrollador. La app comparte un documento solo cuando tú decides compartirlo.",
+    "deleting": "Al eliminar un documento, también se elimina de tus otros dispositivos sincronizados. Sus páginas pueden permanecer en el dispositivo unos 30 días, o más tiempo mientras una copia de recuperación local las siga usando. Las copias incluidas en copias de seguridad anteriores se conservan hasta que elimines esas copias de seguridad."
+  },
+  "pl": {
+    "title": "Dokumenty i dane techniczne od wersji Motoring 1.7",
+    "stored": "Jeśli dodasz dokumenty lub dane techniczne pojazdu, na przykład dokumenty ubezpieczenia, numer rejestracyjny lub VIN, aplikacja zapisze je na Twoim urządzeniu. Aplikacja zmienia rozmiar zeskanowanych stron oraz wybranych zdjęć lub plików i zapisuje je jako kopie JPEG, bez danych oryginału o lokalizacji i aparacie. Dane osobowe widoczne na stronie nie są usuwane.",
+    "copies": "Gdy synchronizacja przez iCloud jest włączona, dokumenty i dane techniczne są synchronizowane przez Twoją prywatną bazę danych w iCloud. Są też uwzględniane w pełnych kopiach zapasowych. W kopiach zapasowych na iCloud Drive strony są zapisywane jako osobne pliki w folderze Motoring. Aplikacja nie szyfruje kopii zapasowych.",
+    "sharing": "Tytuł i data ważności dokumentu mogą pojawić się w powiadomieniu z przypomnieniem. Twoje dokumenty nigdy nie są wysyłane do dewelopera. Aplikacja udostępnia dokument tylko wtedy, gdy zdecydujesz się go udostępnić.",
+    "deleting": "Usunięcie dokumentu usuwa go także z pozostałych synchronizowanych urządzeń. Jego strony mogą pozostać na urządzeniu przez około 30 dni, a dopóki nadal korzysta z nich lokalna kopia do odzyskiwania, także dłużej. Kopie we wcześniejszych kopiach zapasowych pozostają, dopóki nie usuniesz tych kopii zapasowych."
+  },
+  "es-MX": {
+    "title": "Documentos y datos técnicos a partir de Motoring 1.7",
+    "stored": "Si agregas documentos o datos técnicos de un vehículo, como los papeles del seguro, las placas o un número de serie, la app los guarda en tu dispositivo. Las páginas que escaneas y las fotos o los archivos que eliges cambian de tamaño y se guardan como copias JPEG, sin los datos de ubicación ni de cámara del original. La información personal visible en una página no se elimina.",
+    "copies": "Cuando la sincronización con iCloud está activada, los documentos y los datos técnicos se sincronizan mediante tu base de datos privada de iCloud. También se incluyen en las copias de seguridad completas. En las copias de seguridad de iCloud Drive, las páginas se guardan como archivos independientes en la carpeta Motoring. La app no cifra las copias de seguridad.",
+    "sharing": "El título y la fecha de finalización de un documento pueden aparecer en una notificación de recordatorio. Tus documentos nunca se envían al desarrollador. La app comparte un documento solo cuando tú decides compartirlo.",
+    "deleting": "Al eliminar un documento, también se elimina de tus otros dispositivos sincronizados. Sus páginas pueden permanecer en el dispositivo alrededor de 30 días, o más tiempo mientras una copia de recuperación local las siga usando. Las copias incluidas en copias de seguridad anteriores se conservan hasta que elimines esas copias de seguridad."
+  },
+  "ca": {
+    "title": "Documents i dades tècniques a partir de Motoring 1.7",
+    "stored": "Si afegeixes documents o dades tècniques d’un vehicle, com ara els papers de l’assegurança, una matrícula o un número de bastidor, l’app els desa al teu dispositiu. Les pàgines que escaneges i les fotos o els fitxers que tries es redimensionen i es desen com a còpies JPEG, sense les dades d’ubicació ni de càmera de l’original. La informació personal visible en una pàgina no s’elimina.",
+    "copies": "Quan la sincronització amb iCloud està activada, els documents i les dades tècniques se sincronitzen mitjançant la teva base de dades privada d’iCloud. També s’inclouen en les còpies de seguretat completes. En les còpies de seguretat d’iCloud Drive, les pàgines es desen com a fitxers separats a la carpeta Motoring. L’app no xifra les còpies de seguretat.",
+    "sharing": "El títol i la data de finalització d’un document poden aparèixer en una notificació de recordatori. Els teus documents no s’envien mai al desenvolupador. L’app comparteix un document només quan tu decideixes compartir-lo.",
+    "deleting": "Quan elimines un document, també s’elimina dels teus altres dispositius sincronitzats. Les seves pàgines poden quedar al dispositiu uns 30 dies, o més temps mentre una còpia de recuperació local encara les utilitzi. Les còpies incloses en còpies de seguretat anteriors es conserven fins que eliminis aquelles còpies de seguretat."
+  },
+  "te-IN": {
+    "title": "Motoring 1.7 నుంచి డాక్యుమెంట్‌లు, సాంకేతిక సమాచారం",
+    "stored": "మీరు వాహనానికి బీమా పత్రాలు, నంబర్ ప్లేట్ లేదా ఛాసిస్ నంబర్ (VIN) వంటి డాక్యుమెంట్‌లు లేదా సాంకేతిక సమాచారాన్ని జోడిస్తే, యాప్ వాటిని మీ పరికరంలో సేవ్ చేస్తుంది. మీరు స్కాన్ చేసే పేజీలు, ఎంచుకునే ఫోటోలు లేదా ఫైల్‌ల పరిమాణం మార్చబడి, అసలు దానిలోని లొకేషన్ లేదా కెమెరా డేటా లేకుండా JPEG కాపీలుగా సేవ్ అవుతాయి. పేజీలో కనిపించే వ్యక్తిగత సమాచారం తొలగించబడదు.",
+    "copies": "iCloud సింక్ ఆన్‌లో ఉన్నప్పుడు, డాక్యుమెంట్‌లు, సాంకేతిక సమాచారం మీ వ్యక్తిగత iCloud డేటాబేస్ ద్వారా సింక్ అవుతాయి. అవి పూర్తి బ్యాకప్‌లలో కూడా ఉంటాయి. iCloud Drive బ్యాకప్‌లలో, పేజీలు Motoring ఫోల్డర్‌లో వేర్వేరు ఫైల్‌లుగా సేవ్ అవుతాయి. యాప్ బ్యాకప్‌లను ఎన్‌క్రిప్ట్ చేయదు.",
+    "sharing": "డాక్యుమెంట్ శీర్షిక, గడువు ముగిసే తేదీ రిమైండర్ నోటిఫికేషన్‌లో కనిపించవచ్చు. మీ డాక్యుమెంట్‌లు ఎప్పుడూ డెవలపర్‌కు పంపబడవు. మీరు డాక్యుమెంట్‌ను షేర్ చేయాలని ఎంచుకున్నప్పుడు మాత్రమే యాప్ దాన్ని షేర్ చేస్తుంది.",
+    "deleting": "డాక్యుమెంట్‌ను తొలగిస్తే, అది సింక్ అయిన మీ ఇతర పరికరాల నుంచి కూడా తొలగించబడుతుంది. దాని పేజీలు సుమారు 30 రోజుల పాటు పరికరంలో ఉండవచ్చు, లేదా స్థానిక రికవరీ కాపీ వాటిని ఇంకా ఉపయోగిస్తున్నంత వరకు అంతకంటే ఎక్కువ కాలం ఉండవచ్చు. మునుపటి బ్యాకప్‌లలోని కాపీలు, మీరు ఆ బ్యాకప్‌లను తొలగించే వరకు ఉంటాయి."
+  },
+  "nl-NL": {
+    "title": "Documenten en technische gegevens vanaf Motoring 1.7",
+    "stored": "Als je documenten of technische gegevens voor een voertuig toevoegt, zoals verzekeringspapieren, een kenteken of een chassisnummer, bewaart de app die op je apparaat. Pagina’s die je scant en foto’s of bestanden die je kiest, krijgen andere afmetingen en worden bewaard als JPEG-kopieën, zonder de locatie- of cameragegevens van het origineel. Persoonlijke informatie die op een pagina zichtbaar is, wordt niet verwijderd.",
+    "copies": "Als iCloud-synchronisatie is ingeschakeld, worden documenten en technische gegevens gesynchroniseerd via je privédatabase in iCloud. Ze worden ook opgenomen in volledige reservekopieën. Bij reservekopieën in iCloud Drive worden de pagina’s als aparte bestanden bewaard in de map Motoring. De app versleutelt reservekopieën niet.",
+    "sharing": "De titel en einddatum van een document kunnen in een herinneringsmelding verschijnen. Je documenten worden nooit naar de ontwikkelaar gestuurd. De app deelt een document alleen wanneer jij ervoor kiest het te delen.",
+    "deleting": "Als je een document verwijdert, wordt het ook van je andere gesynchroniseerde apparaten verwijderd. De pagina’s ervan kunnen ongeveer 30 dagen op het apparaat blijven staan, of langer zolang een lokale herstelkopie ze nog gebruikt. Kopieën in eerdere reservekopieën blijven bestaan totdat je die reservekopieën verwijdert."
+  },
+  "hi": {
+    "title": "Motoring 1.7 और उसके बाद के वर्शन में दस्तावेज़ और तकनीकी जानकारी",
+    "stored": "अगर आप किसी वाहन के लिए दस्तावेज़ या तकनीकी जानकारी जोड़ते हैं, जैसे बीमा के काग़ज़ात, नंबर प्लेट या चेसिस नंबर, तो ऐप उन्हें आपके डिवाइस पर सेव करता है। आपके स्कैन किए गए पेज और आपकी चुनी हुई फ़ोटो या फ़ाइलों का आकार बदला जाता है और उन्हें मूल फ़ाइल के लोकेशन या कैमरा डेटा के बिना JPEG कॉपियों के रूप में सेव किया जाता है। पेज पर दिखाई देने वाली निजी जानकारी हटाई नहीं जाती।",
+    "copies": "iCloud सिंक चालू होने पर दस्तावेज़ और तकनीकी जानकारी आपके निजी iCloud डेटाबेस के ज़रिए सिंक होते हैं। वे पूरे बैकअप में भी शामिल होते हैं। iCloud Drive के बैकअप में पेज Motoring फ़ोल्डर में अलग फ़ाइलों के रूप में सेव होते हैं। ऐप बैकअप को एन्क्रिप्ट नहीं करता।",
+    "sharing": "किसी दस्तावेज़ का शीर्षक और उसकी समाप्ति तारीख़ रिमाइंडर नोटिफ़िकेशन में दिख सकती है। आपके दस्तावेज़ डेवलपर को कभी नहीं भेजे जाते। ऐप किसी दस्तावेज़ को केवल तभी साझा करता है जब आप उसे साझा करना चुनते हैं।",
+    "deleting": "किसी दस्तावेज़ को मिटाने पर वह आपके अन्य सिंक किए गए डिवाइसों से भी हट जाता है। उसके पेज लगभग 30 दिन डिवाइस पर रह सकते हैं, या उससे ज़्यादा समय तक, जब तक कोई स्थानीय रिकवरी कॉपी उनका इस्तेमाल कर रही हो। पुराने बैकअप में मौजूद कॉपियाँ तब तक बनी रहती हैं, जब तक आप उन बैकअप को मिटा नहीं देते।"
+  },
+  "id": {
+    "title": "Dokumen dan data teknis mulai Motoring 1.7",
+    "stored": "Jika Anda menambahkan dokumen atau data teknis untuk kendaraan, seperti dokumen asuransi, pelat nomor, atau nomor rangka (VIN), aplikasi menyimpannya di perangkat Anda. Halaman yang Anda pindai dan foto atau file yang Anda pilih diubah ukurannya dan disimpan sebagai salinan JPEG, tanpa data lokasi atau kamera dari file aslinya. Informasi pribadi yang terlihat di halaman tidak dihapus.",
+    "copies": "Saat sinkronisasi iCloud aktif, dokumen dan data teknis disinkronkan melalui basis data iCloud pribadi Anda. Dokumen dan data tersebut juga disertakan dalam cadangan lengkap. Dalam cadangan iCloud Drive, halaman disimpan sebagai file terpisah di folder Motoring. Aplikasi tidak mengenkripsi cadangan.",
+    "sharing": "Judul dan tanggal berakhir dokumen dapat muncul dalam pemberitahuan pengingat. Dokumen Anda tidak pernah dikirim ke pengembang. Aplikasi membagikan dokumen hanya saat Anda memilih untuk membagikannya.",
+    "deleting": "Menghapus dokumen juga menghapusnya dari perangkat Anda lainnya yang disinkronkan. Halamannya dapat tetap berada di perangkat selama sekitar 30 hari, atau lebih lama selama salinan pemulihan lokal masih menggunakannya. Salinan dalam cadangan sebelumnya tetap ada hingga Anda menghapus cadangan tersebut."
+  },
+  "pt-BR": {
+    "title": "Documentos e dados técnicos a partir do Motoring 1.7",
+    "stored": "Se você adicionar documentos ou dados técnicos de um veículo, como documentos do seguro, uma placa ou um número de chassi, o app os salvará no seu dispositivo. As páginas que você escaneia e as fotos ou os arquivos que escolhe são redimensionados e salvos como cópias JPEG, sem os dados de localização ou de câmera do original. As informações pessoais visíveis em uma página não são removidas.",
+    "copies": "Quando a sincronização com o iCloud está ativa, os documentos e os dados técnicos são sincronizados pelo seu banco de dados privado do iCloud. Eles também são incluídos nos backups completos. Nos backups no iCloud Drive, as páginas são salvas como arquivos separados na pasta Motoring. O app não criptografa os backups.",
+    "sharing": "O título e a data de término de um documento podem aparecer em uma notificação de lembrete. Seus documentos nunca são enviados ao desenvolvedor. O app compartilha um documento somente quando você escolhe compartilhá-lo.",
+    "deleting": "Excluir um documento também o remove dos seus outros dispositivos sincronizados. As páginas dele podem permanecer no dispositivo por cerca de 30 dias, ou por mais tempo enquanto uma cópia de recuperação local ainda as usar. As cópias em backups anteriores permanecem até que você exclua esses backups."
+  },
+  "zh-Hans": {
+    "title": "从 Motoring 1.7 开始的文档和技术参数",
+    "stored": "如果你为车辆添加文档或技术参数，例如保险文件、车牌号或车架号（VIN），App 会将其存储在你的设备上。你扫描的页面以及选择的照片或文件会被调整尺寸，并保存为 JPEG 副本，不含原件的位置或相机数据。页面上可见的个人信息不会被移除。",
+    "copies": "iCloud 同步开启时，文档和技术参数会通过你的私人 iCloud 数据库同步。它们也包含在完整备份中。在 iCloud 云盘备份中，页面会作为单独的文件保存在 Motoring 文件夹中。App 不会对备份进行加密。",
+    "sharing": "文档的标题和到期日期可能会显示在提醒通知中。你的文档绝不会发送给开发者。只有在你选择共享文档时，App 才会共享该文档。",
+    "deleting": "删除文档后，该文档也会从你的其他已同步设备上移除。其页面可能会在设备上保留约 30 天；如果本地恢复副本仍在使用这些页面，则可能保留更长时间。之前备份中的副本会一直保留，直到你删除这些备份。"
+  },
+  "ja": {
+    "title": "Motoring 1.7以降の書類と諸元",
+    "stored": "保険の書類、ナンバープレート、車台番号（VIN）など、車両の書類や諸元を追加すると、アプリはそれらをお使いのデバイスに保存します。スキャンしたページや選択した写真、ファイルは、サイズを変更し、元データの位置情報やカメラ情報を含まないJPEGのコピーとして保存されます。ページに写っている個人情報は削除されません。",
+    "copies": "iCloud同期がオンの場合、書類と諸元はユーザー専用のiCloudデータベースを通じて同期されます。完全バックアップにも含まれます。iCloud Driveのバックアップでは、ページはMotoringフォルダに個別のファイルとして保存されます。アプリはバックアップを暗号化しません。",
+    "sharing": "書類のタイトルと有効期限が、リマインダーの通知に表示される場合があります。書類が開発者に送信されることは決してありません。アプリが書類を共有するのは、ユーザーが共有することを選んだ場合だけです。",
+    "deleting": "書類を削除すると、同期しているほかのデバイスからも削除されます。書類のページは約30日間、またはローカルの復元用コピーがまだ使用している間はそれより長く、デバイスに残る場合があります。以前のバックアップ内のコピーは、そのバックアップを削除するまで残ります。"
+  },
+  "ro": {
+    "title": "Documente și date tehnice începând cu Motoring 1.7",
+    "stored": "Dacă adaugi documente sau date tehnice pentru un vehicul, cum ar fi acte de asigurare, un număr de înmatriculare sau o serie de șasiu, aplicația le salvează pe dispozitivul tău. Paginile pe care le scanezi și fotografiile sau fișierele pe care le alegi sunt redimensionate și salvate sub formă de copii JPEG, fără datele de localizare sau ale camerei din original. Informațiile personale vizibile pe o pagină nu sunt eliminate.",
+    "copies": "Când sincronizarea prin iCloud este activată, documentele și datele tehnice se sincronizează prin baza ta de date privată din iCloud. Ele sunt incluse și în copiile de siguranță complete. În cazul copiilor de siguranță din iCloud Drive, paginile sunt salvate ca fișiere separate în dosarul Motoring. Aplicația nu criptează copiile de siguranță.",
+    "sharing": "Titlul și data de expirare ale unui document pot apărea într-o notificare de memento. Documentele tale nu sunt trimise niciodată dezvoltatorului. Aplicația partajează un document doar atunci când alegi să îl partajezi.",
+    "deleting": "Ștergerea unui document îl elimină și de pe celelalte dispozitive sincronizate ale tale. Paginile lui pot rămâne pe dispozitiv aproximativ 30 de zile, sau mai mult cât timp o copie de recuperare locală le folosește încă. Copiile din copiile de siguranță anterioare rămân până când ștergi acele copii de siguranță."
+  },
+  "vi": {
+    "title": "Giấy tờ và thông số kỹ thuật từ Motoring 1.7",
+    "stored": "Nếu bạn thêm giấy tờ hoặc thông số kỹ thuật cho xe, chẳng hạn như giấy tờ bảo hiểm, biển số hoặc số khung (VIN), ứng dụng sẽ lưu chúng trên thiết bị của bạn. Các trang bạn quét và ảnh hoặc tệp bạn chọn được thay đổi kích thước và lưu dưới dạng bản sao JPEG, không có dữ liệu vị trí hoặc máy ảnh của bản gốc. Thông tin cá nhân hiển thị trên trang không bị xóa.",
+    "copies": "Khi bật đồng bộ iCloud, giấy tờ và thông số kỹ thuật được đồng bộ qua cơ sở dữ liệu iCloud riêng của bạn. Chúng cũng có trong các bản sao lưu đầy đủ. Trong các bản sao lưu iCloud Drive, các trang được lưu thành những tệp riêng biệt trong thư mục Motoring. Ứng dụng không mã hóa bản sao lưu.",
+    "sharing": "Tiêu đề và ngày hết hạn của giấy tờ có thể xuất hiện trong thông báo nhắc. Giấy tờ của bạn không bao giờ được gửi đến nhà phát triển. Ứng dụng chỉ chia sẻ giấy tờ khi bạn chọn chia sẻ giấy tờ đó.",
+    "deleting": "Khi bạn xóa một giấy tờ, giấy tờ đó cũng bị xóa khỏi các thiết bị đồng bộ khác của bạn. Các trang của giấy tờ có thể còn trên thiết bị trong khoảng 30 ngày, hoặc lâu hơn chừng nào một bản sao phục hồi cục bộ vẫn còn dùng các trang đó. Các bản sao trong những bản sao lưu trước đó vẫn còn cho đến khi bạn xóa các bản sao lưu đó."
+  },
+  "tr": {
+    "title": "Motoring 1.7 ve sonrasında belgeler ve teknik bilgiler",
+    "stored": "Bir araç için sigorta evrakı, plaka veya şasi numarası gibi belgeler ya da teknik bilgiler eklerseniz uygulama bunları aygıtınızda saklar. Taradığınız sayfalar ve seçtiğiniz fotoğraflar veya dosyalar yeniden boyutlandırılır ve orijinalin konum veya kamera verileri olmadan JPEG kopyaları olarak kaydedilir. Bir sayfada görünen kişisel bilgiler kaldırılmaz.",
+    "copies": "iCloud eşzamanlaması açıkken belgeler ve teknik bilgiler özel iCloud veri tabanınız üzerinden eşzamanlanır. Bunlar tam yedeklere de dahil edilir. iCloud Drive yedeklerinde sayfalar, Motoring klasörüne ayrı dosyalar olarak kaydedilir. Uygulama yedekleri şifrelemez.",
+    "sharing": "Bir belgenin başlığı ve bitiş tarihi, hatırlatıcı bildiriminde görünebilir. Belgeleriniz hiçbir zaman geliştiriciye gönderilmez. Uygulama bir belgeyi yalnızca siz paylaşmayı seçtiğinizde paylaşır.",
+    "deleting": "Bir belgeyi sildiğinizde belge, eşzamanlanan diğer aygıtlarınızdan da kaldırılır. Belgenin sayfaları aygıtta yaklaşık 30 gün veya yerel bir kurtarma kopyası bunları hâlâ kullandığı sürece daha uzun süre kalabilir. Önceki yedeklerdeki kopyalar, siz o yedekleri silene kadar kalır."
+  },
+  "cs": {
+    "title": "Dokumenty a technické údaje od verze Motoring 1.7",
+    "stored": "Pokud k vozidlu přidáte dokumenty nebo technické údaje, například doklady o pojištění, registrační značku nebo VIN, aplikace je uloží na vaše zařízení. Naskenovaným stránkám a vybraným fotkám nebo souborům aplikace změní velikost a uloží je jako kopie JPEG bez údajů o poloze a fotoaparátu z originálu. Osobní údaje viditelné na stránce se neodstraňují.",
+    "copies": "Při zapnuté synchronizaci přes iCloud se dokumenty a technické údaje synchronizují přes vaši soukromou databázi na iCloudu. Jsou také součástí úplných záloh. V zálohách ve službě iCloud Drive se stránky ukládají jako samostatné soubory ve složce Motoring. Aplikace zálohy nešifruje.",
+    "sharing": "Název a konec platnosti dokumentu se mohou zobrazit v oznámení s připomínkou. Vaše dokumenty se nikdy neposílají vývojáři. Aplikace sdílí dokument, jen když se ho rozhodnete sdílet.",
+    "deleting": "Smazáním se dokument odstraní i z vašich ostatních synchronizovaných zařízení. Jeho stránky mohou na zařízení zůstat přibližně 30 dní, a dokud je stále používá místní kopie pro obnovu, i déle. Kopie v dřívějších zálohách zůstávají, dokud tyto zálohy nesmažete."
+  },
+  "no": {
+    "title": "Dokumenter og tekniske data fra og med Motoring 1.7",
+    "stored": "Hvis du legger til dokumenter eller tekniske data for et kjøretøy, for eksempel forsikringspapirer, et registreringsnummer eller et understellsnummer, lagrer appen dem på enheten din. Sider du skanner, og bilder eller filer du velger, får endret størrelse og lagres som JPEG-kopier, uten posisjons- eller kameradataene fra originalen. Personlig informasjon som er synlig på en side, fjernes ikke.",
+    "copies": "Når iCloud-synkronisering er slått på, synkroniseres dokumenter og tekniske data via den private iCloud-databasen din. De er også med i fullstendige sikkerhetskopier. I sikkerhetskopier på iCloud Drive lagres sidene som separate filer i Motoring-mappen. Appen krypterer ikke sikkerhetskopier.",
+    "sharing": "Tittelen og sluttdatoen til et dokument kan vises i et påminnelsesvarsel. Dokumentene dine sendes aldri til utvikleren. Appen deler et dokument bare når du velger å dele det.",
+    "deleting": "Når du sletter et dokument, fjernes det også fra de andre synkroniserte enhetene dine. Sidene i dokumentet kan bli liggende på enheten i omtrent 30 dager, eller lenger så lenge en lokal gjenopprettingskopi fortsatt bruker dem. Kopier i tidligere sikkerhetskopier blir værende til du sletter disse sikkerhetskopiene."
+  },
+  "th": {
+    "title": "เอกสารและข้อมูลทางเทคนิคตั้งแต่ Motoring 1.7",
+    "stored": "หากคุณเพิ่มเอกสารหรือข้อมูลทางเทคนิคของรถ เช่น เอกสารประกันภัย ป้ายทะเบียน หรือเลขตัวถัง (VIN) แอปจะจัดเก็บไว้บนอุปกรณ์ของคุณ หน้าที่คุณสแกนและรูปภาพหรือไฟล์ที่คุณเลือกจะถูกปรับขนาดและบันทึกเป็นสำเนา JPEG โดยไม่มีข้อมูลตำแหน่งที่ตั้งหรือข้อมูลกล้องของต้นฉบับ ข้อมูลส่วนบุคคลที่มองเห็นได้บนหน้าจะไม่ถูกลบออก",
+    "copies": "เมื่อเปิดการซิงค์ iCloud เอกสารและข้อมูลทางเทคนิคจะซิงค์ผ่านฐานข้อมูล iCloud ส่วนตัวของคุณ และจะรวมอยู่ในข้อมูลสำรองแบบเต็มด้วย ในข้อมูลสำรองใน iCloud Drive หน้าต่างๆ ของเอกสารจะบันทึกเป็นไฟล์แยกกันในโฟลเดอร์ Motoring แอปไม่ได้เข้ารหัสข้อมูลสำรอง",
+    "sharing": "ชื่อและวันหมดอายุของเอกสารอาจปรากฏในการแจ้งเตือนของรายการเตือน เอกสารของคุณจะไม่ถูกส่งไปยังผู้พัฒนาไม่ว่าในกรณีใด แอปจะแชร์เอกสารเฉพาะเมื่อคุณเลือกที่จะแชร์เท่านั้น",
+    "deleting": "การลบเอกสารจะนำเอกสารนั้นออกจากอุปกรณ์อื่นของคุณที่ซิงค์ไว้ด้วย หน้าของเอกสารอาจยังอยู่บนอุปกรณ์ประมาณ 30 วัน หรือนานกว่านั้นตราบใดที่สำเนาสำหรับกู้คืนที่อยู่ในเครื่องยังใช้หน้าเหล่านั้นอยู่ สำเนาในข้อมูลสำรองก่อนหน้าจะยังคงอยู่จนกว่าคุณจะลบข้อมูลสำรองเหล่านั้น"
+  },
+  "gu-IN": {
+    "title": "Motoring 1.7 અને તે પછીનાં વર્ઝનમાં દસ્તાવેજો અને ટેકનિકલ માહિતી",
+    "stored": "જો તમે કોઈ વાહન માટે દસ્તાવેજો અથવા ટેકનિકલ માહિતી ઉમેરો, જેમ કે વીમાના કાગળો, નંબર પ્લેટ અથવા ચેસિસ નંબર, તો ઍપ તેમને તમારા ઉપકરણ પર સાચવે છે. તમે સ્કૅન કરેલાં પેજ અને તમે પસંદ કરેલા ફોટા અથવા ફાઇલોનું કદ બદલવામાં આવે છે અને મૂળ ફાઇલના સ્થાન અથવા કૅમેરાના ડેટા વિના તેમને JPEG નકલો તરીકે સાચવવામાં આવે છે. પેજ પર દેખાતી વ્યક્તિગત માહિતી દૂર કરવામાં આવતી નથી.",
+    "copies": "iCloud સિંક ચાલુ હોય ત્યારે દસ્તાવેજો અને ટેકનિકલ માહિતી તમારા ખાનગી iCloud ડેટાબેઝ દ્વારા સિંક થાય છે. તે સંપૂર્ણ બૅકઅપમાં પણ સામેલ હોય છે. iCloud Driveનાં બૅકઅપમાં પેજ Motoring ફોલ્ડરમાં અલગ ફાઇલો તરીકે સાચવવામાં આવે છે. ઍપ બૅકઅપને એન્ક્રિપ્ટ કરતી નથી.",
+    "sharing": "દસ્તાવેજનું શીર્ષક અને સમાપ્તિ તારીખ રિમાઇન્ડરની સૂચનામાં દેખાઈ શકે છે. તમારા દસ્તાવેજો ડેવલપરને ક્યારેય મોકલવામાં આવતા નથી. તમે દસ્તાવેજ શેર કરવાનું પસંદ કરો ત્યારે જ ઍપ તેને શેર કરે છે.",
+    "deleting": "દસ્તાવેજ કાઢી નાખવાથી તે તમારા સિંક થયેલા અન્ય ઉપકરણો પરથી પણ દૂર થાય છે. તેનાં પેજ લગભગ 30 દિવસ ઉપકરણ પર રહી શકે છે, અથવા કોઈ સ્થાનિક પુનઃપ્રાપ્તિ નકલ હજી તેમનો ઉપયોગ કરતી હોય ત્યાં સુધી વધુ સમય રહી શકે છે. પહેલાંનાં બૅકઅપમાંની નકલો તમે તે બૅકઅપ કાઢી ન નાખો ત્યાં સુધી રહે છે."
+  },
+  "pt-PT": {
+    "title": "Documentos e dados técnicos a partir do Motoring 1.7",
+    "stored": "Se adicionar documentos ou dados técnicos de um veículo, como documentos do seguro, uma matrícula ou um número de quadro, a app guarda-os no seu dispositivo. As páginas que digitaliza e as fotografias ou os ficheiros que escolhe são redimensionados e guardados como cópias JPEG, sem os dados de localização ou da câmara do original. As informações pessoais visíveis numa página não são removidas.",
+    "copies": "Quando a sincronização com o iCloud está ativa, os documentos e os dados técnicos são sincronizados através da sua base de dados privada do iCloud. Também são incluídos nas cópias de segurança completas. Nas cópias de segurança no iCloud Drive, as páginas são guardadas como ficheiros separados na pasta Motoring. A app não encripta as cópias de segurança.",
+    "sharing": "O título e a data de fim de um documento podem aparecer numa notificação de lembrete. Os seus documentos nunca são enviados ao programador. A app partilha um documento apenas quando escolhe partilhá-lo.",
+    "deleting": "Eliminar um documento também o remove dos seus outros dispositivos sincronizados. As respetivas páginas podem permanecer no dispositivo durante cerca de 30 dias, ou mais tempo enquanto uma cópia de recuperação local ainda as utilizar. As cópias incluídas em cópias de segurança anteriores permanecem até eliminar essas cópias de segurança."
+  },
+  "hu": {
+    "title": "Dokumentumok és műszaki adatok a Motoring 1.7-től",
+    "stored": "Ha dokumentumokat vagy műszaki adatokat adsz hozzá egy járműhöz, például biztosítási papírokat, rendszámot vagy alvázszámot, az alkalmazás az eszközödön tárolja őket. Az általad beszkennelt oldalakat, valamint az általad kiválasztott fotókat vagy fájlokat az alkalmazás átméretezi, és JPEG-másolatként menti, az eredeti hely- és kameraadatai nélkül. Az oldalakon látható személyes adatokat nem távolítja el.",
+    "copies": "Ha az iCloud-szinkronizálás be van kapcsolva, a dokumentumok és a műszaki adatok a privát iCloud-adatbázisodon keresztül szinkronizálódnak. A teljes biztonsági másolatok is tartalmazzák őket. Az iCloud Drive-on tárolt biztonsági másolatoknál az oldalak külön fájlokként, a Motoring mappába lesznek mentve. Az alkalmazás nem titkosítja a biztonsági másolatokat.",
+    "sharing": "Egy dokumentum címe és lejárati dátuma megjelenhet az emlékeztető értesítésben. A dokumentumaidat az alkalmazás soha nem küldi el a fejlesztőnek. Az alkalmazás csak akkor oszt meg egy dokumentumot, ha te a megosztása mellett döntesz.",
+    "deleting": "Ha törölsz egy dokumentumot, az a többi szinkronizált eszközödről is törlődik. Az oldalai körülbelül 30 napig az eszközön maradhatnak, vagy tovább is, amíg egy helyi helyreállítási másolat még használja őket. A korábbi biztonsági másolatokban lévő példányok megmaradnak, amíg nem törlöd azokat a biztonsági másolatokat."
+  },
+  "mr-IN": {
+    "title": "Motoring 1.7 पासून कागदपत्रे आणि तांत्रिक माहिती",
+    "stored": "तुम्ही वाहनाची कागदपत्रे किंवा तांत्रिक माहिती जोडल्यास, जसे की विम्याची कागदपत्रे, नंबर प्लेट किंवा चेसिस नंबर (VIN), ॲप ती तुमच्या उपकरणावर सेव्ह करते. तुम्ही स्कॅन केलेली पाने आणि निवडलेले फोटो किंवा फाइल्स यांचा आकार बदलला जातो आणि ते JPEG प्रती म्हणून सेव्ह केले जातात; त्यांत मूळ फाइलमधील स्थानाचा किंवा कॅमेऱ्याचा डेटा नसतो. पानावर दिसणारी वैयक्तिक माहिती काढून टाकली जात नाही.",
+    "copies": "iCloud सिंक चालू असताना, कागदपत्रे आणि तांत्रिक माहिती तुमच्या खासगी iCloud डेटाबेसद्वारे सिंक होतात. ती पूर्ण बॅकअपमध्येही समाविष्ट असतात. iCloud Drive मधील बॅकअपमध्ये पाने Motoring फोल्डरमध्ये स्वतंत्र फाइल्स म्हणून सेव्ह केली जातात. ॲप बॅकअप एन्क्रिप्ट करत नाही.",
+    "sharing": "कागदपत्राचे शीर्षक आणि मुदत संपण्याची तारीख स्मरणपत्राच्या नोटिफिकेशनमध्ये दिसू शकते. तुमची कागदपत्रे विकसकाला कधीही पाठवली जात नाहीत. तुम्ही कागदपत्र शेअर करण्याचे निवडता तेव्हाच ॲप ते शेअर करते.",
+    "deleting": "कागदपत्र हटवल्यास ते तुमच्या सिंक केलेल्या इतर उपकरणांवरूनही काढून टाकले जाते. त्याची पाने सुमारे 30 दिवस उपकरणावर राहू शकतात, किंवा स्थानिक पुनर्प्राप्ती प्रत ती अजूनही वापरत असेल तोपर्यंत त्याहून जास्त काळ राहू शकतात. आधीच्या बॅकअपमधील प्रती, तुम्ही ते बॅकअप हटवेपर्यंत राहतात."
+  },
+  "pa-IN": {
+    "title": "Motoring 1.7 ਤੋਂ ਦਸਤਾਵੇਜ਼ ਅਤੇ ਤਕਨੀਕੀ ਜਾਣਕਾਰੀ",
+    "stored": "ਜੇ ਤੁਸੀਂ ਕਿਸੇ ਵਾਹਨ ਲਈ ਦਸਤਾਵੇਜ਼ ਜਾਂ ਤਕਨੀਕੀ ਜਾਣਕਾਰੀ ਜੋੜਦੇ ਹੋ, ਜਿਵੇਂ ਕਿ ਬੀਮੇ ਦੇ ਕਾਗਜ਼, ਨੰਬਰ ਪਲੇਟ ਜਾਂ ਚੈਸੀ ਨੰਬਰ (VIN), ਤਾਂ ਐਪ ਇਨ੍ਹਾਂ ਨੂੰ ਤੁਹਾਡੇ ਡਿਵਾਈਸ ’ਤੇ ਸੰਭਾਲਦੀ ਹੈ। ਤੁਹਾਡੇ ਵੱਲੋਂ ਸਕੈਨ ਕੀਤੇ ਪੰਨਿਆਂ ਅਤੇ ਚੁਣੀਆਂ ਫ਼ੋਟੋਆਂ ਜਾਂ ਫ਼ਾਈਲਾਂ ਦਾ ਆਕਾਰ ਬਦਲ ਕੇ ਉਨ੍ਹਾਂ ਨੂੰ JPEG ਕਾਪੀਆਂ ਵਜੋਂ ਸੰਭਾਲਿਆ ਜਾਂਦਾ ਹੈ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਅਸਲ ਫ਼ਾਈਲ ਦੇ ਟਿਕਾਣੇ ਜਾਂ ਕੈਮਰੇ ਦਾ ਡਾਟਾ ਨਹੀਂ ਹੁੰਦਾ। ਪੰਨੇ ’ਤੇ ਦਿਖਾਈ ਦੇਣ ਵਾਲੀ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਹਟਾਈ ਨਹੀਂ ਜਾਂਦੀ।",
+    "copies": "iCloud ਸਿੰਕ ਚਾਲੂ ਹੋਣ ’ਤੇ ਦਸਤਾਵੇਜ਼ ਅਤੇ ਤਕਨੀਕੀ ਜਾਣਕਾਰੀ ਤੁਹਾਡੇ ਨਿੱਜੀ iCloud ਡਾਟਾਬੇਸ ਰਾਹੀਂ ਸਿੰਕ ਹੁੰਦੇ ਹਨ। ਇਹ ਪੂਰੇ ਬੈਕਅੱਪ ਵਿੱਚ ਵੀ ਸ਼ਾਮਲ ਹੁੰਦੇ ਹਨ। iCloud Drive ਬੈਕਅੱਪ ਵਿੱਚ ਪੰਨੇ Motoring ਫੋਲਡਰ ਵਿੱਚ ਵੱਖਰੀਆਂ ਫ਼ਾਈਲਾਂ ਵਜੋਂ ਸੰਭਾਲੇ ਜਾਂਦੇ ਹਨ। ਐਪ ਬੈਕਅੱਪ ਨੂੰ ਐਨਕ੍ਰਿਪਟ ਨਹੀਂ ਕਰਦੀ।",
+    "sharing": "ਦਸਤਾਵੇਜ਼ ਦਾ ਸਿਰਲੇਖ ਅਤੇ ਮਿਆਦ ਖਤਮ ਹੋਣ ਦੀ ਤਾਰੀਖ ਰਿਮਾਈਂਡਰ ਦੀ ਸੂਚਨਾ ਵਿੱਚ ਦਿਖਾਈ ਦੇ ਸਕਦੇ ਹਨ। ਤੁਹਾਡੇ ਦਸਤਾਵੇਜ਼ ਕਦੇ ਵੀ ਡਿਵੈਲਪਰ ਨੂੰ ਨਹੀਂ ਭੇਜੇ ਜਾਂਦੇ। ਐਪ ਕੋਈ ਦਸਤਾਵੇਜ਼ ਸਿਰਫ਼ ਉਦੋਂ ਹੀ ਸਾਂਝਾ ਕਰਦੀ ਹੈ ਜਦੋਂ ਤੁਸੀਂ ਇਸ ਨੂੰ ਸਾਂਝਾ ਕਰਨਾ ਚੁਣਦੇ ਹੋ।",
+    "deleting": "ਦਸਤਾਵੇਜ਼ ਮਿਟਾਉਣ ਨਾਲ ਇਹ ਤੁਹਾਡੇ ਸਿੰਕ ਕੀਤੇ ਹੋਰ ਡਿਵਾਈਸਾਂ ਤੋਂ ਵੀ ਹਟ ਜਾਂਦਾ ਹੈ। ਇਸ ਦੇ ਪੰਨੇ ਲਗਭਗ 30 ਦਿਨ ਡਿਵਾਈਸ ’ਤੇ ਰਹਿ ਸਕਦੇ ਹਨ, ਜਾਂ ਉਸ ਤੋਂ ਵੱਧ ਸਮਾਂ ਜਦੋਂ ਤੱਕ ਕੋਈ ਸਥਾਨਕ ਰਿਕਵਰੀ ਕਾਪੀ ਇਨ੍ਹਾਂ ਨੂੰ ਹਾਲੇ ਵੀ ਵਰਤ ਰਹੀ ਹੋਵੇ। ਪਹਿਲਾਂ ਦੇ ਬੈਕਅੱਪ ਵਿਚਲੀਆਂ ਕਾਪੀਆਂ ਉਦੋਂ ਤੱਕ ਰਹਿੰਦੀਆਂ ਹਨ ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਉਹ ਬੈਕਅੱਪ ਨਹੀਂ ਮਿਟਾਉਂਦੇ।"
+  },
+  "ms": {
+    "title": "Dokumen dan data teknikal mulai Motoring 1.7",
+    "stored": "Jika anda menambah dokumen atau data teknikal untuk kenderaan, seperti dokumen insurans, nombor plat atau nombor casis (VIN), aplikasi menyimpannya pada peranti anda. Halaman yang anda imbas dan foto atau fail yang anda pilih diubah saiznya dan disimpan sebagai salinan JPEG, tanpa data lokasi atau kamera daripada yang asal. Maklumat peribadi yang kelihatan pada halaman tidak dibuang.",
+    "copies": "Apabila penyegerakan iCloud dihidupkan, dokumen dan data teknikal disegerakkan melalui pangkalan data iCloud peribadi anda. Dokumen dan data ini juga disertakan dalam sandaran penuh. Dalam sandaran iCloud Drive, halaman disimpan sebagai fail berasingan dalam folder Motoring. Aplikasi tidak menyulitkan sandaran.",
+    "sharing": "Tajuk dan tarikh tamat dokumen boleh muncul dalam pemberitahuan peringatan. Dokumen anda tidak sekali-kali dihantar kepada pembangun. Aplikasi berkongsi dokumen hanya apabila anda memilih untuk berkongsinya.",
+    "deleting": "Memadamkan dokumen juga membuangnya daripada peranti anda yang lain yang disegerakkan. Halamannya boleh kekal pada peranti selama kira-kira 30 hari, atau lebih lama selagi salinan pemulihan setempat masih menggunakannya. Salinan dalam sandaran terdahulu kekal sehingga anda memadamkan sandaran tersebut."
+  },
+  "fi": {
+    "title": "Asiakirjat ja tekniset tiedot Motoring 1.7:stä alkaen",
+    "stored": "Jos lisäät ajoneuvolle asiakirjoja tai teknisiä tietoja, kuten vakuutuspapereita, rekisterinumeron tai valmistenumeron, sovellus tallentaa ne laitteellesi. Skannaamiesi sivujen ja valitsemiesi kuvien tai tiedostojen kokoa muutetaan, ja ne tallennetaan JPEG-kopioina ilman alkuperäisen sijainti- tai kameratietoja. Sivulla näkyviä henkilökohtaisia tietoja ei poisteta.",
+    "copies": "Kun iCloud-synkronointi on käytössä, asiakirjat ja tekniset tiedot synkronoidaan yksityisen iCloud-tietokantasi kautta. Ne sisältyvät myös täysiin varmuuskopioihin. iCloud Drive -varmuuskopioissa sivut tallennetaan erillisinä tiedostoina Motoring-kansioon. Sovellus ei salaa varmuuskopioita.",
+    "sharing": "Asiakirjan nimi ja päättymispäivä voivat näkyä muistutusilmoituksessa. Asiakirjojasi ei koskaan lähetetä kehittäjälle. Sovellus jakaa asiakirjan vain, kun päätät jakaa sen.",
+    "deleting": "Kun poistat asiakirjan, se poistetaan myös muilta synkronoiduilta laitteiltasi. Sen sivut voivat säilyä laitteella noin 30 päivää, tai pidempään niin kauan kuin paikallinen palautuskopio vielä käyttää niitä. Aiemmissa varmuuskopioissa olevat kopiot säilyvät, kunnes poistat kyseiset varmuuskopiot."
+  },
+  "sv": {
+    "title": "Dokument och tekniska data från och med Motoring 1.7",
+    "stored": "Om du lägger till dokument eller tekniska data för ett fordon, till exempel försäkringshandlingar, ett registreringsnummer eller ett chassinummer, sparar appen dem på din enhet. Sidor du skannar och bilder eller filer du väljer får ändrad storlek och sparas som JPEG-kopior, utan originalets plats- eller kameradata. Personlig information som syns på en sida tas inte bort.",
+    "copies": "När iCloud-synkronisering är aktiverad synkroniseras dokument och tekniska data via din privata iCloud-databas. De ingår också i fullständiga säkerhetskopior. I säkerhetskopior på iCloud Drive sparas sidorna som separata filer i mappen Motoring. Appen krypterar inte säkerhetskopior.",
+    "sharing": "Ett dokuments titel och slutdatum kan visas i en påminnelsenotis. Dina dokument skickas aldrig till utvecklaren. Appen delar ett dokument endast när du väljer att dela det.",
+    "deleting": "När du raderar ett dokument tas det också bort från dina andra synkroniserade enheter. Dokumentets sidor kan finnas kvar på enheten i ungefär 30 dagar, eller längre så länge en lokal återställningskopia fortfarande använder dem. Kopior i tidigare säkerhetskopior finns kvar tills du raderar de säkerhetskopiorna."
+  },
+  "ko": {
+    "title": "서류 및 제원(Motoring 1.7부터)",
+    "stored": "보험 서류, 번호판, 차대번호(VIN)와 같은 차량의 서류나 제원을 추가하면 앱이 이를 사용자의 기기에 저장합니다. 스캔한 페이지와 선택한 사진 또는 파일은 크기가 조정되고, 원본의 위치 정보나 카메라 정보가 없는 JPEG 사본으로 저장됩니다. 페이지에 보이는 개인정보는 제거되지 않습니다.",
+    "copies": "iCloud 동기화가 켜져 있으면 서류와 제원이 사용자의 비공개 iCloud 데이터베이스를 통해 동기화됩니다. 전체 백업에도 포함됩니다. iCloud Drive 백업에서는 페이지가 Motoring 폴더에 별도의 파일로 저장됩니다. 앱은 백업을 암호화하지 않습니다.",
+    "sharing": "서류의 제목과 만료일이 알림 메시지에 표시될 수 있습니다. 서류는 개발자에게 절대 전송되지 않습니다. 앱은 사용자가 공유하기로 선택한 경우에만 서류를 공유합니다.",
+    "deleting": "서류를 삭제하면 동기화된 다른 기기에서도 제거됩니다. 서류의 페이지는 약 30일 동안, 또는 로컬 복구용 사본이 아직 사용 중인 동안에는 그보다 오래 기기에 남아 있을 수 있습니다. 이전 백업에 있는 사본은 해당 백업을 삭제할 때까지 남아 있습니다."
+  },
+  "da": {
+    "title": "Dokumenter og tekniske data fra og med Motoring 1.7",
+    "stored": "Hvis du tilføjer dokumenter eller tekniske data for et køretøj, f.eks. forsikringspapirer, en nummerplade eller et stelnummer, gemmer appen dem på din enhed. Sider, du scanner, og fotos eller filer, du vælger, får ændret størrelse og gemmes som JPEG-kopier uden originalens lokalitets- eller kameradata. Personlige oplysninger, der er synlige på en side, fjernes ikke.",
+    "copies": "Når iCloud-synkronisering er slået til, synkroniseres dokumenter og tekniske data via din private iCloud-database. De er også med i fulde sikkerhedskopier. I sikkerhedskopier i iCloud Drive gemmes siderne som separate filer i mappen Motoring. Appen krypterer ikke sikkerhedskopier.",
+    "sharing": "Et dokuments titel og slutdato kan blive vist i en påmindelsesnotifikation. Dine dokumenter sendes aldrig til udvikleren. Appen deler kun et dokument, når du vælger at dele det.",
+    "deleting": "Når du sletter et dokument, fjernes det også fra dine andre synkroniserede enheder. Dokumentets sider kan blive liggende på enheden i ca. 30 dage, eller længere så længe en lokal gendannelseskopi stadig bruger dem. Kopier i tidligere sikkerhedskopier bevares, indtil du sletter de pågældende sikkerhedskopier."
+  },
+  "ur-PK": {
+    "title": "‏Motoring 1.7 سے دستاویزات اور تکنیکی معلومات",
+    "stored": "اگر آپ کسی گاڑی کی دستاویزات یا تکنیکی معلومات شامل کریں، جیسے بیمے کے کاغذات، نمبر پلیٹ یا چیسس نمبر (VIN)، تو ایپ انہیں آپ کی ڈیوائس پر محفوظ کرتی ہے۔ آپ کے اسکین کیے ہوئے صفحات اور منتخب کی ہوئی تصاویر یا فائلوں کا سائز بدل کر انہیں JPEG نقول کے طور پر محفوظ کیا جاتا ہے، جن میں اصل کے مقام یا کیمرے کا ڈیٹا نہیں ہوتا۔ صفحے پر نظر آنے والی ذاتی معلومات ہٹائی نہیں جاتیں۔",
+    "copies": "جب iCloud سنک آن ہو تو دستاویزات اور تکنیکی معلومات آپ کے نجی iCloud ڈیٹابیس کے ذریعے سنک ہوتی ہیں۔ یہ مکمل بیک اپ میں بھی شامل ہوتی ہیں۔ iCloud Drive کے بیک اپ میں صفحات Motoring فولڈر میں الگ فائلوں کے طور پر محفوظ ہوتے ہیں۔ ایپ بیک اپ کی خفیہ کاری نہیں کرتی۔",
+    "sharing": "دستاویز کا عنوان اور آخری تاریخ یاددہانی کے نوٹیفکیشن میں ظاہر ہو سکتے ہیں۔ آپ کی دستاویزات کبھی ڈویلپر کو نہیں بھیجی جاتیں۔ ایپ کوئی دستاویز صرف اسی وقت شیئر کرتی ہے جب آپ اسے شیئر کرنے کا انتخاب کریں۔",
+    "deleting": "دستاویز حذف کرنے سے وہ آپ کی سنک شدہ دیگر ڈیوائسز سے بھی ہٹ جاتی ہے۔ اس کے صفحات تقریباً 30 دن ڈیوائس پر رہ سکتے ہیں، یا اس سے زیادہ عرصہ جب تک بحالی کی کوئی مقامی نقل انہیں استعمال کر رہی ہو۔ پہلے کے بیک اپ میں موجود نقول اس وقت تک رہتی ہیں جب تک آپ وہ بیک اپ حذف نہ کر دیں۔"
+  },
+  "or-IN": {
+    "title": "Motoring 1.7 ଠାରୁ ଡକ୍ୟୁମେଣ୍ଟ ଏବଂ ବୈଷୟିକ ତଥ୍ୟ",
+    "stored": "ଯଦି ଆପଣ କୌଣସି ଯାନ ପାଇଁ ଡକ୍ୟୁମେଣ୍ଟ କିମ୍ବା ବୈଷୟିକ ତଥ୍ୟ ଯୋଡ଼ନ୍ତି, ଯେପରିକି ବୀମା କାଗଜପତ୍ର, ନମ୍ବର ପ୍ଲେଟ୍ କିମ୍ବା ଚେସିସ୍ ନମ୍ବର (VIN), ତେବେ ଆପ୍ ସେଗୁଡ଼ିକୁ ଆପଣଙ୍କ ଡିଭାଇସ୍‌ରେ ସେଭ୍ କରେ। ଆପଣ ସ୍କାନ୍ କରୁଥିବା ପୃଷ୍ଠା ଏବଂ ବାଛୁଥିବା ଫଟୋ କିମ୍ବା ଫାଇଲ୍‌ର ଆକାର ବଦଳାଯାଏ ଏବଂ ସେଗୁଡ଼ିକ JPEG କପି ଭାବରେ ସେଭ୍ ହୁଏ; ଏଥିରେ ମୂଳ ଫାଇଲ୍‌ର ଅବସ୍ଥାନ କିମ୍ବା କ୍ୟାମେରା ତଥ୍ୟ ନଥାଏ। ପୃଷ୍ଠାରେ ଦେଖାଯାଉଥିବା ବ୍ୟକ୍ତିଗତ ସୂଚନା ହଟାଯାଏ ନାହିଁ।",
+    "copies": "iCloud ସିଙ୍କ୍ ଚାଲୁ ଥିଲେ, ଡକ୍ୟୁମେଣ୍ଟ ଏବଂ ବୈଷୟିକ ତଥ୍ୟ ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ iCloud ଡାଟାବେସ୍ ମାଧ୍ୟମରେ ସିଙ୍କ୍ ହୁଏ। ଏଗୁଡ଼ିକ ସମ୍ପୂର୍ଣ୍ଣ ବ୍ୟାକଅପ୍‌ରେ ମଧ୍ୟ ରହେ। iCloud Drive ବ୍ୟାକଅପ୍‌ରେ ପୃଷ୍ଠାଗୁଡ଼ିକ Motoring ଫୋଲ୍ଡର୍‌ରେ ଅଲଗା ଅଲଗା ଫାଇଲ୍ ଭାବରେ ସେଭ୍ ହୁଏ। ଆପ୍ ବ୍ୟାକଅପ୍‌କୁ ଏନ୍‌କ୍ରିପ୍ଟ କରେ ନାହିଁ।",
+    "sharing": "ଡକ୍ୟୁମେଣ୍ଟର ଶୀର୍ଷକ ଏବଂ ଅବଧି ଶେଷ ହେବା ତାରିଖ ରିମାଇଣ୍ଡର୍ ନୋଟିଫିକେସନ୍‌ରେ ଦେଖାଯାଇପାରେ। ଆପଣଙ୍କ ଡକ୍ୟୁମେଣ୍ଟ କେବେବି ଡେଭେଲପର୍‌ଙ୍କୁ ପଠାଯାଏ ନାହିଁ। ଆପଣ ଡକ୍ୟୁମେଣ୍ଟ ସେୟାର୍ କରିବାକୁ ବାଛିଲେ ହିଁ ଆପ୍ ତାହା ସେୟାର୍ କରେ।",
+    "deleting": "ଡକ୍ୟୁମେଣ୍ଟ ଡିଲିଟ୍ କଲେ ତାହା ଆପଣଙ୍କର ସିଙ୍କ୍ ହୋଇଥିବା ଅନ୍ୟ ଡିଭାଇସ୍‌ଗୁଡ଼ିକରୁ ମଧ୍ୟ ହଟିଯାଏ। ଏହାର ପୃଷ୍ଠାଗୁଡ଼ିକ ପ୍ରାୟ 30 ଦିନ ଡିଭାଇସ୍‌ରେ ରହିପାରେ, କିମ୍ବା କୌଣସି ସ୍ଥାନୀୟ ପୁନରୁଦ୍ଧାର କପି ସେଗୁଡ଼ିକୁ ବ୍ୟବହାର କରୁଥିବା ପର୍ଯ୍ୟନ୍ତ ତା’ଠାରୁ ଅଧିକ ସମୟ ରହିପାରେ। ପୂର୍ବ ବ୍ୟାକଅପ୍‌ଗୁଡ଼ିକରେ ଥିବା କପି, ଆପଣ ସେହି ବ୍ୟାକଅପ୍‌ଗୁଡ଼ିକୁ ଡିଲିଟ୍ ନକରିବା ପର୍ଯ୍ୟନ୍ତ ରହେ।"
+  },
+  "sl-SI": {
+    "title": "Dokumenti in tehnični podatki od različice Motoring 1.7",
+    "stored": "Če za vozilo dodate dokumente ali tehnične podatke, na primer dokumente o zavarovanju, registrsko oznako ali številko šasije (VIN), jih aplikacija shrani v vaši napravi. Stranem, ki jih optično preberete, ter fotografijam ali datotekam, ki jih izberete, aplikacija spremeni velikost in jih shrani kot kopije JPEG brez podatkov izvirnika o lokaciji in fotoaparatu. Osebni podatki, vidni na strani, se ne odstranijo.",
+    "copies": "Ko je sinhronizacija prek storitve iCloud vklopljena, se dokumenti in tehnični podatki sinhronizirajo prek vaše zasebne zbirke podatkov v storitvi iCloud. Vključeni so tudi v popolne varnostne kopije. V varnostnih kopijah v iCloud Drive so strani shranjene kot ločene datoteke v mapi Motoring. Aplikacija varnostnih kopij ne šifrira.",
+    "sharing": "Naslov in datum poteka dokumenta se lahko prikažeta v obvestilu opomnika. Vaši dokumenti se nikoli ne pošljejo razvijalcu. Aplikacija deli dokument samo, ko se odločite, da ga želite deliti.",
+    "deleting": "Z izbrisom se dokument odstrani tudi iz drugih vaših sinhroniziranih naprav. Njegove strani lahko ostanejo v napravi približno 30 dni, lahko pa tudi dlje, dokler jih še uporablja lokalna obnovitvena kopija. Kopije v prejšnjih varnostnih kopijah ostanejo, dokler teh varnostnih kopij ne izbrišete."
+  },
+  "de-DE": {
+    "title": "Dokumente und technische Daten ab Motoring 1.7",
+    "stored": "Wenn du für ein Fahrzeug Dokumente oder technische Daten hinzufügst, zum Beispiel Versicherungsunterlagen, ein Kennzeichen oder eine FIN, speichert die App sie auf deinem Gerät. Seiten, die du scannst, sowie Fotos oder Dateien, die du auswählst, werden in der Größe angepasst und als JPEG-Kopien gespeichert, ohne die Standort- oder Kameradaten des Originals. Persönliche Informationen, die auf einer Seite sichtbar sind, werden nicht entfernt.",
+    "copies": "Wenn die iCloud-Synchronisierung aktiviert ist, werden Dokumente und technische Daten über deine private iCloud-Datenbank synchronisiert. Sie sind auch in vollständigen Sicherungen enthalten. Bei Sicherungen in iCloud Drive werden die Seiten als separate Dateien im Ordner „Motoring“ gespeichert. Die App verschlüsselt Sicherungen nicht.",
+    "sharing": "Titel und Enddatum eines Dokuments können in einer Erinnerungsmitteilung erscheinen. Deine Dokumente werden niemals an den Entwickler gesendet. Die App teilt ein Dokument nur, wenn du dich dafür entscheidest, es zu teilen.",
+    "deleting": "Wenn du ein Dokument löschst, wird es auch von deinen anderen synchronisierten Geräten entfernt. Seine Seiten können noch etwa 30 Tage auf dem Gerät verbleiben, oder länger, solange eine lokale Wiederherstellungskopie sie noch verwendet. Kopien in früheren Sicherungen bleiben erhalten, bis du diese Sicherungen löschst."
+  },
+  "ta-IN": {
+    "title": "Motoring 1.7 முதல் ஆவணங்களும் தொழில்நுட்பத் தகவலும்",
+    "stored": "காப்பீட்டு ஆவணங்கள், நம்பர் பிளேட் அல்லது சேஸிஸ் எண் (VIN) போன்ற வாகனத்திற்கான ஆவணங்களை அல்லது தொழில்நுட்பத் தகவலை நீங்கள் சேர்த்தால், செயலி அவற்றை உங்கள் சாதனத்தில் சேமிக்கும். நீங்கள் ஸ்கேன் செய்யும் பக்கங்களும் தேர்ந்தெடுக்கும் படங்கள் அல்லது கோப்புகளும் அளவு மாற்றப்பட்டு, அசலின் இருப்பிடத் தரவு அல்லது கேமரா தரவு இல்லாமல் JPEG நகல்களாகச் சேமிக்கப்படும். பக்கத்தில் தெரியும் தனிப்பட்ட தகவல்கள் அகற்றப்படுவதில்லை.",
+    "copies": "iCloud ஒத்திசைவு இயக்கத்தில் இருக்கும்போது, ஆவணங்களும் தொழில்நுட்பத் தகவலும் உங்கள் தனிப்பட்ட iCloud தரவுத்தளம் வழியாக ஒத்திசைக்கப்படும். அவை முழுக் காப்புப்பிரதிகளிலும் சேர்க்கப்படும். iCloud Drive காப்புப்பிரதிகளில், பக்கங்கள் Motoring கோப்புறையில் தனித்தனிக் கோப்புகளாகச் சேமிக்கப்படும். செயலி காப்புப்பிரதிகளைக் குறியாக்கம் செய்வதில்லை.",
+    "sharing": "ஆவணத்தின் தலைப்பும் முடிவுத் தேதியும் நினைவூட்டல் அறிவிப்பில் தோன்றலாம். உங்கள் ஆவணங்கள் ஒருபோதும் டெவலப்பருக்கு அனுப்பப்படுவதில்லை. நீங்கள் ஓர் ஆவணத்தைப் பகிரத் தேர்வுசெய்தால் மட்டுமே செயலி அதைப் பகிரும்.",
+    "deleting": "ஓர் ஆவணத்தை நீக்கினால், ஒத்திசைக்கப்பட்ட உங்கள் பிற சாதனங்களிலிருந்தும் அது அகற்றப்படும். அதன் பக்கங்கள் சுமார் 30 நாட்கள் சாதனத்தில் இருக்கலாம்; அல்லது உள்ளூர் மீட்பு நகல் அவற்றை இன்னும் பயன்படுத்தும் வரை அதைவிட நீண்ட காலம் இருக்கலாம். முந்தைய காப்புப்பிரதிகளில் உள்ள நகல்கள், அந்தக் காப்புப்பிரதிகளை நீங்கள் நீக்கும் வரை இருக்கும்."
+  },
+  "ru": {
+    "title": "Документы и технические данные начиная с Motoring 1.7",
+    "stored": "Если вы добавляете документы или технические данные транспортного средства, например страховые документы, госномер или VIN, приложение сохраняет их на вашем устройстве. У отсканированных страниц и выбранных фотографий или файлов изменяется размер, и они сохраняются как копии JPEG без данных оригинала о местоположении и камере. Личная информация, видимая на странице, не удаляется.",
+    "copies": "Когда включена синхронизация через iCloud, документы и технические данные синхронизируются через вашу личную базу данных iCloud. Они также входят в полные резервные копии. В резервных копиях в iCloud Drive страницы сохраняются как отдельные файлы в папке Motoring. Приложение не шифрует резервные копии.",
+    "sharing": "Заголовок и срок действия документа могут отображаться в уведомлении с напоминанием. Ваши документы никогда не отправляются разработчику. Приложение делится документом, только когда вы сами решаете им поделиться.",
+    "deleting": "При удалении документ удаляется и с других ваших синхронизированных устройств. Его страницы могут оставаться на устройстве около 30 дней, а пока их ещё использует локальная копия для восстановления, — и дольше. Копии в более ранних резервных копиях остаются, пока вы не удалите эти резервные копии."
+  },
+  "ar-SA": {
+    "title": "المستندات والبيانات الفنية بدءًا من Motoring 1.7",
+    "stored": "إذا أضفت مستندات أو بيانات فنية لمركبة، مثل أوراق التأمين أو رقم اللوحة أو رقم الهيكل (VIN)، يحفظها التطبيق على جهازك. يتم تغيير حجم الصفحات التي تمسحها ضوئيًا والصور أو الملفات التي تختارها، وتُحفظ كنسخ JPEG من دون بيانات الموقع أو الكاميرا الموجودة في الأصل. لا تتم إزالة المعلومات الشخصية الظاهرة في الصفحة.",
+    "copies": "عند تشغيل مزامنة iCloud، تتم مزامنة المستندات والبيانات الفنية من خلال قاعدة بياناتك الخاصة في iCloud. كما تُضمَّن في النسخ الاحتياطية الكاملة. في نُسخ iCloud Drive الاحتياطية، تُحفظ الصفحات كملفات منفصلة في مجلد Motoring. لا يشفّر التطبيق النسخ الاحتياطية.",
+    "sharing": "قد يظهر عنوان المستند وتاريخ انتهائه في إشعار تذكير. لا تُرسل مستنداتك إلى المطوّر أبدًا. لا يشارك التطبيق أي مستند إلا عندما تختار مشاركته.",
+    "deleting": "يؤدي حذف مستند إلى إزالته أيضًا من أجهزتك الأخرى التي تتم مزامنتها. قد تبقى صفحاته على الجهاز لمدة 30 يومًا تقريبًا، أو لمدة أطول ما دامت نسخة استرداد محلية لا تزال تستخدمها. تبقى النسخ الموجودة في النسخ الاحتياطية السابقة إلى أن تحذف تلك النسخ الاحتياطية."
+  },
+  "fr-FR": {
+    "title": "Documents et données techniques à partir de Motoring 1.7",
+    "stored": "Si vous ajoutez des documents ou des données techniques pour un véhicule, comme des papiers d’assurance, une plaque d’immatriculation ou un VIN, l’app les enregistre sur votre appareil. Les pages que vous numérisez et les photos ou fichiers que vous choisissez sont redimensionnés et enregistrés sous forme de copies JPEG, sans les données de localisation ni d’appareil photo de l’original. Les informations personnelles visibles sur une page ne sont pas supprimées.",
+    "copies": "Lorsque la synchronisation iCloud est activée, les documents et les données techniques sont synchronisés via votre base de données iCloud privée. Ils sont également inclus dans les sauvegardes complètes. Dans les sauvegardes sur iCloud Drive, les pages sont enregistrées sous forme de fichiers distincts dans le dossier Motoring. L’app ne chiffre pas les sauvegardes.",
+    "sharing": "Le titre et la date de fin d’un document peuvent apparaître dans une notification de rappel. Vos documents ne sont jamais envoyés au développeur. L’app ne partage un document que lorsque vous choisissez de le partager.",
+    "deleting": "La suppression d’un document le retire également de vos autres appareils synchronisés. Ses pages peuvent rester sur l’appareil pendant environ 30 jours, ou plus longtemps tant qu’une copie de récupération locale les utilise encore. Les copies présentes dans des sauvegardes antérieures sont conservées jusqu’à ce que vous supprimiez ces sauvegardes."
+  },
+  "hr": {
+    "title": "Dokumenti i tehnički podaci od verzije Motoring 1.7",
+    "stored": "Ako za vozilo dodate dokumente ili tehničke podatke, na primjer dokumente o osiguranju, registarsku oznaku ili broj šasije (VIN), aplikacija ih sprema na vaš uređaj. Stranicama koje skenirate te fotografijama ili datotekama koje odaberete aplikacija mijenja veličinu i sprema ih kao JPEG kopije, bez podataka izvornika o lokaciji i fotoaparatu. Osobni podaci vidljivi na stranici ne uklanjaju se.",
+    "copies": "Kada je sinkronizacija putem iClouda uključena, dokumenti i tehnički podaci sinkroniziraju se putem vaše privatne baze podataka na iCloudu. Uključeni su i u potpune sigurnosne kopije. U sigurnosnim kopijama u usluzi iCloud Drive stranice se spremaju kao zasebne datoteke u mapi Motoring. Aplikacija ne šifrira sigurnosne kopije.",
+    "sharing": "Naslov i datum isteka dokumenta mogu se prikazati u obavijesti podsjetnika. Vaši se dokumenti nikada ne šalju razvojnom programeru. Aplikacija dijeli dokument samo kada ga odlučite podijeliti.",
+    "deleting": "Brisanjem se dokument uklanja i s ostalih vaših sinkroniziranih uređaja. Njegove stranice mogu ostati na uređaju približno 30 dana, a dok ih još koristi lokalna kopija za oporavak, i dulje. Kopije u ranijim sigurnosnim kopijama ostaju dok ne izbrišete te sigurnosne kopije."
+  },
+  "it": {
+    "title": "Documenti e dati tecnici a partire da Motoring 1.7",
+    "stored": "Se aggiungi documenti o dati tecnici per un veicolo, come i documenti dell’assicurazione, una targa o un numero di telaio, l’app li salva sul tuo dispositivo. Le pagine che scansioni e le foto o i file che scegli vengono ridimensionati e salvati come copie JPEG, senza i dati sulla posizione o sulla fotocamera dell’originale. Le informazioni personali visibili su una pagina non vengono rimosse.",
+    "copies": "Quando la sincronizzazione con iCloud è attiva, i documenti e i dati tecnici vengono sincronizzati tramite il tuo database iCloud privato. Sono inclusi anche nei backup completi. Nei backup su iCloud Drive, le pagine vengono salvate come file separati nella cartella Motoring. L’app non crittografa i backup.",
+    "sharing": "Il titolo e la data di fine di un documento possono comparire in una notifica di promemoria. I tuoi documenti non vengono mai inviati allo sviluppatore. L’app condivide un documento solo quando scegli di condividerlo.",
+    "deleting": "Quando elimini un documento, viene rimosso anche dagli altri tuoi dispositivi sincronizzati. Le sue pagine possono restare sul dispositivo per circa 30 giorni, o più a lungo finché una copia di recupero locale le usa ancora. Le copie nei backup precedenti restano finché non elimini quei backup."
+  },
+  "kn-IN": {
+    "title": "Motoring 1.7 ಮತ್ತು ನಂತರದ ಆವೃತ್ತಿಗಳಲ್ಲಿ ಡಾಕ್ಯುಮೆಂಟ್‌ಗಳು ಮತ್ತು ತಾಂತ್ರಿಕ ಮಾಹಿತಿ",
+    "stored": "ನೀವು ವಾಹನಕ್ಕೆ ವಿಮೆಯ ಕಾಗದಪತ್ರಗಳು, ನಂಬರ್ ಪ್ಲೇಟ್ ಅಥವಾ ಚಾಸಿಸ್ ಸಂಖ್ಯೆಯಂತಹ ಡಾಕ್ಯುಮೆಂಟ್‌ಗಳನ್ನು ಅಥವಾ ತಾಂತ್ರಿಕ ಮಾಹಿತಿಯನ್ನು ಸೇರಿಸಿದರೆ, ಆ್ಯಪ್ ಅವುಗಳನ್ನು ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಉಳಿಸುತ್ತದೆ. ನೀವು ಸ್ಕ್ಯಾನ್ ಮಾಡುವ ಪುಟಗಳು ಮತ್ತು ಆಯ್ಕೆ ಮಾಡುವ ಫೋಟೋಗಳು ಅಥವಾ ಫೈಲ್‌ಗಳ ಗಾತ್ರವನ್ನು ಬದಲಿಸಿ, ಮೂಲದ ಸ್ಥಳ ಅಥವಾ ಕ್ಯಾಮೆರಾ ಡೇಟಾ ಇಲ್ಲದೆ JPEG ಪ್ರತಿಗಳಾಗಿ ಉಳಿಸಲಾಗುತ್ತದೆ. ಪುಟದಲ್ಲಿ ಕಾಣುವ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ತೆಗೆದುಹಾಕಲಾಗುವುದಿಲ್ಲ.",
+    "copies": "iCloud ಸಿಂಕ್ ಆನ್ ಆಗಿದ್ದಾಗ, ಡಾಕ್ಯುಮೆಂಟ್‌ಗಳು ಮತ್ತು ತಾಂತ್ರಿಕ ಮಾಹಿತಿ ನಿಮ್ಮ ಖಾಸಗಿ iCloud ಡೇಟಾಬೇಸ್ ಮೂಲಕ ಸಿಂಕ್ ಆಗುತ್ತವೆ. ಅವು ಪೂರ್ಣ ಬ್ಯಾಕಪ್‌ಗಳಲ್ಲಿಯೂ ಸೇರಿರುತ್ತವೆ. iCloud Drive ಬ್ಯಾಕಪ್‌ಗಳಲ್ಲಿ, ಪುಟಗಳನ್ನು Motoring ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಪ್ರತ್ಯೇಕ ಫೈಲ್‌ಗಳಾಗಿ ಉಳಿಸಲಾಗುತ್ತದೆ. ಆ್ಯಪ್ ಬ್ಯಾಕಪ್‌ಗಳನ್ನು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡುವುದಿಲ್ಲ.",
+    "sharing": "ಡಾಕ್ಯುಮೆಂಟ್‌ನ ಶೀರ್ಷಿಕೆ ಮತ್ತು ಮುಕ್ತಾಯ ದಿನಾಂಕ ಜ್ಞಾಪನೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಕಾಣಿಸಬಹುದು. ನಿಮ್ಮ ಡಾಕ್ಯುಮೆಂಟ್‌ಗಳನ್ನು ಡೆವಲಪರ್‌ಗೆ ಎಂದಿಗೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ. ನೀವು ಹಂಚಿಕೊಳ್ಳಲು ಆಯ್ಕೆ ಮಾಡಿದಾಗ ಮಾತ್ರ ಆ್ಯಪ್ ಡಾಕ್ಯುಮೆಂಟ್ ಅನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತದೆ.",
+    "deleting": "ಡಾಕ್ಯುಮೆಂಟ್ ಅನ್ನು ಅಳಿಸಿದರೆ, ಅದು ಸಿಂಕ್ ಆಗಿರುವ ನಿಮ್ಮ ಇತರ ಸಾಧನಗಳಿಂದಲೂ ತೆಗೆದುಹಾಕಲ್ಪಡುತ್ತದೆ. ಅದರ ಪುಟಗಳು ಸುಮಾರು 30 ದಿನ ಸಾಧನದಲ್ಲಿ ಉಳಿಯಬಹುದು, ಅಥವಾ ಸ್ಥಳೀಯ ಮರುಪಡೆಯುವಿಕೆ ನಕಲು ಅವುಗಳನ್ನು ಇನ್ನೂ ಬಳಸುತ್ತಿರುವವರೆಗೆ ಹೆಚ್ಚು ಕಾಲ ಉಳಿಯಬಹುದು. ಹಿಂದಿನ ಬ್ಯಾಕಪ್‌ಗಳಲ್ಲಿರುವ ಪ್ರತಿಗಳು ನೀವು ಆ ಬ್ಯಾಕಪ್‌ಗಳನ್ನು ಅಳಿಸುವವರೆಗೆ ಉಳಿಯುತ್ತವೆ."
+  },
+  "uk": {
+    "title": "Документи й технічні дані починаючи з Motoring 1.7",
+    "stored": "Якщо ви додаєте документи або технічні дані транспортного засобу, наприклад страхові документи, номерний знак або VIN, програма зберігає їх на вашому пристрої. Розмір відсканованих сторінок і вибраних фотографій або файлів змінюється, і вони зберігаються як копії JPEG без даних оригіналу про місцезнаходження й камеру. Особиста інформація, яку видно на сторінці, не видаляється.",
+    "copies": "Коли синхронізацію через iCloud увімкнено, документи й технічні дані синхронізуються через вашу приватну базу даних iCloud. Вони також входять до повних резервних копій. У резервних копіях в iCloud Drive сторінки зберігаються як окремі файли в папці Motoring. Програма не шифрує резервні копії.",
+    "sharing": "Заголовок і термін дії документа можуть відображатися в сповіщенні з нагадуванням. Ваші документи ніколи не надсилаються розробнику. Програма ділиться документом, лише коли ви самі вирішуєте ним поділитися.",
+    "deleting": "Якщо ви видаляєте документ, він видаляється й з інших ваших синхронізованих пристроїв. Його сторінки можуть залишатися на пристрої приблизно 30 днів, а доки їх ще використовує локальна копія для відновлення, — і довше. Копії в попередніх резервних копіях залишаються, доки ви не видалите ці резервні копії."
+  },
+  "fr-CA": {
+    "title": "Documents et données techniques à partir de Motoring 1.7",
+    "stored": "Si vous ajoutez des documents ou des données techniques pour un véhicule, comme des papiers d’assurance, une plaque d’immatriculation ou un NIV, l’app les enregistre sur votre appareil. Les pages que vous numérisez et les photos ou fichiers que vous choisissez sont redimensionnés et enregistrés sous forme de copies JPEG, sans les données de localisation ni d’appareil photo de l’original. Les renseignements personnels visibles sur une page ne sont pas supprimés.",
+    "copies": "Lorsque la synchronisation iCloud est activée, les documents et les données techniques sont synchronisés au moyen de votre base de données iCloud privée. Ils sont aussi inclus dans les sauvegardes complètes. Dans les sauvegardes sur iCloud Drive, les pages sont enregistrées sous forme de fichiers distincts dans le dossier Motoring. L’app ne chiffre pas les sauvegardes.",
+    "sharing": "Le titre et la date de fin d’un document peuvent apparaître dans une notification de rappel. Vos documents ne sont jamais envoyés au développeur. L’app ne partage un document que lorsque vous choisissez de le partager.",
+    "deleting": "La suppression d’un document le retire aussi de vos autres appareils synchronisés. Ses pages peuvent demeurer sur l’appareil pendant environ 30 jours, ou plus longtemps tant qu’une copie de récupération locale les utilise encore. Les copies présentes dans des sauvegardes précédentes sont conservées jusqu’à ce que vous supprimiez ces sauvegardes."
+  },
+  "bn-BD": {
+    "title": "Motoring 1.7 ও পরবর্তী সংস্করণে ডকুমেন্ট ও প্রযুক্তিগত তথ্য",
+    "stored": "আপনি কোনো যানবাহনের জন্য ডকুমেন্ট বা প্রযুক্তিগত তথ্য যোগ করলে, যেমন বিমার কাগজপত্র, নম্বর প্লেট বা চেসিস নম্বর, অ্যাপ সেগুলো আপনার ডিভাইসে সেভ করে। আপনার স্ক্যান করা পৃষ্ঠা এবং বেছে নেওয়া ছবি বা ফাইলের আকার পরিবর্তন করা হয় এবং মূল ফাইলের অবস্থান বা ক্যামেরার তথ্য ছাড়াই সেগুলো JPEG কপি হিসেবে সেভ করা হয়। পৃষ্ঠায় দেখা যায় এমন ব্যক্তিগত তথ্য সরানো হয় না।",
+    "copies": "iCloud সিঙ্ক চালু থাকলে ডকুমেন্ট ও প্রযুক্তিগত তথ্য আপনার ব্যক্তিগত iCloud ডেটাবেসের মাধ্যমে সিঙ্ক হয়। এগুলো সম্পূর্ণ ব্যাকআপেও থাকে। iCloud Drive-এর ব্যাকআপে পৃষ্ঠাগুলো Motoring ফোল্ডারে আলাদা ফাইল হিসেবে সেভ করা হয়। অ্যাপ ব্যাকআপ এনক্রিপ্ট করে না।",
+    "sharing": "কোনো ডকুমেন্টের শিরোনাম ও শেষ হওয়ার তারিখ রিমাইন্ডার নোটিফিকেশনে দেখা যেতে পারে। আপনার ডকুমেন্ট কখনোই ডেভেলপারের কাছে পাঠানো হয় না। কেবল আপনি শেয়ার করার সিদ্ধান্ত নিলেই অ্যাপ কোনো ডকুমেন্ট শেয়ার করে।",
+    "deleting": "কোনো ডকুমেন্ট মুছে ফেললে তা আপনার সিঙ্ক করা অন্য ডিভাইসগুলো থেকেও সরে যায়। এর পৃষ্ঠাগুলো প্রায় 30 দিন ডিভাইসে থেকে যেতে পারে, অথবা কোনো স্থানীয় পুনরুদ্ধার কপি যতদিন সেগুলো ব্যবহার করতে থাকে, ততদিন আরও বেশি সময় থেকে যেতে পারে। আগের ব্যাকআপে থাকা কপিগুলো আপনি সেই ব্যাকআপগুলো মুছে না ফেলা পর্যন্ত থেকে যায়।"
+  },
+  "zh-Hant": {
+    "title": "自 Motoring 1.7 起的文件和技術規格",
+    "stored": "如果你為車輛加入文件或技術規格，例如保險文件、車牌號碼或車身號碼（VIN），App 會將其儲存在你的裝置上。你掃描的頁面以及選擇的照片或檔案會調整尺寸，並儲存為 JPEG 副本，不含原件的位置或相機資料。頁面上可見的個人資訊不會被移除。",
+    "copies": "iCloud 同步開啟時，文件和技術規格會透過你的私密 iCloud 資料庫同步。它們也包含在完整備份中。在 iCloud 雲碟備份中，頁面會以個別檔案儲存在 Motoring 檔案夾中。App 不會將備份加密。",
+    "sharing": "文件的標題和到期日期可能會顯示在提醒通知中。你的文件絕不會傳送給開發者。只有在你選擇分享文件時，App 才會分享該文件。",
+    "deleting": "刪除文件後，該文件也會從你其他已同步的裝置上移除。其頁面可能會在裝置上保留約 30 天；如果本機復原副本仍在使用這些頁面，則可能保留更久。先前備份中的副本會一直保留，直到你刪除這些備份。"
+  },
+  "el": {
+    "title": "Έγγραφα και τεχνικά στοιχεία από την έκδοση Motoring 1.7 και μετά",
+    "stored": "Αν προσθέσετε έγγραφα ή τεχνικά στοιχεία για ένα όχημα, όπως έγγραφα ασφάλισης, έναν αριθμό κυκλοφορίας ή έναν αριθμό πλαισίου, η εφαρμογή τα αποθηκεύει στη συσκευή σας. Οι σελίδες που σαρώνετε και οι φωτογραφίες ή τα αρχεία που επιλέγετε αλλάζουν μέγεθος και αποθηκεύονται ως αντίγραφα JPEG, χωρίς τα δεδομένα τοποθεσίας ή κάμερας του πρωτοτύπου. Οι προσωπικές πληροφορίες που είναι ορατές σε μια σελίδα δεν αφαιρούνται.",
+    "copies": "Όταν ο συγχρονισμός μέσω iCloud είναι ενεργός, τα έγγραφα και τα τεχνικά στοιχεία συγχρονίζονται μέσω της ιδιωτικής βάσης δεδομένων σας στο iCloud. Περιλαμβάνονται επίσης στα πλήρη αντίγραφα ασφαλείας. Στα αντίγραφα ασφαλείας στο iCloud Drive, οι σελίδες αποθηκεύονται ως ξεχωριστά αρχεία στον φάκελο Motoring. Η εφαρμογή δεν κρυπτογραφεί τα αντίγραφα ασφαλείας.",
+    "sharing": "Ο τίτλος και η ημερομηνία λήξης ενός εγγράφου μπορεί να εμφανιστούν σε μια γνωστοποίηση υπενθύμισης. Τα έγγραφά σας δεν στέλνονται ποτέ στον δημιουργό της εφαρμογής. Η εφαρμογή κοινοποιεί ένα έγγραφο μόνο όταν εσείς επιλέξετε να το κοινοποιήσετε.",
+    "deleting": "Όταν διαγράφετε ένα έγγραφο, αφαιρείται και από τις άλλες συγχρονισμένες συσκευές σας. Οι σελίδες του μπορεί να παραμείνουν στη συσκευή για περίπου 30 ημέρες, ή περισσότερο όσο ένα τοπικό αντίγραφο ανάκτησης εξακολουθεί να τις χρησιμοποιεί. Τα αντίγραφα που βρίσκονται σε παλαιότερα αντίγραφα ασφαλείας παραμένουν μέχρι να διαγράψετε αυτά τα αντίγραφα ασφαλείας."
+  },
+  "ml-IN": {
+    "title": "Motoring 1.7 മുതലുള്ള പതിപ്പുകളിൽ ഡോക്യുമെന്റുകളും സാങ്കേതിക വിവരങ്ങളും",
+    "stored": "ഇൻഷുറൻസ് കടലാസുകൾ, നമ്പർ പ്ലേറ്റ്, ഷാസി നമ്പർ എന്നിവ പോലുള്ള ഡോക്യുമെന്റുകളോ സാങ്കേതിക വിവരങ്ങളോ ഒരു വാഹനത്തിനായി നിങ്ങൾ ചേർത്താൽ, ആപ്പ് അവ നിങ്ങളുടെ ഉപകരണത്തിൽ സൂക്ഷിക്കുന്നു. നിങ്ങൾ സ്കാൻ ചെയ്യുന്ന പേജുകളുടെയും തിരഞ്ഞെടുക്കുന്ന ഫോട്ടോകളുടെയോ ഫയലുകളുടെയോ വലുപ്പം മാറ്റി, ഒറിജിനലിലെ ലൊക്കേഷൻ ഡാറ്റയോ ക്യാമറ ഡാറ്റയോ ഇല്ലാതെ JPEG പകർപ്പുകളായി സൂക്ഷിക്കുന്നു. പേജിൽ കാണാവുന്ന വ്യക്തിഗത വിവരങ്ങൾ നീക്കം ചെയ്യില്ല.",
+    "copies": "iCloud സമന്വയം ഓണായിരിക്കുമ്പോൾ ഡോക്യുമെന്റുകളും സാങ്കേതിക വിവരങ്ങളും നിങ്ങളുടെ സ്വകാര്യ iCloud ഡാറ്റാബേസ് വഴി സമന്വയിപ്പിക്കപ്പെടും. അവ പൂർണ ബാക്കപ്പുകളിലും ഉൾപ്പെടുന്നു. iCloud Drive ബാക്കപ്പുകളിൽ, പേജുകൾ Motoring ഫോൾഡറിൽ വേറിട്ട ഫയലുകളായി സൂക്ഷിക്കുന്നു. ആപ്പ് ബാക്കപ്പുകൾ എൻക്രിപ്റ്റ് ചെയ്യുന്നില്ല.",
+    "sharing": "ഒരു ഡോക്യുമെന്റിന്റെ തലക്കെട്ടും അവസാന തീയതിയും ഓർമ്മപ്പെടുത്തൽ അറിയിപ്പിൽ കാണിച്ചേക്കാം. നിങ്ങളുടെ ഡോക്യുമെന്റുകൾ ഒരിക്കലും ഡെവലപ്പർക്ക് അയയ്ക്കില്ല. നിങ്ങൾ പങ്കിടാൻ തീരുമാനിക്കുമ്പോൾ മാത്രമേ ആപ്പ് ഒരു ഡോക്യുമെന്റ് പങ്കിടൂ.",
+    "deleting": "ഒരു ഡോക്യുമെന്റ് ഇല്ലാതാക്കുമ്പോൾ, സമന്വയിപ്പിച്ച നിങ്ങളുടെ മറ്റ് ഉപകരണങ്ങളിൽ നിന്നും അത് നീക്കം ചെയ്യപ്പെടും. അതിന്റെ പേജുകൾ ഏകദേശം 30 ദിവസം ഉപകരണത്തിൽ തുടർന്നേക്കാം, അല്ലെങ്കിൽ ഒരു പ്രാദേശിക വീണ്ടെടുക്കൽ പകർപ്പ് അവ ഇപ്പോഴും ഉപയോഗിക്കുന്നിടത്തോളം കൂടുതൽ കാലം തുടർന്നേക്കാം. നേരത്തേ എടുത്ത ബാക്കപ്പുകളിലെ പകർപ്പുകൾ, നിങ്ങൾ ആ ബാക്കപ്പുകൾ ഇല്ലാതാക്കുന്നതുവരെ നിലനിൽക്കും."
+  },
+  "he": {
+    "title": "מסמכים ונתונים טכניים החל מגרסה 1.7 של Motoring",
+    "stored": "אם אתם מוסיפים מסמכים או נתונים טכניים של רכב, כמו מסמכי ביטוח, מספר רישוי או מספר שלדה (VIN), היישום שומר אותם במכשיר שלכם. הגודל של עמודים שאתם סורקים ושל תמונות או קבצים שאתם בוחרים משתנה, והם נשמרים כעותקי JPEG, ללא נתוני המיקום או המצלמה של המקור. מידע אישי שמופיע בעמוד אינו מוסר.",
+    "copies": "כשסנכרון iCloud פועל, המסמכים והנתונים הטכניים מסתנכרנים דרך מסד הנתונים הפרטי שלכם ב-iCloud. הם נכללים גם בגיבויים מלאים. בגיבויי iCloud Drive, העמודים נשמרים כקבצים נפרדים בתיקייה Motoring. היישום אינו מצפין גיבויים.",
+    "sharing": "הכותרת ותאריך התפוגה של מסמך עשויים להופיע בעדכון של תזכורת. המסמכים שלכם לעולם אינם נשלחים למפתח. היישום משתף מסמך רק כשאתם בוחרים לשתף אותו.",
+    "deleting": "מחיקת מסמך מסירה אותו גם מהמכשירים המסונכרנים האחרים שלכם. העמודים שלו עשויים להישאר במכשיר כ-30 יום, או יותר כל עוד עותק שחזור מקומי עדיין משתמש בהם. עותקים בגיבויים קודמים נשארים עד שתמחקו את הגיבויים האלה."
+  }
+}
